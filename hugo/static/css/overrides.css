@@ -127,6 +127,19 @@ h1.post-title {
   margin: 0 0 12px;
   color: var(--blog-ink-dim);
 }
+.post-content img {
+  max-width: 100%;
+  height: auto;
+}
+.post-content figure {
+  margin: 1.5em 0;
+}
+.post-content figcaption {
+  color: var(--blog-meta);
+  font-size: 0.875em;
+  line-height: 1.5;
+  margin-top: 0.5em;
+}
 
 /* Section heading inside posts — Space Mono bold cartouche stamp with
    the accent corner tab as the brand mark. */
