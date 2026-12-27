@@ -1,0 +1,8 @@
+{{- $key := .Get 0 -}}
+{{- $item := index (index site.Data.mirage_posts $key) (int (.Get 1)) -}}
+{{- $source := $item.source -}}
+{{- if not $item.credit }}{{ $source = printf "https://neongamewall.com/game/%s" $source }}{{ end -}}
+<figure class="story-still" id="still-{{ $key }}">
+  {{ partial "comparison-frame.html" (dict "image" $item.image "alt" $item.alt "label" (printf "screenshot of %s" $item.game)) }}
+  <figcaption>{{ .Inner | markdownify }} <a href="{{ $source }}">{{ $item.credit | default "NeonGameWall" }} ↗</a></figcaption>
+</figure>

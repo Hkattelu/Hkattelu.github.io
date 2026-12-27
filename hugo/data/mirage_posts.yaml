@@ -1,0 +1,450 @@
+# The header links to the text source. Frame credits may differ.
+# X dates are UTC. A source without a credit is a NeonGameWall game slug.
+# List highlighted phrases in the order they appear, preserving the original case.
+cities:
+  - game: Ride Around SF
+    handle: asadbek
+    name: Asadbek Noyibjonov
+    date: "2026-12-23"
+    status: "2135543819357819005"
+    highlights: ["I asked claude opus 5.6", "hours later you can", "around the whole", "in your browser"]
+    quote: |-
+      I asked claude opus 5.6 to make it.
+      23.7 hours later you can ride an e-scooter
+      around the whole city in your browser
+    source: ride-around-sf
+    image: ride-around-sf-california.jpg
+    alt: Looking straight down California Street in San Francisco, with scooter handlebars below, cable car tracks on the left and downtown towers ahead.
+  - game: Fly Around SG
+    handle: garfield_007_
+    name: Agam
+    date: "2026-12-23"
+    status: "2135825422466355670"
+    highlights: ["I asked Claude Opus 5.6", "hours later you can", "around the whole", "in your browser"]
+    quote: |-
+      so I asked Claude Opus 5.6.
+      22 hours later you can walk or fly
+      around the whole country in your browser
+    source: fly-around-sg
+    image: fly-around-sg-chinatown.jpg
+    alt: Looking straight down a street in Singapore’s Chinatown at walking height, with shophouses on either side and towers beyond the lanterns.
+racers:
+  - game: Shuto Edenfall
+    name: Token Gremlin
+    handle: TokenGremlin
+    date: "2026-12-13"
+    status: "2132063169350615307"
+    linkLabel: Prompt on X
+    quote: "… Build everything from scratch without external assets, and continuously test and refine until it looks and feels like a genuine AAA racing game."
+    highlights: &racingWords ["Build everything from scratch without external assets, and continuously test and refine until it looks and feels like a genuine AAA racing game"]
+    credit: Original clip
+    source: https://x.com/TokenGremlin/status/2132062028676112460
+    image: shuto-edenfall.jpg
+    alt: Behind an orange sports car at zero on a rain-slick city street. A dragon hangs over the road, a map sits bottom left and the speedometer sits bottom right.
+  - game: Cyberpunk racer
+    name: Ali Romman
+    handle: aliromman
+    date: "2026-12-15"
+    status: "2132921467285200954"
+    linkLabel: Prompt on X
+    quote: "… Build everything from scratch without external assets, and continuously test and refine until it looks and feels like a genuine AAA racing game …"
+    highlights: *racingWords
+    credit: Original clip
+    source: https://x.com/aliromman/status/2132883397731377395
+    image: romman-cyberpunk.jpg
+    alt: Behind a silver sports car on a wet neon street, with a red strip of tail lights, key hints along the bottom and a speedometer reading zero at bottom right.
+bikes:
+  - game: Fall Line
+    handle: BananaOfMercy
+    name: BananaOfMercy
+    date: "2026-12-13"
+    status: "2132060849145819221"
+    titleHighlights: ["Fall Line"]
+    highlights: ["Astra 6.3", "downhill MTB game", "in browser"]
+    quote: "I let Astra 6.3 overhaul my Three.js downhill MTB game. … Play free in browser (WebGL2)"
+    credit: Play
+    source: https://fallline-9zo.pages.dev/
+    image: fall-line-fernhollow.png
+    alt: Looking over a mountain bike’s handlebars and blue sleeves as the forest trail splits at a yellow warning sign in Fernhollow.
+  - game: FALL LINE
+    handle: RasterRain
+    name: Raster Rain
+    date: "2026-12-22"
+    status: "2135327258609156525"
+    titleHighlights: ["FALL LINE"]
+    highlights: ["GPT-6.3 Astra", "downhill game", "in your browser"]
+    quote: "We asked GPT-6.3 Astra and Meshy Agent to build a first-person downhill game. Four days of testing later, it runs right in your browser."
+    credit: Play
+    source: https://meshy.land/games/fall-line-x34scp663a2r
+    image: fall-line-wildwood.png
+    alt: Looking over a mountain bike’s handlebars and orange sleeves on a dirt trail lined with ferns in the misty Wildwood forest.
+frostline:
+  - game: Frostline
+    titleHighlights: ["Frostline"]
+    name: Joao Wenzel
+    handle: jay_wooow
+    date: "2026-12-16"
+    status: "2133003724390044132"
+    quote: "remember skifree.exe > ask one gpt 6.3 astra to create a full 3D version with same mechanics > one-shot the game"
+    highlights: ["gpt 6.3 astra", "3D"]
+    credit: Play
+    source: https://frostline-ski.vercel.app/
+    image: frostline-ski.png
+    alt: A skier in pink seen from behind, heading downhill toward a pointed peak. Red gondolas cross on the right and speed appears at bottom left.
+    titleScreen: frostline-ski-title.png
+    titleAlt: The skier faces the camera at the start gate. A white double peak and slanted Frostline lettering sit in the upper left.
+  - game: Frostline Wildrun
+    titleHighlights: ["Frostline"]
+    name: cloudberry
+    handle: cloudberry_08
+    date: "2026-12-19"
+    status: "2134125528663916623"
+    quote: "I asked GPT-6.3 Astra to build a cinematic 3D snowboarding game. Meet FROSTLINE."
+    highlights: ["GPT-6.3 Astra", "3D"]
+    credit: Play
+    source: https://frostline-coral.vercel.app/
+    image: frostline-wildrun.png
+    alt: A snowboarder in yellow seen from behind, heading downhill toward a pointed peak. Red gondolas cross overhead and speed appears at bottom left.
+    titleScreen: frostline-wildrun-title.png
+    titleAlt: A snowboarder jumps beside the slanted white Frostline title and yellow Wildrun subtitle. A white mountain logo sits in the upper left.
+signal:
+  - game: Dead Signal
+    titleHighlights: ["Dead Signal"]
+    name: Luke Stuart
+    handle: Lukestuartai
+    date: "2026-12-15"
+    status: "2132687571327066265"
+    quote: "I built this zombie shooter with GPT-6.3 Astra."
+    highlights: ["GPT-6.3 Astra"]
+    credit: Play
+    source: https://deadsignalzombies.com/
+    image: dead-signal-title.png
+    alt: A white DEAD over a red SIGNAL on the left, Play Solo underneath, and a zombie lunging from the right in front of a ship.
+    playScreen: dead-signal-blackwake.png
+    playAlt: A pistol points across the wet deck of the Blackwake at night. The round is at top left, health at bottom left and ammunition at bottom right.
+  - game: "Dead Signal: Tokyo Crossing"
+    titleHighlights: ["Dead Signal"]
+    name: KT
+    handle: kolife01
+    date: "2026-12-23"
+    status: "2135684342278221892"
+    linkLabel: X · translated
+    quote: "… Thank you, GPT-6.3 Astra Persistent."
+    highlights: ["GPT-6.3 Astra"]
+    source: dead-signal-tokyo
+    image: dead-signal-tokyo-title.jpg
+    alt: A white DEAD over a red SIGNAL on the left, Game Start underneath, and a zombie reaching from the right at a city crossing.
+    playScreen: dead-signal-tokyo-crossing.jpg
+    playAlt: A pistol points across a wet Tokyo intersection at night. The score is at top left, health at bottom left and ammunition at bottom right.
+sun:
+  - game: Low Sun 3.0
+    titleHighlights: ["Low Sun"]
+    handle: OdinLovis
+    name: Lovis Odin
+    date: "2026-12-15"
+    status: "2132738320530919862"
+    controls: { up: Accelerate, space: Brake }
+    credit: Play
+    source: https://low-sun-five.vercel.app/
+    image: low-sun-car-title.png
+    alt: The Low Sun title above the Drive button. A green coupe heads along a palm-lined coastal road into the setting sun.
+    playScreen: low-sun-boulevard.jpg
+    playAlt: A coupe heads down a boulevard with palm trees and a beach in warm evening light.
+  - game: Low Sun
+    titleHighlights: ["Low Sun"]
+    handle: brandongalang
+    name: Brandon Galang
+    date: "2026-12-21"
+    status: "2135105706399613052"
+    controls: { up: Tuck, space: Slide }
+    source: low-sun-longboard
+    image: low-sun-longboard-title.jpg
+    alt: The Low Sun title over a longboarder tucked low on a sunlit road. The player has to beat Nico to the bottom.
+    playScreen: low-sun-longboard-trees.jpg
+    playAlt: Looking over a longboarder’s shoulder on a downhill road as evening sun flares through the trees. The speed reads 51 mph.
+emberdeep:
+  - game: "Emberdeep — The Last Light"
+    titleHighlights: ["Emberdeep"]
+    name: A-z-i-z-z
+    handle: A-z-i-z-z
+    post: https://github.com/A-z-i-z-z/emberdeep
+    linkLabel: GitHub
+    quote: "The Last Light — a descent in nine floors"
+    highlights: ["descent"]
+    source: https://a-z-i-z-z.github.io/emberdeep/
+    credit: Play
+    image: emberdeep-last-light.png
+    alt: Emberdeep in glowing gold capitals over a subtitle about a descent in nine floors and a New Descent button on a dark screen.
+    playScreen: emberdeep-cellars.png
+    playAlt: A small pixel character explores the torchlit tiles of the Pale Cellars in an overhead view of the first floor.
+  - game: Emberdeep
+    titleHighlights: ["Emberdeep"]
+    name: jeffrichards314
+    handle: jeffrichards314
+    post: https://github.com/jeffrichards314/emberdeep
+    linkLabel: GitHub
+    quote: "an endless descent"
+    highlights: ["descent"]
+    source: https://jeffrichards314.github.io/emberdeep/
+    credit: Play
+    image: emberdeep-endless.png
+    alt: Emberdeep in glowing gold capitals over the subtitle an endless descent and a gold Start Run button on a dark screen.
+    playScreen: emberdeep-knight.png
+    playAlt: A knight starts on a dark tiled dungeon floor surrounded by rocks, viewed from above.
+mothlight:
+  - game: Mothlight
+    titleHighlights: ["Mothlight"]
+    name: arnavjhajharia
+    handle: arnavjhajharia
+    post: https://github.com/arnavjhajharia/mothlight
+    linkLabel: GitHub
+    quote: "Hold to fly straight. Let go to circle."
+    highlights: ["Hold", "circle"]
+    source: https://arnavjhajharia.github.io/mothlight/
+    credit: Play
+    image: mothlight-party.png
+    alt: A golden Mothlight title and yellow play button amid points of light and a little moth on a purple night sky.
+    playScreen: mothlight-trails.png
+    playAlt: Four brightly colored moths trace loops through dots of light in a deep purple arena.
+  - game: "Mothlight: Lantern Leap"
+    titleHighlights: ["Mothlight"]
+    name: QQueno
+    handle: wiks-sq
+    post: https://github.com/wiks-sq/mothlight
+    linkLabel: GitHub
+    quote: "… hold to circle a lantern, release to leap to the next one."
+    highlights: ["hold", "circle"]
+    source: https://mothlight.marginnotes.me/
+    credit: Play
+    image: mothlight-lantern.png
+    alt: The Mothlight title and a golden play button frame a little moth circling a yellow light in a purple night sky.
+    playScreen: mothlight-leap.png
+    playAlt: One moth waits below a row of glowing lanterns against purple hills and a crescent moon.
+dusk:
+  - game: Dusk Patrol
+    titleHighlights: ["Dusk Patrol"]
+    name: jeiel85
+    handle: jeiel85
+    post: https://github.com/jeiel85/dusk-patrol
+    linkLabel: Controls
+    bindings: [[F, Missile], [Shift, Boost], [R, Restart]]
+    source: https://jeiel85.github.io/dusk-patrol/game/index.html
+    credit: Play
+    image: dusk-patrol-campaign.png
+    alt: Pixel lettering spells Dusk Patrol over a fighter jet banking beside a mountain on a peach-colored coast at sunset.
+    playScreen: dusk-patrol-wave.png
+    playAlt: A twin-engine jet flies away from the camera over water toward the sun between pink hills.
+  - game: Dusk Patrol
+    titleHighlights: ["Dusk Patrol"]
+    name: Josh Hamilton
+    handle: nearbycoder
+    post: https://github.com/nearbycoder/dusk-patrol
+    linkLabel: Controls
+    bindings: [[F, Missile], [Shift, Boost], [R, Roll]]
+    source: https://nearbycoder.github.io/dusk-patrol/play/
+    credit: Play
+    image: dusk-patrol-lake.png
+    alt: Pixel lettering spells Dusk Patrol over a fighter jet flying toward a peach-colored sunset above a chain of lakes.
+    playScreen: dusk-patrol-skim.webp
+    playAlt: A twin-engine jet flies away from the camera just above water, with the sun between the hills on the horizon.
+breaker:
+  - game: Neon Breaker
+    titleHighlights: ["Neon Breaker"]
+    name: guozihan851-sys
+    handle: guozihan851-sys
+    post: https://github.com/guozihan851-sys/neon-breaker
+    linkLabel: GitHub
+    bindings: [[Mouse, Move], [Space, Launch]]
+    source: https://guozihan851-sys.github.io/neon-breaker/
+    credit: Play
+    image: neon-breaker-zh.png
+    alt: Neon above Breaker in pink and cyan on a dark panel, six colored bonuses with Chinese labels and a glowing start button.
+    playScreen: neon-breaker-rows.png
+    playAlt: A ball rests on a glowing cyan paddle under four straight rows of green and blue bricks.
+  - game: Neon Breaker
+    titleHighlights: ["Neon Breaker"]
+    name: pikachu-code-ai
+    handle: pikachu-code-ai
+    post: https://github.com/pikachu-code-ai/neon-breaker
+    linkLabel: GitHub
+    bindings: [[Mouse, Move], [Space, Launch]]
+    source: https://pikachu-code-ai.github.io/neon-breaker/
+    credit: Play
+    image: neon-breaker-en.png
+    alt: Neon above Breaker in white with a cyan glow on a dark panel, six colored bonuses with English labels and a glowing start button.
+    playScreen: neon-breaker-diamond.png
+    playAlt: A ball rests on a glowing cyan paddle under a diamond of neon bricks.
+childhood:
+  - game: Low Sun
+    handle: OdinLovis
+    name: Lovis Odin
+    date: "2026-11-30"
+    status: "2127436080572191084"
+    highlights: ["I grew up", "Burnout", "The crashes"]
+    quote: "I grew up obsessed with Burnout on Gamecube. The crashes, the slow-mo, the points."
+    source: low-sun
+    image: low-sun-big-hit.jpg
+    alt: A crash sends a car airborne and earns the player 7,720 points.
+  - game: Astra Rally
+    name: Tim Potter
+    post: https://timpotter.dev/projects/astra-rally/
+    linkLabel: Project notes
+    highlights: ["I grew up", "Burnout", "the crashes"]
+    quote: "…three I grew up with: Colin McRae Rally for the gravel and the pace notes, Sega Rally for the slides, and Burnout for the crashes."
+    credit: Tim Potter
+    source: https://timpotter.dev/blog/astra-rally/
+    image: astra-rally-port-lumiere.webp
+    alt: A blue rally car crosses a wet bridge as the sun sets over the harbor.
+wingsuits:
+  - game: Jungfrau Wingsuit
+    name: Robin Ebers
+    handle: robinebers
+    date: "2026-12-22"
+    status: "2135442264885272906"
+    highlights: ["Opus 5.6", "built a wingsuit", "in your browser"]
+    quote: "Opus 5.6 built a wingsuit simulator that runs in your browser"
+    source: jungfrau-wingsuit
+    image: jungfrau-wingsuit-dive.jpg
+    alt: An orange wingsuit dives toward a wooded alpine meadow at 175 mph. The speed is in the bottom left.
+  - game: Wingsuit demo
+    name: rewind
+    handle: rewind02
+    date: "2026-12-26"
+    status: "2136855436800192644"
+    highlights: ["built a wingsuit", "in the browser", "opus 5.6"]
+    quote: "built a wingsuit game you can play in the browser, opus 5.6 + blender..."
+    source: https://x.com/rewind02/status/2136855436800192644/video/1
+    credit: rewind’s video
+    image: rewind-wingsuit.jpg
+    alt: A first-person view banks toward red smoke markers over an alpine forest. The bottom left reads 191 km/h.
+boats:
+  - game: Ocean demo
+    name: Harukjan
+    handle: Haruk9an
+    date: "2026-12-14"
+    status: "2132571670464356584"
+    highlights: ["Rockstar", "13 years", "Astra 6.3", "minutes", "No Unreal", "No Unity"]
+    quote: |-
+      Rockstar needed … 13 years for GTA 6.
+      I needed ChatGPT Astra 6.3 and 58 minutes.
+      … No Unreal Engine. No Unity.
+    source: https://x.com/Haruk9an/status/2132571670464356584/video/1
+    credit: Harukjan’s video
+    image: harukjan-boat.jpg
+    alt: The camera follows a twin-engine speedboat across blue water toward the horizon, with gulls overhead.
+  - game: Boat demo
+    name: shmopix
+    handle: shmopixbzn
+    date: "2026-12-15"
+    status: "2132968379543920678"
+    highlights: ["Rockstar", "13 years", "Astra 6.3", "minutes", "No Unreal", "No Unity"]
+    quote: |-
+      Rockstar spent 13 years on this water.
+      Astra 6.3 did it in 47 minutes.
+      … No Unreal. No Unity. Just a browser tab.
+    source: https://www.whatpeoplemade.com/i/real-time-ocean-boat-ride-in-a-single-html-file-920678.html
+    credit: shmopix’s video
+    image: shmopix-boat.jpg
+    alt: The video pairs a white motorboat off a tropical beach with a shot labeled GTA 6. Both cameras follow the boat from behind.
+street:
+  - game: Downhill SF
+    handle: higgsfield_ai
+    name: Higgsfield AI
+    date: "2026-12-25"
+    status: "2136478641848463818"
+    source: downhill-sf
+    image: downhill-sf-lombard.jpg
+    alt: A skateboarder slides into a bend on Lombard Street’s brick switchbacks.
+  - game: Ride Around SF
+    handle: asadbek
+    name: Asadbek Noyibjonov
+    date: "2026-12-23"
+    status: "2135543819357819005"
+    source: ride-around-sf
+    image: ride-around-sf-lombard.jpg
+    alt: A scooter rider at Leavenworth Street faces the same switchbacks from below.
+beacons:
+  - game: "Blackwater: The Crossing"
+    handle: chirovisuals
+    name: Chiro Visuals
+    date: "2026-12-14"
+    status: "2132553679911723053"
+    source: blackwater-the-crossing
+    image: blackwater-the-crossing-title.jpg
+    alt: A lantern hangs from a rowboat in a storm. A lighthouse shines across the water.
+  - game: Dust Crown
+    handle: higgsfield_ai
+    name: Higgsfield AI
+    date: "2026-12-21"
+    status: "2135126951614689371"
+    source: dust-crown
+    image: dust-crown-lit.jpg
+    alt: A cargo bike stops in front of a glowing beacon in a dusty industrial city.
+surf:
+  - game: Big wave surfing demo
+    name: Leo
+    handle: Leo_Elory
+    date: "2026-12-21"
+    status: "2135137966590984366"
+    highlights: ["No game engine", "code", "Runs fully in the browser"]
+    quote: |-
+      No game engine just raw code and math
+      Runs fully in the browser
+    source: https://www.whatpeoplemade.com/i/surfing-game-built-in-one-hour-with-raw-code-and-math-984366.html
+    credit: Leo’s video
+    image: big-wave.jpg
+    alt: A turquoise wave rises on the right with steep green peaks along the shore to the left.
+  - game: Second Reef
+    name: Dominik Sobe
+    handle: sobedominik
+    date: "2026-12-23"
+    status: "2135809222478909569"
+    highlights: ["No game engine", "run entirely in your browser", "code"]
+    quote: "No game engine. The wave physics run entirely in your browser. Everything is built with code."
+    source: second-reef
+    image: second-reef-pumping.jpg
+    alt: A first-person surfboard ride on a turquoise wave, with green peaks on the left.
+rain:
+  - game: "Black Rain: Requiem"
+    name: Token Gremlin
+    handle: TokenGremlin
+    date: "2026-12-12"
+    status: "2131546330287784256"
+    titleHighlights: ["Black"]
+    highlights: ["minutes", "2% of", "plan quota"]
+    quote: "GPT-6.3 Astra built this game in 50 minutes, using 2% of the $200 Pro plan quota."
+    source: black-rain-requiem
+    image: blackrain.jpg
+    alt: A rifle points down a rain-soaked street toward zombies, a burning car and a neon hotel sign.
+  - game: Blackout District
+    name: Binkg
+    handle: dummerspast39
+    date: "2026-12-21"
+    status: "2135111025188065743"
+    titleHighlights: ["Black"]
+    highlights: ["minutes", "4% of", "plan's weekly limit"]
+    quote: "44 minutes later I had a photorealistic shooter running in my browser, for about 4% of my Ultra plan's weekly limit."
+    source: blackout-district
+    image: blackout-district.jpg
+    alt: A rifle points down a rain-soaked street toward two soldiers and glowing neon signs.
+paris:
+  - game: Métro Paris
+    name: Thomas Ricouard
+    post: https://developers.openai.com/showcase/metro-paris
+    linkLabel: Title screen
+    quote: "Take the controls or ride as a passenger across all 16 lines of the Paris Métro."
+    highlights: ["ride as a passenger"]
+    source: https://developers.openai.com/showcase/metro-paris
+    credit: OpenAI
+    image: metro-control.webp
+    alt: The Métro Paris title screen shows a green and white Line 6 train on the Pont de Bir-Hakeim.
+  - game: Paris Metro Driver
+    name: Nil Ni
+    post: https://www.aigameshare.com/games/paris-metro-driver
+    linkLabel: Game listing
+    quote: "Watch trains from the platform, ride as a passenger or drive from the cab."
+    highlights: ["ride as a passenger"]
+    source: https://www.code2film.com/playbook/paris-metro-driver
+    credit: Code2Film
+    image: metro-driver.jpg
+    alt: A green and white Line 6 train pulls into Trocadéro toward Nation in Paris Metro Driver.

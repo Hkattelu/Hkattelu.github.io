@@ -1,0 +1,63 @@
+# Transcribed from the five original figures and scenario table in the draft.
+titles:
+  title: Which words turn up more often in AI game titles?
+  subtitle: Provisional comparison of 397 AI game titles with 1,383 older titles. A value of 1× means equal frequency.
+  unit: ×
+  scale: 50
+  rows:
+    - {label: "Real-world cities and places", values: [49.9]}
+    - {label: "Tide and -tide compounds", values: [38.3]}
+    - {label: "After- compounds", values: [38.3], mark: "*"}
+    - {label: "Lamp, lantern, lighthouse, wick", values: [31.4]}
+    - {label: "Sun and sun- compounds", values: [17.4]}
+    - {label: "Water, sea, wake, coast", values: [11.1]}
+    - {label: "Last [X]", values: [6.3]}
+    - {label: "Driving, race, drift, bike", values: [4.4]}
+  note: "*The original figure reports zero matches in the older titles and a 0.5 correction. Counts and significance tests are unverified."
+
+motifs:
+  title: Recurring scenes and color palettes
+  subtitle: "Provisional share of 397 games mentioning each motif in the title or description. The categories can overlap."
+  unit: "%"
+  scale: 25
+  rows:
+    - {label: "Oceans, boats, surfing, submarines", values: [22.7]}
+    - {label: "Driving, racing, bikes, downhill", values: [20.4]}
+    - {label: "Rain, neon streets, storms", values: [9.8]}
+    - {label: "Real cities and OpenStreetMap", values: [9.3]}
+    - {label: "Lamps, lanterns, lighthouses, bells", values: [8.3]}
+    - {label: "Golden hour, low sun, dusk", values: [7.8]}
+    - {label: "Amber, ember, ash", values: [7.8]}
+
+models:
+  title: How the two models compare
+  subtitle: "Provisional share of games with each trait, grouped by reported model. Only single-model attributions are shown."
+  series: ["Claude Opus 5.6 (98 games)", "GPT-6.3 Astra (206 games)"]
+  unit: "%"
+  scale: 20
+  rows:
+    - {label: "All-caps titles", values: [18.4, 6.3], p: "0.0020"}
+    - {label: "Real cities and OpenStreetMap", values: [16.3, 7.8], p: "0.0282"}
+    - {label: "Lamps, lanterns, lighthouses, bells", values: [14.3, 5.3], p: "0.0127"}
+    - {label: "Ocean, tide, water in titles", values: [11.2, 11.2]}
+    - {label: "Sun, dusk, light in titles", values: [9.2, 7.8]}
+    - {label: "Cozy, exploratory worlds", values: [8.2, 17.5], p: "0.0359"}
+  note: "Two-sided Fisher’s exact tests, unadjusted. The original chart reports four of the six p-values."
+
+quota:
+  title: How many games make it into the feed?
+  subtitle: Hypothetical weekly posts about AI browser games, assuming more people build and share during a launch and holiday reset.
+  scenarios:
+    - {name: Conservative, builders: 7.5, normal: 225, surge: 2730, normalgames: 2250, surgegames: 19500}
+    - {name: Base, builders: 12.1, normal: 2285, surge: 19963, normalgames: 15233, surgegames: 99815}
+    - {name: High, builders: 17.2, normal: 11558, surge: 87032, normalgames: 57792, surgegames: 348128}
+  note: "Illustrative assumptions. Each scenario uses its own scale."
+
+steam:
+  title: Steam releases and playtime
+  subtitle: Steam logged more releases each year, while a smaller share of playtime went to games released that year.
+  years: [2024, 2025, 2026]
+  series:
+    - {label: "Games released", values: [18395, 21134, 35554], scale: 40000}
+    - {label: "Playtime for new releases", values: [15, 14, 10], scale: 20, unit: "%"}
+  note: "SteamDB releases as of December 27, 2026. Steam Replay measures playtime through December 14 in 2026."

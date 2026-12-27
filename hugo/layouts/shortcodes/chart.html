@@ -1,0 +1,76 @@
+{{- $name := .Get 0 -}}
+{{- $data := index site.Data .Page.Params.charts $name -}}
+<figure class="chart" aria-labelledby="{{ $name }}-title">
+  <figcaption>
+    <strong id="{{ $name }}-title">{{ $data.title }}</strong>
+    {{ $data.subtitle }}
+  </figcaption>
+  {{ if $data.rows }}
+    {{ with $data.series }}
+      <div class="legend" aria-hidden="true">
+        {{ range . }}<span>{{ . }}</span>{{ end }}
+      </div>
+    {{ end }}
+    <dl class="plot">
+      {{ range $row := $data.rows }}
+        <div class="plot-row">
+          <dt>{{ .label }}{{ with .p }}<small>p = {{ . }}</small>{{ end }}</dt>
+          <dd>
+            {{ range $i, $value := .values }}
+              <div class="bar">
+                {{ with $data.series }}<span class="sr-only">{{ index . $i }} </span>{{ end }}
+                <i style="width: {{ mul 100 (div (float $value) $data.scale) }}%"></i>
+                <b>{{ $value }}{{ $data.unit }}{{ with $row.mark }}{{ . }}{{ end }}</b>
+              </div>
+            {{ end }}
+          </dd>
+        </div>
+      {{ end }}
+    </dl>
+    <div class="axis" aria-hidden="true">
+      {{ range seq 0 5 }}<span>{{ mul . (div $data.scale 5) }}{{ $data.unit }}</span>{{ end }}
+    </div>
+  {{ else if $data.scenarios }}
+    <fieldset class="scenarios">
+      <legend class="sr-only">Estimate scenario</legend>
+      {{ range $i, $case := $data.scenarios }}
+        <label>
+          <input type="radio" name="{{ $name }}" {{ if eq .name "Base" }}checked{{ end }}>
+          <span>{{ .name }}</span>
+        </label>
+        <div class="estimate">
+          <p><b>{{ printf "%.1f" (div (float .surge) .normal) }}×</b> as many posts with {{ .builders }} million paid builders</p>
+          <dl>
+            {{ range slice (dict "week" "Normal week" "posts" .normal) (dict "week" "Launch and reset week" "posts" .surge) }}
+              <div>
+                <dt>{{ .week }}</dt><dd>{{ lang.FormatNumber 0 .posts }} posts</dd>
+                <i style="width: {{ mul 100 (div (float .posts) $case.surge) }}%"></i>
+                <small>≈ {{ lang.FormatNumber 0 (div (float .posts) 7) }} per day · {{ lang.FormatNumber 1 (div (float .posts) 1008) }} every 10 minutes</small>
+              </div>
+            {{ end }}
+          </dl>
+        </div>
+      {{ end }}
+    </fieldset>
+  {{ else }}
+    <div class="multiples">
+      {{ range $series := $data.series }}
+        <section>
+          <h4>{{ .label }}</h4>
+          <dl>
+            {{ range $i, $year := $data.years }}
+              {{ $value := index $series.values $i }}
+              <div>
+                <dt>{{ $year }}</dt>
+                <dd style="height: {{ mul 100 (div (float $value) $series.scale) }}%">
+                  <b>{{ lang.FormatNumber 0 $value }}{{ $series.unit }}</b>
+                </dd>
+              </div>
+            {{ end }}
+          </dl>
+        </section>
+      {{ end }}
+    </div>
+  {{ end }}
+  {{ with $data.note }}<small class="note">{{ . }}</small>{{ end }}
+</figure>

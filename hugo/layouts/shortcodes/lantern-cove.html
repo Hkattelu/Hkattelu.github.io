@@ -1,0 +1,18 @@
+{{- $harbor := resources.Get "images/mirage/harbor.png" -}}
+{{- $thumb := $harbor.Resize "1050x webp q87" -}}
+<figure class="harbor" id="lantern-cove">
+  <div class="harbor-evidence">
+    <a href="{{ $harbor.RelPermalink }}" aria-label="Enlarge the Lantern Cove harbor artwork">
+      <img src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" loading="lazy" alt="A moonlit harbor with lanterns over a shop door, a dark lighthouse and a treasure chest.">
+    </a>
+    <div>
+      <strong>In 20,000 stories</strong>
+      <dl>
+        {{ range slice (dict "word" "lighthouse" "pct" 51.2) (dict "word" "keeper" "pct" 48.1) (dict "word" "Mara" "pct" 16.7) }}
+          <div style="--share:{{ .pct }}%"><dt>{{ .word }}</dt><dd>{{ .pct }}%</dd></div>
+        {{ end }}
+      </dl>
+    </div>
+  </div>
+  <figcaption>Harbor artwork from <a href="https://lantern-cove.akartit.chatgpt.site/"><em>Lantern Cove</em> by AK</a>. The percentages show how often each word appeared in <a href="https://arxiv.org/pdf/2605.26492#page=2">Hamilton and Mimno’s stories</a>. One story can count toward all three.</figcaption>
+</figure>

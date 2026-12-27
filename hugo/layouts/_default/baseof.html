@@ -22,35 +22,38 @@
   <link href="/css/colors_and_type.css" rel="stylesheet">
   <link href="/css/styles.css" rel="stylesheet">
   <link href="/css/overrides.css" rel="stylesheet">
+  {{ block "postHead" . }}{{ end }}
   <script defer type="module">
-    import Webamp from "https://unpkg.com/webamp@^2/butterchurn";
-    document.addEventListener('DOMContentLoaded', () => {
+    const playerButton = document.getElementById('player-button');
+    async function openPlayer() {
+      const { default: Webamp } = await import("https://unpkg.com/webamp@^2/butterchurn");
       if (Webamp && Webamp.browserIsSupported()) {
         const container = document.getElementById('webamp-container');
+        container.style.display = '';
 
         const chillTracks = [
-          {
-            metaData: { artist: "C418", title: "Sweden" },
-            url: "/music/sweden.webm",
-            duration: 215
-          },
           {
             metaData: { artist: "Winamp", title: "Llama Whippin' Intro" },
             url: "https://cdn.jsdelivr.net/gh/captbaritone/webamp@43434d82cfe0e37286dbbe0666072dc3190a83bc/mp3/llama-2.91.mp3",
             duration: 5.32
           },
           {
-            metaData: { artist: "Unknown", title: "Ambient Chill Mix" },
-            url: "/audio/music.mp3",
-            duration: 480
+            metaData: { artist: "C418", title: "Sweden" },
+            url: "/music/sweden.webm",
+            duration: 215.64
           },
           {
-            metaData: { artist: "Himanshu Kattelu", title: "Beneath the Mask" },
+            metaData: { artist: "Stream Cafe", title: "Ambient Chill Mix" },
+            url: "/audio/music.mp3",
+            duration: 1206.57
+          },
+          {
+            metaData: { artist: "Lyn", title: "Beneath the Mask" },
             url: "/music/beneath_the_mask.mp3",
             duration: 283
           },
           {
-            metaData: { artist: "Himanshu Kattelu", title: "Game Over" },
+            metaData: { artist: "Hephestos", title: "Game Over (LoFi Remix)" },
             url: "/music/game_over.mp3",
             duration: 286
           }
@@ -63,7 +66,7 @@
           },
           windowLayout: {
             main: { position: { left: 0, top: 0 } },
-            playlist: { position: { left: 0, top: 116 } },
+            playlist: { position: { left: 0, top: 116 }, size: { extraHeight: 1, extraWidth: 0 } },
             // For some reason this causes the whole thing to center 
             // which breaks it. It would be nice if this could be re-enabled.
             // milkdrop: {
@@ -74,15 +77,41 @@
           }
         });
 
-        webamp.renderWhenReady(container).then(() => {
-          webamp.store.dispatch({ type: "SET_VOLUME", volume: 20 });
-        });
+        await webamp.renderWhenReady(container);
+        webamp.store.dispatch({ type: "SET_VOLUME", volume: 20 });
 
         webamp.onClose(() => {
-          if (container) container.style.display = 'none';
+          container.style.display = 'none';
+          if (playerButton) {
+            playerButton.setAttribute('aria-expanded', 'false');
+            webamp.dispose();
+          }
         });
-      }
-    });
+      } else if (playerButton) playerButton.hidden = true;
+    }
+
+    if (playerButton) {
+      playerButton.hidden = false;
+      playerButton.addEventListener('click', async () => {
+        const show = playerButton.getAttribute('aria-expanded') !== 'true';
+        const player = document.getElementById('webamp');
+        if (player) {
+          player.hidden = !show;
+        } else {
+          playerButton.disabled = true;
+          try {
+            await openPlayer();
+          } catch {
+            playerButton.textContent = 'Player unavailable';
+            return;
+          }
+          playerButton.disabled = false;
+        }
+        playerButton.setAttribute('aria-expanded', String(show));
+      });
+    } else {
+      openPlayer();
+    }
   </script>
 </head>
 
@@ -97,6 +126,9 @@
       <a href="/blog/">Posts</a>
       <a href="/art/">Art</a>
       <a href="/me/">About</a>
+      {{ if eq .Type "feature" }}
+        <button id="player-button" type="button" aria-expanded="false" hidden>Music player</button>
+      {{ end }}
     </nav>
   </header>
   <main class="site-main">

@@ -1,0 +1,52 @@
+{{- $key := .Get 0 -}}
+{{- $items := index site.Data.mirage_posts $key -}}
+<figure class="comparison" id="compare-{{ $key }}">
+  <div class="comparison-pair">
+    {{ range $items }}
+      {{ $post := .post }}
+      {{ if .status }}{{ $post = printf "https://x.com/%s/status/%s" .handle .status }}{{ end }}
+      {{ $source := .source }}
+      {{ if not .credit }}{{ $source = printf "https://neongamewall.com/game/%s" .source }}{{ end }}
+      <div class="comparison-item">
+        <a class="post-credit" href="{{ $post }}" title="{{ .name }}">
+          <span>{{ if .handle }}@{{ .handle }}{{ else }}{{ .name }}{{ end }}</span>
+          {{ with .date }}<time datetime="{{ . }}" title="2026 · UTC">{{ time.Format "Jan 2" . }}</time>{{ end }}
+          <span>{{ .linkLabel | default "Post on X" }} ↗</span>
+        </a>
+        {{ if .quote }}
+          <blockquote cite="{{ $post }}">“{{ partial "highlight-phrases.html" (dict "text" .quote "phrases" .highlights) }}”</blockquote>
+        {{ end }}
+        {{ with .controls }}
+          <div class="game-keys">
+            <span><kbd aria-label="Left arrow">←</kbd><kbd aria-label="Right arrow">→</kbd> Steer</span>
+            <span><kbd aria-label="Up arrow">↑</kbd> {{ .up }}</span>
+            <span><kbd>Space</kbd> {{ .space }}</span>
+          </div>
+        {{ end }}
+        {{ with .bindings }}
+          <div class="game-keys">
+            {{ range . }}<span><kbd>{{ index . 0 }}</kbd> {{ index . 1 }}</span>{{ end }}
+          </div>
+        {{ end }}
+        {{ partial "comparison-frame.html" (dict "image" .image "alt" .alt "label" (printf "screenshot of %s" .game)) }}
+        <div class="frame-credit">
+          <strong>{{ partial "highlight-phrases.html" (dict "text" .game "phrases" .titleHighlights) }}</strong>
+          <a href="{{ $source }}">{{ .credit | default "NeonGameWall" }} ↗</a>
+        </div>
+      </div>
+    {{ end }}
+  </div>
+  {{ $first := index $items 0 }}
+  {{ if or $first.titleScreen $first.playScreen }}
+    <details class="title-frames">
+      <summary>Compare the {{ if $first.titleScreen }}title screens{{ else }}gameplay{{ end }}</summary>
+      <div>
+        {{ range $items }}
+          {{ $view := cond (isset . "playScreen") "gameplay" "title screen" }}
+          {{ partial "comparison-frame.html" (dict "image" (or .titleScreen .playScreen) "alt" (or .titleAlt .playAlt) "label" (printf "%s %s" .game $view)) }}
+        {{ end }}
+      </div>
+    </details>
+  {{ end }}
+  <figcaption>{{ .Inner | markdownify }} <a class="pair-link" href="#compare-{{ $key }}" aria-label="Link to this comparison" title="Link to this comparison">#</a></figcaption>
+</figure>

@@ -1,0 +1,5 @@
+{{- $photo := resources.Get (printf "images/mirage/%s" .image) -}}
+{{- $small := $photo.Resize "800x webp q84" -}}
+<a class="frame" href="{{ $photo.RelPermalink }}" aria-label="Enlarge {{ .label }}">
+  <img src="{{ $small.RelPermalink }}" width="{{ $small.Width }}" height="{{ $small.Height }}" loading="lazy" decoding="async" alt="{{ .alt }}">
+</a>

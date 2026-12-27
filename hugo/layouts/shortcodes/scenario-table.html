@@ -1,0 +1,10 @@
+{{- $cases := (index site.Data .Page.Params.charts).quota.scenarios -}}
+| Estimate |{{ range $cases }} {{ .name }} |{{ end }}
+| :--- |{{ range $cases }} ---: |{{ end }}
+| Paid builders |{{ range $cases }} {{ .builders }}M |{{ end }}
+| Games in a normal week |{{ range $cases }} {{ lang.FormatNumber 0 .normalgames }} |{{ end }}
+| Posts in a normal week |{{ range $cases }} {{ lang.FormatNumber 0 .normal }} |{{ end }}
+| Posts per day in a normal week |{{ range $cases }} {{ lang.FormatNumber 0 (div (float .normal) 7) }} |{{ end }}
+| Games in a surge week |{{ range $cases }} {{ lang.FormatNumber 0 .surgegames }} |{{ end }}
+| Posts in a surge week |{{ range $cases }} {{ lang.FormatNumber 0 .surge }} |{{ end }}
+| Posts per 10 min during the surge |{{ range $cases }} {{ lang.FormatNumber 1 (div (float .surge) 1008) }} |{{ end }}

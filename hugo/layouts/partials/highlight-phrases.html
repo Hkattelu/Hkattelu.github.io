@@ -1,0 +1,12 @@
+{{- /* Keep the excerpt as plain text. Match each phrase in reading order. */ -}}
+{{- $rest := .text -}}
+{{- range .phrases -}}
+  {{- $parts := split $rest . -}}
+  {{- if lt (len $parts) 2 -}}
+    {{- errorf "Missing or out-of-order highlight %q in %q" . $.text -}}
+  {{- end -}}
+  {{- $before := index $parts 0 -}}
+  {{- $before }}<mark>{{ . }}</mark>
+  {{- $rest = strings.TrimPrefix (print $before .) $rest -}}
+{{- end -}}
+{{- $rest -}}

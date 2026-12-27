@@ -1,0 +1,30 @@
+{{- $high := (resources.Get "images/mirage/ocean-30.jpg").Resize "1320x webp q88" -}}
+{{- $low := (resources.Get "images/mirage/ocean-2.jpg").Resize "1320x webp q88" -}}
+<figure class="elevation" id="sun-elevation">
+  <div class="sky-split">
+    <img src="{{ $low.RelPermalink }}" width="{{ $low.Width }}" height="{{ $low.Height }}" loading="lazy" alt="At 2° the sun sits on the horizon behind a dark cube, with a bright orange reflection on the sea.">
+    <img src="{{ $high.RelPermalink }}" width="{{ $high.Width }}" height="{{ $high.Height }}" loading="lazy" alt="At 30° the same cube and water are a pale blue in broad daylight.">
+    <span class="high-sun">30°</span><span class="low-sun">2°</span>
+    <span class="split-handle" aria-hidden="true"></span>
+    <input type="range" min="0" max="100" value="47" aria-label="Percentage showing the 30 degree sun" aria-describedby="sky-caption" hidden>
+  </div>
+  <figcaption id="sky-caption"><span class="sky-hint" hidden>Drag the divider. </span>The same frame of the <a href="https://threejs.org/examples/webgl_shaders_ocean.html">Three.js ocean example</a> at two sun angles. The sunset on the right is the default.</figcaption>
+</figure>
+<script>
+  (() => {
+    const figure = document.getElementById('sun-elevation');
+    const slider = figure.querySelector('input');
+    const daylight = figure.querySelector('.high-sun');
+    const sunset = figure.querySelector('.low-sun');
+    const update = () => {
+      figure.style.setProperty('--cut', slider.value + '%');
+      daylight.hidden = slider.valueAsNumber < 20;
+      sunset.hidden = slider.valueAsNumber > 80;
+      slider.setAttribute('aria-valuetext', slider.value + '% daylight, ' + (100 - slider.value) + '% sunset');
+    };
+    slider.addEventListener('input', update);
+    slider.hidden = false;
+    figure.querySelector('.sky-hint').hidden = false;
+    update();
+  })();
+</script>

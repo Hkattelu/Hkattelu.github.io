@@ -1,0 +1,10 @@
+{{- $key := .Get 0 -}}
+<div class="post-lines" id="compare-{{ $key }}">
+  {{ range index site.Data.mirage_posts $key }}
+    {{ $post := printf "https://x.com/%s/status/%s" .handle .status }}
+    <p>
+      <a href="{{ $post }}">{{ .name }} ↗</a>
+      <q cite="{{ $post }}">{{ partial "highlight-phrases.html" (dict "text" .quote "phrases" .highlights) }}</q>
+    </p>
+  {{ end }}
+</div>

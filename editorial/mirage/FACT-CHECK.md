@@ -1,0 +1,72 @@
+# The Overnight Dream Game Mirage
+
+**Prepublication review · December 27, 2026 · Keep in draft**
+
+The paired posts make a good case that a pitch can become a template. They do not establish that two strangers independently invented the same game, or that a particular model caused the resemblance. The opening city pair shares a source of inspiration. Both [Asadbek](https://neongamewall.com/game/ride-around-sf) and [Agam](https://neongamewall.com/game/fly-around-sg) point back to [Bike Around NYC](https://neongamewall.com/game/bike-around-nyc).
+
+**Recommendation** — Keep the examples and the dated Steam figures. If the underlying research files cannot be supplied, remove the title, motif and model charts and the quantitative claims attached to them before publication. The quota chart and table could stay as an explicitly hypothetical exercise if the assumptions are explained. The draft currently flags these areas in place.
+
+[Read the local draft](http://localhost:1313/blog/the-overnight-dream-game-mirage/) · [Check all 137 original URLs](SOURCES.md) · [Review post and screenshot credits](VISUAL-SOURCES.md) · [Reproduce the arithmetic](check_numbers.py)
+
+## Claims to hold
+
+| Original claim | Finding | What would support it |
+| --- | --- | --- |
+| 397 unbiased games from six continents, December 11–26 | The four subgroups sum to 397. The [gallery is curated](https://neongamewall.com/how-we-check), several examples are from earlier months, and some are updates or ports. No geographic or independence evidence. | Dated exports with stable IDs, provenance, inclusion rules, regions, version handling, creator deduplication and model labels. |
+| A 1,383-title baseline, a complete 507-title control and a two-game creator cap | Neither list nor the capped rerun was available. Age, language, genre, geography and platform can all affect the vocabulary. | Both lists and the filtered versions, dates, creator IDs and a definition of a comparable human game. |
+| Places 49.9–54.9×, tides and after- 14–38.3×, lamps 24.3–31.4×, sun 12.8–17.4×, water 7.2–11.1×, Last 6.3×, fantasy stems over 24× | Only the chart values and assertions survive. The zero-match correction, alternate control and false discovery rate claims cannot be reproduced. | Word rules including compounds, raw hits and misses for every group, the ratio formula, zero-cell treatment, full test family and adjustment procedure. |
+| Type-token ratio .867 versus .896, about two standard deviations apart | A difference of .029. No way to verify the variance or 500 draws of 250. | Tokenization, sampling code, seeds and resampled distributions. |
+| Six independent title clusters and 12 matching games | 12/397 = 3.02% if counted correctly. The examples mix exact titles, stems, locations and older releases. | Six named pairs within the window and evidence they are different projects. Independence requires separate evidence. |
+| Six templates cover 207 games | 207/397 = 52.14%. The figure shows seven overlapping categories. The rounded shares imply counts of 90, 81, 39, 37, 33, 31 and 31. Their union cannot be recovered. | Game-by-category flags and a definition of the asserted six-template union. |
+| Every Tide/Wake/Sea game depicts water, and 31%, 29% and 74% of other name groups predict scenes or genres | [Hollow Wake](https://neongamewall.com/game/hollow-wake) takes place on a spaceship. [TIDELESS](https://vibegamer.io/game/tideless) has a dried sea. These examples undermine the universal rule. Sample membership and denominators are unknown. | Publish each list of matches and the coding decisions. Separate directory prose from what appears in the game. |
+| No Amber titles, 11 amber descriptions and over 24× Ember | 11/397 = 2.77% conditionally. [Ember & Tide](https://ember-and-tide.doernaz.chatgpt.site/) is a restaurant site. [fal](https://fal.ai/learn/tools/how-to-build-a-game-with-gpt-6-astra) explicitly specifies that color. | Searchable title and description exports, with source text separated from generated prompts and editorial descriptions. |
+| 48.3% concealed effort or omitted a link, 50% hobbyists, 6.7% labs, 16.7% funnels and 26.6% engagement farmers | The four shares total 100%. The sample size, records, dates, categories and overlap are absent. Missing links cannot establish concealment or motive. | Original post list, dated captures, deduplication and a coding rubric for observable features. Remove motive claims without direct evidence. |
+| Almost nobody plays the games | [Paris Metro Driver](https://www.aigameshare.com/games/paris-metro-driver) describes a run of 1–5 minutes. This is neither an average nor a retention measure. Steam aggregates cover a different population. | Comparable unique-player, session and return-cohort data for browser games. |
+
+## What the arithmetic does establish
+
+Each reported percentage in the model figure maps to a unique integer count at the stated group size, assuming ordinary rounding. A two-sided Fisher exact test reproduces all four printed p-values. Two additional tests are shown to avoid spotlighting only the small values.
+
+| Trait | Opus, 98 games | Astra, 206 games | Recomputed p | Original |
+| --- | ---: | ---: | ---: | --- |
+| Uppercase titles | 18 | 13 | .002006 | .0020 |
+| Cities | 16 | 16 | .028237 | .0282 |
+| Lights and bells | 14 | 11 | .012689 | .0127 |
+| Water titles | 11 | 23 | 1.000000 | Omitted |
+| Sun and light titles | 9 | 16 | .660942 | Omitted |
+| Cozy worlds | 8 | 36 | .035925 | .0359 |
+
+Both water shares round to 11.2%. The underlying fractions differ. Treat the tests as exploratory. We cannot assess model attribution, related projects, shared prompts or how many other traits were tested. None of the math demonstrates a model preference.
+
+The [chart inputs](../../hugo/data/mirage.yaml) label the 7.5M, 12.1M and 17.2M builder counts as scenario inputs. There are no source totals, cross-product overlap estimates or adoption rates. In the middle case the assumed share of games posted rises from 15% to 20%. Dividing 19,963 by 2,285 gives **8.74× for posts**. Dividing 99,815 by 15,233 gives **6.55× for games**. The surge would mean about 2,852 posts per day or 19.8 per ten minutes, averaged over the entire week. These are hypothetical totals, not observed traffic.
+
+Run `python editorial/mirage/check_numbers.py` from the repository root with PyYAML installed. The script reads the chart values and checks the computations. It contains no reconstructed game records.
+
+## Changes made in the draft
+
+- Checked both [Dead Signal title screens and opening views](http://localhost:1313/blog/the-overnight-dream-game-mirage/#compare-signal). [Luke Stuart](https://dropday.ai/c/dead-signal) and [KT](https://thisisgamethailand.com/news/dead-signal-tokyo-crossing/) mention GPT-6.3 Astra. Only KT’s post is translated, from Japanese. The eight days separate the dated posts. The examples establish no conclusion about who chose the names or whether either creator saw the other game.
+- Verified the keyboard similarities in [Low Sun 3.0](https://neongamewall.com/game/low-sun) and [Low Sun on a longboard](https://neongamewall.com/game/low-sun-longboard). The latter uses a slide to slow down. The [paired comparison](http://localhost:1313/blog/the-overnight-dream-game-mirage/#compare-sun) labels the actions separately and avoids attributing development to the person who shared the longboard demo.
+
+- Verified a continuous 23-word match in the published racing prompts from [Token Gremlin](https://agentplugins.pro/ai-games/gpt-6-3-astra/cyberpunk-open-world-racing/) and [Ali Romman](https://agentplugins.pro/ai-games/gpt-6-3-astra/one-shot-cyberpunk-city-racer/). The launch captions differ. A separate comparison of [Token Gremlin](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132062028676112460) and [August](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133580606076297447) yielded two identical archived prompt bodies, 112 and 122 words. The draft limits that claim to the archive. No claim about who wrote the wording first or how it spread is warranted.
+- Verified the dates for [BananaOfMercy’s camera update](https://x.com/BananaOfMercy/status/2132060849145819221) and [Raster Rain’s announcement](https://x.com/RasterRain/status/2135327258609156525). They were nine calendar days apart in UTC. BananaOfMercy’s [seven days of testing](https://x.com/BananaOfMercy/status/2123037856398733438) refer to the earlier build in November.
+- Compared [Frostline](https://frostline-ski.vercel.app/) and [Frostline Wildrun](https://frostline-coral.vercel.app/) in play and on their opening screens. The full names differ. The ski capture uses the optional chase camera, as disclosed in the article. The [wider search](VISUAL-SOURCES.md) selected examples for resemblance and cannot establish prevalence.
+
+- Checked [Emberdeep](VISUAL-SOURCES.md#emberdeep) against both title screens. Both use the word “descent.” One project dates back to October, so this pair cannot establish a December collision.
+- Verified that the two [Mothlight](VISUAL-SOURCES.md#mothlight) games use opposite hold actions. Both disclose AI assistance, but only one identifies a model in the sources reviewed.
+- Matched the [Dusk Patrol](VISUAL-SOURCES.md#dusk-patrol) control lists and gameplay views. The shared Claude credit appears in the project histories. One credit is for maintenance, so the role of the model in either game's design remains unclear.
+- Checked the two [Neon Breaker](VISUAL-SOURCES.md#neon-breaker) menus in Chinese and English. Their titles, layout and three bonus types coincide. AI use is unverified in both cases. The draft explicitly limits the comparison to what is visible.
+- Checked the earlier wingsuit openers and [boat pitches](http://localhost:1313/blog/the-overnight-dream-game-mirage/#compare-boats) against four distinct accounts. The two boat posts use the same thirteen-year figure for different things. A [community note on Harukjan’s post](https://teapawt.org/Haruk9an/status/2132571670464356584) disputes the timeline. The posts document the sales pitch. They cannot establish the development times, technical equivalence to GTA VI or who inspired whom. [Sources and original frames](VISUAL-SOURCES.md).
+- Replaced the composite “dream game” quotation with linked excerpts. The earlier childhood comparison pairs Lovis Odin’s X post with [Tim Potter’s project notes](https://timpotter.dev/projects/astra-rally/). Both name Burnout and single out crashes. I found no verified pair in which both authors claim to have independently invented an identical childhood dream game.
+- Corrected the viewpoint, dates and authorship for [Fall Line](https://neongamewall.com/game/fall-line), [FALL LINE](https://neongamewall.com/game/fall-line-raster-rain) and [Low Sun](https://neongamewall.com/game/low-sun-longboard). Removed unsupported Apex Coast, Last Light and four-way Meridian claims. Several problematic links pointed to [Lantern Alley](https://vibegamer.io/game/lantern-alley), [Cookie Hunter](https://quimmedes.github.io/tidebloom/) or prompt galleries.
+- Rechecked the Paris pair. [OpenAI’s showcase](https://developers.openai.com/showcase/metro-paris) confirms all 16 lines for Ricouard. [AIGameShare](https://www.aigameshare.com/games/paris-metro-driver) lists 16 plus a Line 18 preview for Nil Ni. The linked posts are dated December 11 and 12 UTC. Both images show Line 6. The words come from the title screen and listing, respectively. Only Ricouard’s project claims live transit data.
+- Matched the [surfing pitches](http://localhost:1313/blog/the-overnight-dream-game-mirage/#compare-surf) and [rainy shooters](http://localhost:1313/blog/the-overnight-dream-game-mirage/#compare-rain) by visual details and wording. The two later surfing openers are both Leo’s. The quota percentages are anecdotal and have different denominators. See [evidence and image sources](VISUAL-SOURCES.md).
+- Separated evidence about [fiction](https://arxiv.org/abs/2605.26492) and [overrepresented words](https://arxiv.org/html/2510.15061) from theories about shaders and game design. The [ocean example](https://github.com/mrdoob/three.js/blob/dev/examples/webgl_shaders_ocean.html) uses a two-degree sun. No evidence connects every pictured game to that file.
+- Distinguished the [OpenAI increase](https://openai.com/index/introducing-gpt-6-3-astra/) from [Anthropic’s holiday offer](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion). The [18-project challenge](https://highsierralabs.github.io/End_of_week_challenge/) includes non-games. Prices, quotas and time estimates remain attributed to the people reporting them.
+- Corrected the Steam chart. [SteamDB](https://steamdb.info/stats/releases/) showed 35,554 releases to date, 68.23% above 2025. [Disclosure data](https://www.gamesradar.com/games/valve-doesnt-want-to-talk-about-it-but-steams-slop-problem-is-obvious-ai-disclosures-are-up-nearly-500-percent-in-2-years-and-most-games-never-crack-10-concurrent-players/) came from a smaller December 1 snapshot, 12,311/29,554 = 41.66%. [Steam Replay](https://shiftdelete.net/en/steam-replay-2026-playtime-new-releases-older-games) stops on December 14. These series have different denominators and cutoffs.
+- Corrected the “never ten players” claim. [Alinea](https://alineaanalytics.substack.com/p/steams-discoverability-crisis) counted games, demos and DLC in November. 82.70% did not exceed ten concurrent players in its observation period. [Next Fest rankings](https://howtomarketagame.com/2026/10/21/how-sloppy-is-the-october-2026-steam-next-fest/) cannot demonstrate that an algorithm suppressed AI games. The [review study](https://hcirxiv.org/2026.pacm-chiplay.71/) concerns perceived developer effort. The six-word quote ascribed to it was removed.
+
+## Review limits
+
+I checked the original links against accessible page text, metadata, indexed copies and supplementary sources. Some pages relied on JavaScript, blocked access or exposed only titles. The [source ledger](SOURCES.md) identifies those limits. I could not locate the row-level datasets in the available project materials, downloads or connected search. The supplied chart images let me check transcription and arithmetic only.
+
+The comparisons link to posts, project notes, menus and controls. Highlighting is editorial. Images are credited separately. [Check reuse permissions](VISUAL-SOURCES.md) before release. The report is outside Hugo.
