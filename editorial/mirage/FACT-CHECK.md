@@ -2,7 +2,7 @@
 
 **Prepublication review · December 27, 2026 · Keep in draft**
 
-The paired posts make a good case that a pitch can become a template. They do not establish that two strangers independently invented the same game, or that a particular model caused the resemblance. The opening city pair shares a source of inspiration. Both [Asadbek](https://neongamewall.com/game/ride-around-sf) and [Agam](https://neongamewall.com/game/fly-around-sg) point back to [Bike Around NYC](https://neongamewall.com/game/bike-around-nyc).
+The paired posts make a good case that a pitch can become a template. They do not establish that two strangers independently invented the same game, or that a particular model caused the resemblance. The opening [racing prompts](VISUAL-SOURCES.md#racing-prompts) share 23 consecutive words. The city pair that follows shares a source of inspiration. Both [Asadbek](https://neongamewall.com/game/ride-around-sf) and [Agam](https://neongamewall.com/game/fly-around-sg) point back to [Bike Around NYC](https://neongamewall.com/game/bike-around-nyc).
 
 **Recommendation** — Keep the examples and the dated Steam figures. If the underlying research files cannot be supplied, remove the title, motif and model charts and the quantitative claims attached to them before publication. The quota chart and table could stay as an explicitly hypothetical exercise if the assumptions are explained. The draft currently flags these areas in place.
 

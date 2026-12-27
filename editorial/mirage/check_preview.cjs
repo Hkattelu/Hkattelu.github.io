@@ -53,6 +53,7 @@ async function check(page) {
   assert.equal(await page.locator("figure.chart").count(), 5);
   assert.equal(await page.locator("table").count(), 2);
   assert.equal(await page.locator("figure.comparison").count(), 10);
+  assert.equal(await page.locator("figure.comparison").first().getAttribute("id"), "compare-racers");
   assert.equal(await page.locator("figure.comparison blockquote[cite]").count(), 14);
   assert.equal(await page.locator("figure.comparison mark").count(), 44);
   assert.equal(await page.locator("#surfing-posts mark").count(), 4);

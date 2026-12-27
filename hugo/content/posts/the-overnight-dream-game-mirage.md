@@ -13,17 +13,19 @@ description: "Two mountain bike games called Fall Line, two coastal rides called
 teaser: "Two mountain bike games called Fall Line, two coastal rides called Low Sun, and a very familiar way of announcing a browser game."
 ---
 
-I’d like to congratulate Singapore on getting an entire country up and running an hour and 42 minutes faster than it took San Francisco to get a scooter.
-
-{{< comparison "cities" >}}Both builders had seen [*Bike Around NYC*](https://neongamewall.com/game/bike-around-nyc) and wanted a version for home. In San Francisco’s defense, Asadbek says he had one agent working exclusively on gas stations. All 80 of them.{{< /comparison >}}
-
-Read enough of these posts and you can finish the sentence. With the prompts people posted under their racing demos, I could do the next 23 words.
+I was reading a prompt for a cyberpunk racing game on X when I realized I knew the next 23 words.
 
 {{< comparison "racers" >}}My favorite part of those 23 identical words is “from scratch.”{{< /comparison >}}
 
 Both cars are doing zero on a wet neon street. The controls are along the bottom and the speedometer is in the lower right. Token Gremlin got to cyberpunk on the [second prompt](https://agentplugins.pro/ai-games/gpt-6-3-astra/cyberpunk-open-world-racing/). Ali Romman [asked for it up front](https://agentplugins.pro/ai-games/gpt-6-3-astra/one-shot-cyberpunk-city-racer/).
 
 Then [August posted a third car](https://x.com/AugustCastilIo/status/2133580606076297447). In Jason Zhu’s archive, [Token Gremlin’s two prompts](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132062028676112460) and [August’s](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133580606076297447) match for **all 234 words**. The only difference is the label in the middle. Where one transcript says “Prompt 2,” the other says “and.”
+
+A week later I could do it with the launch posts, too.
+
+I’d like to congratulate Singapore on getting an entire country up and running an hour and 42 minutes faster than it took San Francisco to get a scooter.
+
+{{< comparison "cities" >}}Both builders had seen [*Bike Around NYC*](https://neongamewall.com/game/bike-around-nyc) and wanted a version for home. In San Francisco’s defense, Asadbek says he had one agent working exclusively on gas stations. All 80 of them.{{< /comparison >}}
 
 The December wave coincided with two model launches ten days apart. OpenAI released [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) on December 11, 2026. Anthropic followed with [Claude Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) on December 21. By Christmas, even the titles were repeating.
 
