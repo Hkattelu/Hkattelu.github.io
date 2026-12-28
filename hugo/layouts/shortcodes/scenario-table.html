@@ -1,4 +1,4 @@
-{{- $cases := (index site.Data .Page.Params.charts).quota.scenarios -}}
+{{- $cases := (index hugo.Data .Page.Params.charts).quota.scenarios -}}
 | Estimate |{{ range $cases }} {{ .name }} |{{ end }}
 | :--- |{{ range $cases }} ---: |{{ end }}
 | Paid builders |{{ range $cases }} {{ .builders }}M |{{ end }}

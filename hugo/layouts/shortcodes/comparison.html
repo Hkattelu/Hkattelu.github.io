@@ -1,5 +1,5 @@
 {{- $key := .Get 0 -}}
-{{- $items := index site.Data.mirage_posts $key -}}
+{{- $items := index hugo.Data.mirage_posts $key -}}
 <figure class="comparison" id="compare-{{ $key }}">
   <div class="comparison-pair">
     {{ range $items }}
