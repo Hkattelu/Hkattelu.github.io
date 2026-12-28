@@ -430,8 +430,8 @@ rain:
 paris:
   - game: Métro Paris
     name: Thomas Ricouard
-    post: https://developers.openai.com/showcase/metro-paris
-    linkLabel: Title screen
+    post: https://metro-paris-simulator.openai.chatgpt.site/
+    linkLabel: Play Métro Paris
     quote: "Take the controls or ride as a passenger across all 16 lines of the Paris Métro."
     highlights: ["ride as a passenger"]
     source: https://developers.openai.com/showcase/metro-paris
@@ -441,7 +441,7 @@ paris:
   - game: Paris Metro Driver
     name: Nil Ni
     post: https://www.aigameshare.com/games/paris-metro-driver
-    linkLabel: Game listing
+    linkLabel: Play Paris Metro Driver
     quote: "Watch trains from the platform, ride as a passenger or drive from the cab."
     highlights: ["ride as a passenger"]
     source: https://www.code2film.com/playbook/paris-metro-driver

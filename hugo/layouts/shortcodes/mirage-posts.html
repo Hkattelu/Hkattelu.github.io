@@ -1,0 +1,62 @@
+{{- /* Each nonempty source cell is a link. Shared posts survive removal of Frontier. */ -}}
+{{- $csv := .Page.Resources.Get "screened.csv" -}}
+{{- $rows := after 1 (transform.Unmarshal (dict "format" "csv") $csv) -}}
+{{- $counts := newScratch -}}
+{{- range $row := $rows -}}
+  {{- $date := index $row 0 -}}
+  {{- if and (ge $date "2026-12-11") (le $date "2026-12-26") -}}
+    {{- $counts.Add $date 1 -}}
+    {{- if or (index $row 3) (index $row 4) (index $row 6) (index $row 7) -}}
+      {{- $counts.Add (print $date "-other") 1 -}}
+    {{- end -}}
+    {{- if index $row 6 -}}{{- $counts.Add (print $date "-neon") 1 -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $windows := slice
+    (dict "name" "Day after launch" "first" 12 "days" 1 "step" 40 "dates" (slice "Astra · Dec 12" "Opus · Dec 22"))
+    (dict "name" "First six days" "first" 11 "days" 6 "step" 100 "dates" (slice "Astra · Dec 11–16" "Opus · Dec 21–26")) -}}
+{{- $sources := slice
+    (dict "name" "All five sources" "key" "")
+    (dict "name" "Without Frontier Games" "key" "-other")
+    (dict "name" "NeonGameWall alone" "key" "-neon") -}}
+<figure class="chart post-counts" aria-labelledby="post-chart-title">
+  <figcaption>
+    <strong id="post-chart-title">How many posts did I find after each launch?</strong>
+    Each X post counts once per bar, even if several sites picked it up.
+  </figcaption>
+  <fieldset class="scenarios">
+    <legend class="sr-only">Days to compare, in UTC</legend>
+    {{ range $i, $window := $windows }}
+      <label>
+        <input type="radio" name="post-window" aria-controls="period-{{ $i }}" {{ if not $i }}checked{{ end }}>
+        <span>{{ $window.name }}</span>
+      </label>
+      <div class="period" id="period-{{ $i }}">
+        <div class="legend" aria-hidden="true">{{ range $window.dates }}<span>{{ . }}</span>{{ end }}</div>
+        <dl class="plot">
+          {{ range $source := $sources }}
+            <div class="plot-row">
+              <dt>{{ $source.name }}</dt>
+              <dd>
+                {{ range $launch, $dates := $window.dates }}
+                  {{ $first := add $window.first (mul $launch 10) }}
+                  {{ $value := 0 }}
+                  {{ range seq $first (sub (add $first $window.days) 1) }}
+                    {{ $value = add $value ($counts.Get (printf "2026-12-%02d%s" . $source.key) | default 0) }}
+                  {{ end }}
+                  <div class="bar">
+                    <span class="sr-only">{{ $dates }}, </span>
+                    <i style="width: {{ div (mul $value 20.0) $window.step }}%"></i>
+                    <b>{{ $value }}</b><span class="sr-only"> posts</span>
+                  </div>
+                {{ end }}
+              </dd>
+            </div>
+          {{ end }}
+        </dl>
+        <div class="axis" aria-hidden="true">{{ range seq 0 5 }}<span>{{ mul . $window.step }}</span>{{ end }}</div>
+      </div>
+    {{ end }}
+  </fieldset>
+  <small class="note"><a href="{{ $csv.RelPermalink }}">All posts and directory links</a> · December 2026, UTC. The six-day view starts on launch day.</small>
+</figure>

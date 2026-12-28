@@ -142,65 +142,79 @@ Also, how did *Surf* and *SurfSaga* manage to list “the wave, sky, cliffs, sur
 
 ## Can you estimate how much quota is left over?
 
-Anyway, this is just my feed. I looked a bit more into NeonGameWall since it hosts a lot. [NeonGameWall explains how it picks games](https://neongamewall.com/how-we-check), and anything based on what makes it into a social feed has already been through a round of selection.
+Anyway, could you work backwards from the number of browser games posted every week and get some idea of how much quota people had left over?
 
-*[What would you expect to happen to the number of browser game posts as people get closer to their weekly reset?]*
+On December 12, [Mr Tactical](https://x.com/MrTacticalX/status/2131780630589350290) posted a stealth game that he said took [about 90% of his weekly limit](https://www.whatpeoplemade.com/i/astra-6-3-ran-11-hours-and-built-a-game-with-5-maps-and-350290.html). Less than four hours later, [Alex Nguyen](https://x.com/alexcooldev/status/2131840938893087001) posted a tower defense game that took [5% of his](https://www.whatpeoplemade.com/i/3d-tower-defense-game-built-with-5-of-weekly-codex-limit-087001.html). Both used Astra 6.3. I have no idea if they were even paying for the same plan, let alone what either of them would’ve done with those tokens otherwise.
 
-The table counts distinct X posts linked from five sources on the day after each model launch, including updates and some non-game demos. Each post counts once per row even if several sites linked to it.
+Even figuring out how many games got posted turned out to be a bit of a pain.
 
-| Where I looked | Dec 12 | Dec 22 |
-| :--- | ---: | ---: |
-| All five sources combined | 198 | 50 |
-| Leaving out Frontier Games | 75 | 50 |
-| Just NeonGameWall | 10 | 23 |
+On December 27 I pulled the X posts linked from five sites that collect these things. After getting rid of duplicates I had [**1,623 posts from 1,103 accounts**](screened.csv). I went through all 235 previews in the two AgentPlugins galleries and compared the [43 entries that included prompts](prompts.csv). And if you’re wondering why there are so many pictures of people coming down mountains in this article, I was literally searching the titles for things like skiing and downhill biking.
 
-Frontier Games was the only source for 123 of the December 12 posts and none of the December 22 posts, which helps explain why the first two rows look so different.
+Of the 706 posts I found between December 11 and 26, **612 only turned up on one site**. That becomes a bit of a problem when you try to compare the day after Astra came out with the day after Opus came out.
 
-<details class="examples">
-<summary>Where the counts came from</summary>
+{{< mirage-posts >}}
 
-The [248 links in the spreadsheet](posts.csv) came from [What People Made](https://www.whatpeoplemade.com/), [Frontier Games](https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml), the [Astra](https://github.com/JackChen-me/awesome-gpt-6.3-astra-games) and [Opus](https://github.com/JackChen-me/awesome-claude-opus-5.6-games) lists grouped together as GameLists, [NeonGameWall](https://neongamewall.com/) and [Player1AI](https://player1ai.com/). Dates come from the X post IDs in UTC.
+I could write a pretty convincing tweet about how Astra got almost four times as many posts as Opus. Unfortunately, [the Frontier Games list stops on December 13](https://github.com/theolundqvist/frontier-games/blob/13118d66ba0c4af2dd5aefaceb5caaa3e3d1f8ae/data/games.yaml), over a week before Opus came out. I found 123 of the 198 posts on the 12th there and nowhere else. Had I stuck to NeonGameWall, I could’ve written a tweet about how Opus got more than twice as many posts as Astra.
 
-The December 27 collection favored particular genres and the sites cover different dates. Even a single project can turn up twice, as Thomas Ricouard’s *Afterlight* did on [December 12](https://x.com/Dimillian/status/2131676819099361417) and [December 22](https://x.com/Dimillian/status/2135276440866496993) after [an update](https://neongamewall.com/game/afterlight).
-
-</details>
+And Thomas Ricouard’s [*Afterlight*](https://neongamewall.com/game/afterlight) shows up twice because he posted it on [December 12](https://x.com/Dimillian/status/2131676819099361417) and [updated it on the 22nd](https://x.com/Dimillian/status/2135276440866496993).
 
 <details class="examples">
 <summary>How much quota would 100 posts represent?</summary>
 
-Suppose 10,000 people on the same plan post 100 games in a week, each made to use up spare quota. For this example, assume each game takes [the 4% of a weekly allowance Binkg reported for *Blackout District*](https://x.com/dummerspast39/status/2135111025188065743).
+Suppose I’m following 10,000 subscribers on the same plan. In a week I see 100 different games made to use up spare quota. Let’s assume each took [4% of a weekly allowance, as Binkg reported for *Blackout District*](https://x.com/dummerspast39/status/2135111025188065743).
 
-- If people post one game in ten, 1,000 games would use 40 full weekly allowances, or **0.4%** of the group’s quota.
-- If people post one in a hundred, 10,000 games would use 400 full weekly allowances, or **4%** of the group’s quota.
+If I’m seeing one game in ten, that’s 1,000 games at 4% each, or 40 full weekly allowances. That works out to **0.4%** of the group’s quota. If I only see one in a hundred, I get **4%**.
 
-Both estimates depend on an assumed posting rate and leave out any quota that actually expires unused.
+I made up both rates, and neither one tells me how much quota actually expired.
 
 </details>
 
-*[How would you test this when Anthropic’s promotion ends on January 3, given that people are also coming back from the holidays?]*
+If I wanted to test my theory, I’d ask people to share their usage graphs and when they started working on each game. I’d expect to see a lot more games started in the last few hours before a reset on weeks when they had a ton of quota left. If all we see is a drop in posts after [the holiday bonus ends on January 3](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion), my first guess would be that everybody went back to work.
+
+The funny thing is that if I do manage to blow my remaining 58% on a surfing game on Friday night, you’ll see one more game on your feed and I’ll have **zero** quota expire.
 
 ## Who plays them?
 
-On December 11, [Thomas Ricouard](https://x.com/Dimillian/status/2131480908460957867) posted his Paris Métro simulator and the next day [Nil Ni](https://x.com/_nilni/status/2131881125442420767) shared *Paris Metro Driver*. Both cover all 16 lines.
+On December 11, [Thomas Ricouard](https://x.com/Dimillian/status/2131480908460957867) posted his Paris Métro simulator and the next day [Nil Ni](https://x.com/_nilni/status/2131881125442420767) shared his. You can drive all 16 lines in both [Thomas’s *Métro Paris*](https://metro-paris-simulator.openai.chatgpt.site/) and [Nil’s *Paris Metro Driver*](https://www.aigameshare.com/games/paris-metro-driver).
 
 {{< comparison "paris" >}}Both screenshots show Line 6, one on the Pont de Bir-Hakeim and the other at Trocadéro.{{< /comparison >}}
 
-[*Paris Metro Driver*](https://www.aigameshare.com/games/paris-metro-driver) had 1,165 plays and just under 38 hours of playtime in AIGameShare’s December 28 snapshot of the last 30 days, or about **two minutes a play**.
+Now, if you tried both games just to see how similar they are, I’ve already found a player for each of them.
+
+[AIGameShare actually shows you how long people played Nil’s game](https://www.aigameshare.com/games/paris-metro-driver#activity-title). When I checked on December 28, it had recorded 1,261 plays and 42 hours and 27 minutes of playtime over the last 30 days, or about two minutes a play. I couldn’t find equivalent numbers for Thomas’s game.
+
+{{< metro-plays >}}
+
+December 17 and 27 both had exactly 67 plays, but people spent almost two and a half times as long playing on the 17th. What I’d love to know is how many of the people who drove a train that day were still driving trains ten days later.
+
+As a game developer I’m probably a terrible person to have in your analytics. If I’m making a surfing game I have a very good reason to open all six of the ones I linked earlier, and once I’ve figured out how you did the water I’m going right back to working on mine.
 
 ## What about Astrocade?
 
-On December 9, [Astrocade announced a $60 million round](https://www.astrocade.com/blog/astrocade-125-million-funding) co-led by Sequoia and Peak XV, bringing its total funding to $125 million.
+So was it silly of Sequoia to [co-lead a $60 million round in Astrocade with Peak XV](https://www.astrocade.com/blog/astrocade-125-million-funding), bringing the total raised to $125 million?
 
-[Sequoia describes Astrocade](https://sequoiacap.com/companies/astrocade) as a place to create and discover games. The last column shows plays per monthly player using [Astrocade’s figures](https://www.astrocade.com/blog/astrocade-125-million-funding).
+I can’t think of a much more tempting place to dump my leftover quota. I can [publish straight from Codex or Claude Code](https://www.astrocade.com/blog/introducing-astrocade-mcp) and Astrocade will [put my game in front of a random sample of its players](https://www.astrocade.com/blog/analytics-transforming-creation). Do you know how hard it is to get a bunch of strangers to playtest an indie game?
+
+If you look at [how Astrocade pitches the iPhone app to players](https://www.astrocade.com/blog/astrocade-now-on-ios), it’s a quick race on the bus or a puzzle while you’re waiting for a friend. [Sequoia’s David Cahn](https://x.com/DavidCahn6/status/2130742601351610419) actually compares the way people use Astrocade to TikTok. I think the competition here is whatever you’d normally be scrolling through on the bus.
+
+I think that’s a pretty reasonable bet for [Sequoia](https://sequoiacap.com/companies/astrocade/) to make. If you play a different surfing game on your commute every morning for six days, Astrocade has a daily player and each of those six developers has a player who never came back. And if I blow the rest of my Codex allowance making you a seventh one, I’m the one paying for the privilege of keeping Astrocade’s feed full.
+
+In its [December 9 funding announcement](https://www.astrocade.com/blog/astrocade-125-million-funding), Astrocade gave figures for two months, both well before the holiday promotions. I added the last column.
 
 | Month | Monthly players | Plays | Plays per player |
 | :--- | ---: | ---: | ---: |
 | May 2026 | About 5 million | 140 million | About 28 |
-| October 2026 | Over 15 million | 350 million | About 23 or fewer |
+| October 2026 | Over 15 million | 350 million | Under 23⅓ |
 
-The monthly totals don’t tell us how many of the people who played in May came back in October, or how often they came back to play a different game.
+The audience roughly tripled while plays per player appear to have gone down. I could rack up 23 plays in one sitting checking out what other developers are making. Someone else could come back on 23 separate days and we’d look identical in that last column.
 
-*[How would you evaluate Sequoia’s investment if players kept coming back to Astrocade but never played the same game twice?]*
+[Cahn also says](https://x.com/DavidCahn6/status/2130742601351610419) that “many users” spend an hour a day playing. Out of 15 million people, how many is “many”?
+
+I’m pretty skeptical of the **350 million plays**, especially since Astrocade gets a lot pickier about what counts as a play when it comes time to pay developers. To qualify for the [creator program](https://www.astrocade.com/create/earn) you need 100,000 “significant plays,” which means [somebody stuck around for at least 30 seconds](https://www.astrocade.com/blog/analytics-transforming-creation). How many of October’s plays made it that far?
+
+I’m also curious how many plays came from developers testing their own games, bots or people farming engagement by agreeing to play each other’s games. Astrocade’s [creator contest rules](https://www.astrocade.com/contests/100k-creator-contest-2026/rules) exclude starts in the editor and let it throw out self-plays, bots, click farms and play swaps. I couldn’t find anything in the funding announcement about which of those filters applied to October’s numbers or how many plays they’d remove.
+
+[Astrocade already tracks return visits and how much people interact with a game](https://www.astrocade.com/blog/hardest-recommendation-problem-in-tech). If I were sitting in on that Sequoia meeting I’d want to see a graph for each week’s new players, leaving out anybody who’d published a game. **What percentage came back the following week and spent at least 30 seconds playing somebody else’s game?**
 
 ## A personal note
 
@@ -211,3 +225,43 @@ I think my feed could’ve filled up with browser games over Christmas just from
 *[What did you spend way too much time tweaking just for your own amusement?]*
 
 I mean, if I told you I was going to spend Friday night making a surfing game and you sent me all six links from earlier in this article, I’d probably thank you and spend Friday night making a surfing game anyway.
+
+## Appendix and sources
+
+- {{< source-index >}} including the posts, games and screenshot credits in the comparisons.
+- [All 1,623 posts with links to the directories that listed them](screened.csv) and [just the 248 posts from December 12 and 22](posts.csv).
+- [The 43 prompt entries and their matches](prompts.csv). Each match appears on both rows so you can follow it in either direction.
+- [Daily plays and minutes for *Paris Metro Driver*](paris-activity.csv) and [the live activity chart](https://www.aigameshare.com/games/paris-metro-driver#activity-title).
+- [Python script to check the counts](check-counts.py). Save it alongside the four data files above and run `python check-counts.py`. It uses the saved numbers and links, so you don’t need an X account.
+
+<details class="examples">
+<summary>Which sites did I check and what counts as a duplicate?</summary>
+
+The December 27 snapshot covers posts dated August 24 through December 27, 2026. Here’s how many distinct X posts I found in each source.
+
+| Source | Posts |
+| :--- | ---: |
+| [Frontier Games](https://github.com/theolundqvist/frontier-games/blob/13118d66ba0c4af2dd5aefaceb5caaa3e3d1f8ae/data/games.yaml) | 648 |
+| [What People Made](https://www.whatpeoplemade.com/) | 559 |
+| AgentPlugins’ [Astra](https://agentplugins.pro/ai-games/gpt-6-3-astra/) and [Opus](https://agentplugins.pro/ai-games/claude-opus-5-6/) galleries together | 235 |
+| [NeonGameWall](https://neongamewall.com/how-we-check) | 193 |
+| [Player1AI](https://player1ai.com/) | 161 |
+
+That adds up to 1,796 because, for example, four sites linked to [the same post about *Slopwater*](https://x.com/theo/status/2131472985521607127). I counted each post ID once, took its date in UTC from the ID and ignored capitalization when counting handles. I dropped a truncated link to [*Blackout District*](https://neongamewall.com/game/blackout-district) that was also present in full.
+
+In the full file, each directory column links to the listing where I found the post. GameLists is the two AgentPlugins galleries. One post appears on two NeonGameWall pages, so I kept the second link in an extra column. In the smaller file, 1 means I found the post there and 0 means I didn’t.
+
+I used genre searches on NeonGameWall and looked at Player1AI pages updated since November 1. The directories also include updates, reposts and demos that aren’t games. Where X wouldn’t load I used the copies on the listing pages. The pictures earlier in the article include games I found separately on GitHub.
+
+</details>
+
+<details class="examples">
+<summary>Where did the playtime and player numbers come from?</summary>
+
+I copied the daily labels from AIGameShare’s 30-day chart on December 28. They add up to 1,261 plays and 2,540 minutes. The site’s separate total for the period was 2,547 minutes, which is what I used for the average. The daily labels only show whole minutes. The chart above leaves out the 13 days with zero plays.
+
+For Astrocade I divided [each month’s plays by that month’s players](https://www.astrocade.com/blog/astrocade-125-million-funding). For October, 350 million divided by 15 million is 23⅓. Astrocade says it had *more than* 15 million players, so the actual ratio would be lower using that play count.
+
+The [creator dashboard](https://www.astrocade.com/blog/analytics-transforming-creation) explains the 30-second threshold. The [contest rules](https://www.astrocade.com/contests/100k-creator-contest-2026/rules) define a play for that competition and describe how Astrocade handles invalid plays in sections 10.2 and 10.3.
+
+</details>

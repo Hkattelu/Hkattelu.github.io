@@ -333,7 +333,7 @@ details[open] > summary::after { content: "−"; }
 .multiples b { position: absolute; bottom: calc(100% + .25rem); left: 50%; transform: translateX(-50%); }
 .scenarios { display: flex; flex-wrap: wrap; gap: .35rem; min-width: 0; }
 .scenarios label { cursor: pointer; }
-.scenarios span {
+.scenarios > label > span {
   display: block;
   padding: .35em .85em;
   border: 1px solid var(--blog-pill);
@@ -346,6 +346,22 @@ details[open] > summary::after { content: "−"; }
 .scenarios label:hover span { border-color: var(--blog-accent); }
 .estimate { width: 100%; order: 1; }
 .scenarios label:not(:has(:checked)) + .estimate { display: none; }
+.post-counts .period { width: 100%; order: 1; margin-top: 1.25rem; }
+.post-counts label:not(:has(:checked)) + .period { display: none; }
+.post-counts .legend { display: flex; }
+.metro-plot svg {
+  display: block;
+  width: 100%;
+  max-width: 36rem;
+  margin-inline: auto;
+  font: 14px var(--font-body);
+  font-variant-numeric: tabular-nums;
+  fill: var(--muted);
+}
+.metro-plot .marked { fill: var(--blog-accent); font-weight: 700; }
+@media (max-width: 30rem) {
+  .metro-plot svg { font-size: 17px; }
+}
 .estimate p { margin: 1rem 0; }
 .estimate p b { font-size: 1.5rem; }
 .estimate dl > div { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; margin-top: 1.25rem; }
@@ -392,7 +408,7 @@ details[open] > summary::after { content: "−"; }
   .chart figcaption strong { font-size: 1.2rem; }
   .multiples { grid-template-columns: 1fr; }
   .multiples dl { height: 9rem; }
-  .scenarios span { font-size: .8125rem; padding-inline: .6em; }
+  .scenarios > label > span { font-size: .8125rem; padding-inline: .6em; }
   .estimate dd { text-align: left; }
   .estimate dt { width: 100%; }
   .estimate i { order: 1; }
@@ -402,7 +418,7 @@ details[open] > summary::after { content: "−"; }
   .site-nav { gap: 1rem; }
   .byline { gap: .45rem; font-size: .61rem; }
   .byline > * + *::before { margin-right: .45rem; }
-  .scenarios span { padding-inline: .35em; }
+  .scenarios > label > span { padding-inline: .35em; }
 }
 /* A creator's words and a separately credited game frame stay together. */
 .comparison { margin: 2.35rem 0 2.75rem; scroll-margin-top: 2rem; }

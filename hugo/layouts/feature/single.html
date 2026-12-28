@@ -36,6 +36,7 @@
     </aside>
     <div class="story">
       {{ .Content }}
+      {{ if .HasShortcode "source-index" }}{{ partial "source-index.html" . }}{{ end }}
       <nav class="pn" aria-label="More posts">
         {{ with .PrevInSection }}
           <a href="{{ .RelPermalink }}"><span class="label">Previous post</span>← {{ .Title }}</a>

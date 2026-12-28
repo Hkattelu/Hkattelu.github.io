@@ -1,0 +1,50 @@
+{{- $csv := .Page.Resources.Get "paris-activity.csv" -}}
+{{- $days := after 1 (transform.Unmarshal (dict "format" "csv") $csv) -}}
+<figure class="chart metro-plot" aria-labelledby="metro-title">
+  <figcaption>
+    <strong id="metro-title">How long did 67 plays last?</strong>
+    Each dot is a day with at least one play of <em>Paris Metro Driver</em>. The two pink dots have the same play count.
+  </figcaption>
+  <svg viewBox="0 0 452 285" role="img" aria-labelledby="metro-desc">
+    <title id="metro-desc">Daily plays and total hours played. AIGameShare recorded 67 plays on December 17 and December 27. Time played fell from 3 hours 13 minutes to 1 hour 19 minutes.</title>
+    {{ range seq 0 6 }}
+      {{ $y := sub 244 (mul 38 .) }}
+      <line x1="38" x2="428" y1="{{ $y }}" y2="{{ $y }}" stroke="var(--blog-rule)" />
+      <text text-anchor="end" x="30" y="{{ add $y 5 }}">{{ . }}h</text>
+    {{ end }}
+    {{ range seq 0 50 200 }}
+      {{ $x := add 38 (mul 1.95 .) }}
+      <line x1="{{ $x }}" x2="{{ $x }}" y1="16" y2="244" stroke="var(--blog-rule)" />
+      <text text-anchor="middle" x="{{ $x }}" y="264">{{ . }}</text>
+    {{ end }}
+    <text text-anchor="middle" x="233" y="283">Plays per day</text>
+    {{/* Plot the other dates first so nearby observations cannot hide either highlighted day. */}}
+    {{ range $highlight := slice false true }}
+      {{ range $row := $days }}
+        {{ $day := index $row 0 }}
+        {{ $n := int (index $row 1) }}
+        {{ $minutes := int (index $row 2) }}
+        {{ if and $n (eq $highlight (eq $n 67)) }}
+          {{ $x := add 38 (mul 1.95 $n) }}
+          {{ $y := sub 244 (div (mul 38.0 $minutes) 60) }}
+          {{ $date := time.Format "Jan 2" $day }}
+          {{ $duration := printf "%dh %02dm" (div $minutes 60) (mod $minutes 60) }}
+          {{ if $highlight }}
+            {{ if eq $day "2026-12-17" }}
+              <line x1="{{ $x }}" x2="{{ $x }}" y1="{{ $y }}" y2="244" stroke="var(--blog-accent)" stroke-dasharray="3 3" />
+              <text class="marked" text-anchor="end" x="{{ sub $x 10 }}" y="{{ sub $y 17 }}">{{ $date }}</text>
+              <text class="marked" text-anchor="end" x="{{ sub $x 10 }}" y="{{ add $y 1 }}">{{ $duration }}</text>
+            {{ else }}
+              <text class="marked" x="{{ add $x 12 }}" y="{{ add $y 12 }}">{{ $date }}</text>
+              <text class="marked" x="{{ add $x 12 }}" y="{{ add $y 29 }}">{{ $duration }}</text>
+            {{ end }}
+          {{ end }}
+          <circle cx="{{ $x }}" cy="{{ $y }}" r="{{ cond $highlight 5.5 4 }}" fill="{{ cond $highlight "var(--blog-accent)" "var(--contrast)" }}" stroke="var(--blog-bg)">
+            <title>{{ $date }} · {{ $n }} plays · {{ $duration }}</title>
+          </circle>
+        {{ end }}
+      {{ end }}
+    {{ end }}
+  </svg>
+  <small class="note"><a href="{{ $csv.RelPermalink }}">Daily figures</a> from <a href="https://www.aigameshare.com/games/paris-metro-driver#activity-title">AIGameShare</a>, Nov 29–Dec 28, 2026. Dec 28 was still in progress.</small>
+</figure>

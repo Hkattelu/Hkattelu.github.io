@@ -1,0 +1,25 @@
+{{- /* Only requested for articles with a source-index shortcode. Read the
+       finished HTML so game credits and links inside figures are included. */ -}}
+{{- $section := "Introduction" -}}
+{{- $seen := newScratch -}}
+{{- $rows := slice "section,link_text,url" -}}
+{{- range findRESubmatch `(?s)<h2\b[^>]*>(.*?)</h2>|<a\b[^>]*\bhref="(https?://[^"]+)"[^>]*>(.*?)</a>` .Content -}}
+  {{- if index . 1 -}}
+    {{- $section = index . 1 | plainify | htmlUnescape -}}
+  {{- else -}}
+    {{- $url := index . 2 | htmlUnescape -}}
+    {{- if not ($seen.Get $url) -}}
+      {{- $seen.Set $url true -}}
+      {{- $label := index . 3 | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | strings.TrimSuffix " ↗" -}}
+      {{- $fields := slice -}}
+      {{- range slice $section $label $url -}}
+        {{- $safe := replaceRE `^([=@+\-])` "'$1" . -}}
+        {{- $fields = $fields | append (printf `"%s"` (replace $safe `"` `""`)) -}}
+      {{- end -}}
+      {{- $rows = $rows | append (delimit $fields ",") -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $path := path.Join .RelPermalink "references.csv" -}}
+{{- $file := resources.FromString $path (printf "%s\n" (delimit $rows "\n")) -}}
+{{- $file.Publish -}}
