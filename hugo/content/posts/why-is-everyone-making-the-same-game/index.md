@@ -122,6 +122,14 @@ Now go look at [*Lantern Cove: The Borrowed Light*](https://lantern-cove.akartit
 
 {{< lantern-cove >}}
 
+One wrinkle with counting words is that if you look for the word *ember* you’ll find [GPT-6 Astra’s *EMBER DEEP*](https://jerryliu369.github.io/noita-benchmark/astra/) and completely miss [Claude Opus 5.5’s *EMBERDEEP*](https://jerryliu369.github.io/noita-benchmark/opus55/). These two were entries in [the same benchmark](https://github.com/JerryLiu369/noita-benchmark).
+
+So I tried it both ways on [all 635 games in the December 13 version of Frontier Games](https://github.com/theolundqvist/frontier-games/blob/13118d66ba0c4af2dd5aefaceb5caaa3e3d1f8ae/README.md). Six titles contain *tide* and six contain *ember*. Half the *ember* ones are variations of *Emberdeep*, including, of course, [*Emberdeep: The Lantern Keeper*](https://github.com/theolundqvist/frontier-games/blob/13118d66ba0c4af2dd5aefaceb5caaa3e3d1f8ae/catalog/adventure.md#work-emberdeep-the-lantern-keeper).
+
+{{< title-words >}}
+
+I also got nine hits for *rain*, which seemed reasonable enough until I realized that five of them were trains, one was a rainbow and one was [*A Garden in a Grain*](https://github.com/theolundqvist/frontier-games/blob/13118d66ba0c4af2dd5aefaceb5caaa3e3d1f8ae/catalog/puzzles.md#work-a-garden-in-a-grain).
+
 Even [Fal’s own game tutorial](https://fal.ai/learn/tools/how-to-build-a-game-with-gpt-6-astra) tells the model to make the rim light amber.
 
 ## NO GAME ENGINE BRO!!!!!
@@ -189,9 +197,38 @@ December 17 and 27 both had exactly 67 plays, but people spent almost two and a 
 
 As a game developer I’m probably a terrible person to have in your analytics. If I’m making a surfing game I have a very good reason to open all six of the ones I linked earlier, and once I’ve figured out how you did the water I’m going right back to working on mine.
 
+## Who’s filling up all these sites?
+
+By the way, [Nil Ni also made AIGameShare](https://www.aigameshare.com/about), the site I got those playtime numbers from. He watched somebody make a game with GPT over the course of a meal and [built the first version of the site that same day](https://www.aigameshare.com/history).
+
+If I wanted to convince you that everybody spent their Christmas holidays making video games, I’d send you straight to [AIGameShare’s stats page](https://www.aigameshare.com/stats). **547 games** went up in the four weeks ending December 27, almost ten times as many as in the previous four weeks.
+
+Then I went through [the listings](aigameshare-listings.csv) to see who’d posted them.
+
+| Games added to AIGameShare | Nov 2–29 | Nov 30–Dec 27 |
+| :--- | ---: | ---: |
+| [Nil’s account](https://www.aigameshare.com/profile/nil) | 13 | 476 |
+| Everybody else | 44 | 71 |
+| Total | 57 | 547 |
+
+On December 26 alone, 237 of the 239 games linked back to Nil’s account. I can actually link you to the other two, [*Alien Shipwrecks*](https://www.aigameshare.com/games/alienshipwrecks) and [*TIME SCAR*](https://www.aigameshare.com/games/timescar).
+
+I have no idea how many of those games Nil made himself, or when. The [number of other accounts posting games](#listing-sources) went from 8 to 30, which is a pretty big jump in itself. But 463 of the 490 extra listings came from the account of the guy who runs the site.
+
+I keep seeing new places to put a browser game, and I was starting to wonder who exactly these sites were being marketed to. Here’s how Playgama describes itself in two different browser tabs.
+
+- [Playgama](https://playgama.com/) — “Free Online Games — Play now on Playgama”
+- [Playgama for coding agents](https://playgama.com/mcp) — “Your Agent Publishes, We Bring the Players”
+
+I found [five sites](#platform-sources) where I could ask the same coding assistant that made my game to publish it for me. On November 5, the same day [Spawn explained how it was paying creators](https://www.spawn.co/about/make-games-full-time), [Jest announced a second developer fund](https://about.jest.com/blog/jest-fund-ii-now-open/). Jest says the first one doubled its catalogue from 30 to 60 apps in ten weeks.
+
+Now if you actually go to [the eleven homepages I checked](platforms.csv), eight of them have the word *play* in the title. What I find funny is that when I open one of these sites as a developer, the thing they’re trying to sell me is *you*.
+
 ## What about Astrocade?
 
 So was it silly of Sequoia to [co-lead a $60 million round in Astrocade with Peak XV](https://www.astrocade.com/blog/astrocade-125-million-funding), bringing the total raised to $125 million?
+
+When [Dentsu Ventures announced its investment in May](https://www.group.dentsu.com/en/news/release/001671.html), one of the things it singled out about Astrocade’s founders was that they were looking at this from outside the games industry. Dentsu said it could help them expand in Japan through the creators and brands it works with.
 
 I can’t think of a much more tempting place to dump my leftover quota. I can [publish straight from Codex or Claude Code](https://www.astrocade.com/blog/introducing-astrocade-mcp) and Astrocade will [put my game in front of a random sample of its players](https://www.astrocade.com/blog/analytics-transforming-creation). Do you know how hard it is to get a bunch of strangers to playtest an indie game?
 
@@ -233,6 +270,36 @@ I mean, if I told you I was going to spend Friday night making a surfing game an
 - [The 43 prompt entries and their matches](prompts.csv). Each match appears on both rows so you can follow it in either direction.
 - [Daily plays and minutes for *Paris Metro Driver*](paris-activity.csv) and [the live activity chart](https://www.aigameshare.com/games/paris-metro-driver#activity-title).
 - [Python script to check the counts](check-counts.py). Save it alongside the four data files above and run `python check-counts.py`. It uses the saved numbers and links, so you don’t need an X account.
+
+The same script can also recount the [635 titles](game-titles.csv), [platform pages](platforms.csv), [catalogue totals](aigameshare-growth.csv) and [individual listings](aigameshare-listings.csv) if you save those files alongside it.
+
+<details class="examples" id="platform-sources">
+<summary>Where could I publish a game straight from a coding assistant?</summary>
+
+I found dated instructions or announcements from five sites in 2026. These are the dates on the pages, so a feature may have been available earlier.
+
+| Site | What the developer can do |
+| :--- | :--- |
+| [AIGameShare, June 12](https://www.aigameshare.com/history) | [Publish through an AI tool](https://www.aigameshare.com/developers). |
+| [Playgama, September 11](https://playgama.com/blog/main/built-a-game-with-ai-get-your-first-players-and-ad-revenue-with-playgama-mcp/) | Put a build in the Sandbox for its first players. |
+| [Astrocade, October 12](https://www.astrocade.com/blog/introducing-astrocade-mcp) | Send a game straight to the feed. |
+| [Mable, November 25](https://mable.gg/publish-html-game) | Submit a build and see who played past 30 seconds. |
+| [Sekai, December 1](https://sekai.ai/blog/can-my-ai-publish-my-game) | Publish to the feed from the same chat. |
+
+I also checked [Spawn](https://www.spawn.co/about/bring-a-game), [Mana](https://mana.gs/about), [Jest](https://about.jest.com/blog/jest-fund-ii-now-open/), [CrazyGames](https://docs.crazygames.com/), [Arkadium](https://corporate.arkadium.com/newsroom/arkadium-unveils-new-third-party-publishing-for-game-developers-alongside-its-apf1-one-million-dollar-fund/) and [Neon Gamewall](https://neongamewall.com/about). They do different jobs. Arkadium had already announced a $1 million publishing fund in 2024. Neon Gamewall reviews games hosted elsewhere and said it had picked six of 92 submissions.
+
+[The spreadsheet](platforms.csv) pairs each homepage with its developer or submission page. I counted *play* as a whole word in the English browser tab title on December 28. Five of the eleven also used *make*, *create* or *share*, with four sites in both groups. I picked sites I’d come across while researching the article. This can’t tell us how many companies launched this year or where they spend their advertising money.
+
+</details>
+
+<details class="examples" id="listing-sources">
+<summary>How did I check who posted the games on AIGameShare?</summary>
+
+I saved [the daily catalogue totals](aigameshare-growth.csv) from [AIGameShare’s stats page](https://www.aigameshare.com/stats) at 9:45 p.m. UTC on December 28 and matched them to [the first 17 pages of listings](aigameshare-listings.csv) sorted [newest first](https://www.aigameshare.com/games?sort=new#all-games). I compared two four-week periods ending on Sundays and left out December 28, which was still in progress. The site only counts games still up when I checked.
+
+The listings file shows the date inferred from that order and the profile credited on each game. I checked the publication times on both sides of the cutoffs and on the two December 26 games credited to other accounts. Those 12 timestamps are in the last column. I also checked the links against [Nil’s profile](https://www.aigameshare.com/profile/nil). A game listed under an account could have been made earlier or by somebody else.
+
+</details>
 
 <details class="examples">
 <summary>Which sites did I check and what counts as a duplicate?</summary>

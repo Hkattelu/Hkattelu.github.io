@@ -1,10 +1,12 @@
 """Recount the December 2026 article tables. Python 3, standard library only.
 
-Save screened.csv, posts.csv, prompts.csv and paris-activity.csv next to this
-file, then run python check-counts.py. No network access is needed. This tests
-the arithmetic on the snapshot. It doesn't retrieve posts or score prompts.
+Save screened.csv, posts.csv, prompts.csv and paris-activity.csv next to this file.
+For the other sections add game-titles.csv, platforms.csv, aigameshare-growth.csv
+and aigameshare-listings.csv. Run python check-counts.py. This checks snapshot
+arithmetic offline. It doesn't retrieve posts or score prompts.
 """
 import csv
+import re
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -103,3 +105,49 @@ for row in activity:
 # Monthly totals in millions from Astrocade's December 9 announcement.
 print("May, about", 140 / 5, "plays per monthly player")
 print("October, below", round(350 / 15, 3), "(rounded) plays per monthly player, using 15 million as a floor")
+
+# The following files can be checked separately from the original four.
+def available(*names):
+    return all((HERE / name).is_file() for name in names)
+
+
+if available("game-titles.csv"):
+    games = read("game-titles.csv")
+    check(len({g["catalogue_entry"] for g in games}) == len(games), "Duplicate catalogue entry")
+    print(len(games), "Frontier Games entries", dict(Counter(g["listing_type"] for g in games)))
+    print("Term / Whole word / Part of longer word / Total")
+    for term in ("rain", "neon", "ember", "tide", "lantern", "wave", "solar"):
+        titles = [g["title"] for g in games if term in g["title"].lower()]
+        exact = sum(bool(re.search(r"\b" + term + r"\b", t, re.I)) for t in titles)
+        print(term, exact, len(titles) - exact, len(titles), " / ".join(titles))
+
+if available("platforms.csv"):
+    tabs = [r["homepage_html_title_2026_12_28"] for r in read("platforms.csv")]
+    for pattern in (r"\bplay\b", r"\b(make|share|create)\b"):
+        print(pattern, sum(bool(re.search(pattern, t, re.I)) for t in tabs), "of", len(tabs))
+
+if available("aigameshare-growth.csv", "aigameshare-listings.csv"):
+    from bisect import bisect_left
+    days = read("aigameshare-growth.csv")
+    totals = [int(r["cumulative_games_still_listed"]) for r in days]
+    check(totals == sorted(totals), "Cumulative counts out of order")
+    listings = read("aigameshare-listings.csv")
+    check(len({r["game"] for r in listings}) == len(listings), "Duplicate listing")
+    verified = 0
+    for rank, r in enumerate(listings, 1):
+        check(int(r["rank_newest_first"]) == rank, "Unexpected catalogue order")
+        # Convert newest-first rank into oldest-first position. Look up the
+        # first day whose cumulative games count reaches that position.
+        day = days[bisect_left(totals, totals[-1] + 1 - rank)]["date_utc"]
+        check(day == r["utc_day_from_catalogue_order"], r["game"])
+        if r["datePublished_utc_checked"]:
+            check(day == r["datePublished_utc_checked"][:10], r["game"])
+            verified += 1
+    print(verified, "saved timestamps checked against inferred dates")
+    owner = "https://www.aigameshare.com/profile/nil"
+    print("Period / All games / Founder / Other games / Other accounts")
+    for first, last in (("11-02", "11-29"), ("11-30", "12-27"), ("12-26", "12-26")):
+        profiles = [r["credited_profile"] for r in listings
+                    if "2026-" + first <= r["utc_day_from_catalogue_order"] <= "2026-" + last]
+        n = profiles.count(owner)
+        print(first, last, len(profiles), n, len(profiles) - n, len(set(profiles) - {owner}))

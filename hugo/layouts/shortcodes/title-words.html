@@ -1,0 +1,51 @@
+{{- $csv := .Page.Resources.Get "game-titles.csv" -}}
+{{- $games := after 1 (transform.Unmarshal (dict "format" "csv") $csv) -}}
+<figure class="chart title-matches" id="title-matches" aria-labelledby="word-title">
+  <figcaption>
+    <strong id="word-title">How many game titles contain these letters?</strong>
+    {{ len $games }} games in Frontier Games, December 13, 2026. Open a row to see the titles.
+  </figcaption>
+  <div class="legend"><span>Whole word</span><span>Part of a longer word</span></div>
+  {{ range $term := slice "rain" "neon" "ember" "tide" "lantern" "wave" "solar" }}
+    {{ $words := slice }}
+    {{ $parts := slice }}
+    {{ range $game := $games }}
+      {{ $name := lower (index $game 0) }}
+      {{ if findRE (printf `\b%s\b` $term) $name }}
+        {{ $words = $words | append (dict "title" (index $game 0) "source" (index $game 3)) }}
+      {{ else if in $name $term }}
+        {{ $parts = $parts | append (dict "title" (index $game 0) "source" (index $game 3)) }}
+      {{ end }}
+    {{ end }}
+    {{ $total := add (len $words) (len $parts) }}
+    <details>
+      <summary>
+        <span>{{ $term }}</span>
+        <span class="match-bar">
+          {{ range $i, $matches := slice $words $parts }}
+            {{ if $matches }}
+              <span class="match-{{ $i }}" style="width: {{ mul 10 (len $matches) }}%">
+                {{ len $matches }}<span class="sr-only"> {{ if $i }}inside another word{{ else }}as a whole word{{ end }}, </span>
+              </span>
+            {{ end }}
+          {{ end }}
+        </span>
+        <b>{{ $total }}<span class="sr-only"> in total</span></b>
+      </summary>
+      {{ range $i, $matches := slice $words $parts }}
+        {{ if $matches }}
+          <div class="match-list">
+            <strong>{{ if $i }}Inside a longer word{{ else }}Whole word{{ end }}</strong>
+            {{ range $j, $game := $matches }}{{ if $j }} · {{ end }}<a href="{{ $game.source }}">{{ $game.title }}</a>{{ end }}
+          </div>
+        {{ end }}
+      {{ end }}
+      {{ if not $total }}
+        <div class="match-list">
+          Frontier Games filed both <a href="https://github.com/theolundqvist/frontier-games/blob/13118d66ba0c4af2dd5aefaceb5caaa3e3d1f8ae/catalog/demos.md#work-solar">Solar</a> and <a href="https://github.com/theolundqvist/frontier-games/blob/13118d66ba0c4af2dd5aefaceb5caaa3e3d1f8ae/catalog/demos.md#work-solar-observatory">Solar Observatory</a> under demos.
+        </div>
+      {{ end }}
+    </details>
+  {{ end }}
+  <small class="note"><a href="{{ $csv.RelPermalink }}">All {{ len $games }} titles and links (CSV)</a> · Case ignored. Each title counts once per row. Frontier Games gives untitled clips descriptive names.</small>
+</figure>
