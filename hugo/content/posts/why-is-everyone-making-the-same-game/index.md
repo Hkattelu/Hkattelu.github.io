@@ -8,104 +8,151 @@ slug: "why-is-everyone-making-the-same-game"
 type: feature
 highlight: "same game?"
 illustration: lighthouse.html
-description: "I wanted to know what my LinkedIn feed was telling me about the games business. I think I learned more about the people paying for Claude."
-teaser: "Two mountain biking games called Fall Line got me wondering who all these browser games are for."
+description: "déjà vu every time someone tells me they made a game"
+teaser: "Very familiar ways of announcing you made a browser game"
 ---
 
-Have you seen that downhill mountain biking game on X? The one where you're looking over the handlebars as you fly down a dirt trail in the woods. They used GPT-6.3 Astra and you can play it in your browser.
+These last couple of weeks, I've been randomly seeing posts about people making browser games across
+my various feeds at a rate that I had never seen before.
 
-I can even give you the name. It's called *Fall Line*.
+Now, obviously this is to be expected as more and more people are using LLMs to code.
 
-I still need to know what color the guy's sleeves were before I can send you the link.
+Every single time I would open my app or refresh a feed, I would see a game post from a different person,
+and I wasn't even engaging with any of them. So, I started to look a little closer and started to
+recognize a few patterns.
 
-{{< comparison "bikes" >}}BananaOfMercy posted an update to [November's game](https://x.com/BananaOfMercy/status/2123037856398733438) on December 13. Nine days later Raster Rain posted the one with orange sleeves.{{< /comparison >}}
+I think a big part of this boom is AI quota, since subscription usage expires if you don't use it and a browser game is an easy thing to spend it on.
 
-I can see how you'd arrive at *Fall Line* for a mountain biking game. I have a slightly harder time explaining how we ended up with two pixel art games called *Dusk Patrol* where you fly a fighter jet over the water at sunset.
+*[What do these posts tell you about demand for coding tools, and what would you tell a game studio reading the same feed?]*
 
-{{< comparison "dusk" >}}If you try to do a barrel roll in the wrong one you'll restart the game.{{< /comparison >}}
+The first egregious example I found was about cyberpunk racers.
 
-I've been seeing a ridiculous number of these games on LinkedIn and X lately. I make games, so my first reaction was to wonder how many more people I was going to be competing with.
+{{< comparison "racers" >}}"a genuine AAA racing game"{{< /comparison >}}
 
-Then I read what the developers of two first-person shooters had to say about the price.
-
-{{< post-lines "rain" >}}
-
-Usually when a trailer mentions how much a game costs, I expect to find out how much it costs **me**.
-
-I think a lot of this apparent boom in game development is happening outside the games industry. In these posts, **the programmer is the customer**. Say I have some Claude usage left over before my weekly limit resets. I spend it making a game. You watch the clip and start wondering what you could get Claude to build for you.
-
-That's a pretty successful demo of a coding tool. Neither of us has to play the game for it to work.
-
-If somebody showed me one of these clips in a pitch for a game, I'd have one question. How many people would still want to play it if you left out the part about how it was made?
-
-## Why do they look so similar?
-
-These two posts went up on the same day.
-
-{{< comparison "cities" >}}Singapore got the entire country up and running an hour and 42 minutes faster than San Francisco got a scooter.{{< /comparison >}}
-
-It turns out [Asadbek](https://neongamewall.com/game/ride-around-sf) and [Agam](https://neongamewall.com/game/fly-around-sg) had both seen [Anmol Tukrel's *Bike Around NYC*](https://neongamewall.com/game/bike-around-nyc) and wanted one for their hometown. Honestly, I get it. The first thing I'd do in one of these games is try to find my apartment.
-
-Sometimes you can see the resemblance before either game has been built.
-
-{{< comparison "racers" >}}My favorite part of those 23 identical words is “from scratch.”{{< /comparison >}}
-
-I compared [43 public prompt records](prompts.csv) from two game galleries. Three pairs shared at least ten words in a row. In two of those pairs both prompts came from the same account. Prasenjit, for example, gives the same instructions about Git whether he's making a [surfing game](https://agentplugins.pro/ai-games/claude-opus-5-6/wave-ride/) or [one where you fight a mountain](https://agentplugins.pro/ai-games/claude-opus-5-6/mountain-king/).
-
-The third pair was [Token Gremlin](https://agentplugins.pro/ai-games/gpt-6-3-astra/cyberpunk-open-world-racing/) and [Ali Romman](https://agentplugins.pro/ai-games/gpt-6-3-astra/one-shot-cyberpunk-city-racer/), above.
+Look pretty similar if you ask me, down to the 23 words in a row that [Token Gremlin](https://agentplugins.pro/ai-games/gpt-6-3-astra/cyberpunk-open-world-racing/) and [Ali Romman](https://agentplugins.pro/ai-games/gpt-6-3-astra/one-shot-cyberpunk-city-racer/) used in their prompts.
 
 <details class="examples">
-<summary>How I compared the prompts</summary>
+<summary>How often did the prompts match?</summary>
 
-I took all 43 entries with prompt text in my December 27 snapshot of AgentPlugins' [Astra](https://agentplugins.pro/ai-games/gpt-6-3-astra/) and [Opus](https://agentplugins.pro/ai-games/claude-opus-5-6/) galleries. I lowercased the text, treated runs of letters and digits as words and looked for the longest consecutive match in each of the 903 possible pairs. I chose a ten-word cutoff to inspect the longer matches.
+Of the [43 entries with prompt text](prompts.csv) in the December 27 snapshot of AgentPlugins’ [Astra](https://agentplugins.pro/ai-games/gpt-6-3-astra/) and [Opus](https://agentplugins.pro/ai-games/claude-opus-5-6/) galleries, three pairs shared at least ten consecutive words. In two pairs both posts came from the same account, leaving the two racers above as the only match across accounts at that cutoff.
 
-Some entries are excerpts or include several prompts. Splitting on punctuation and spaces also works better in some languages than others. The matches tell us what the galleries published. I can't tell who wrote it first or what anyone actually ran.
+The comparison used all 903 possible pairs, ignoring capitalization and treating each run of letters or digits as a word. This works better in some languages than others, and some entries only include excerpts.
 
-In a separate archive I found a third racer, posted by [August](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133580606076297447). Take out the labels between the two prompts and all 234 words match [Token Gremlin's entry](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132062028676112460). That includes the request for giant robotic dragons.
+A third racing game shows up in Jason Zhu’s archive, where [Token Gremlin’s two prompts](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132062028676112460) and [August’s](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133580606076297447) match for **all 234 words** after excluding the labels between the prompts. The archive can’t tell us who wrote them first.
 
 </details>
 
-I was curious how much of this you'd get if you left the model to its own devices. Sil Hamilton and David Mimno [asked four models to write 20,000 stories](https://arxiv.org/abs/2605.26492) using variations of “write a story.” More than half featured a lighthouse.
+Then there are the city games.
 
-One of the names that kept coming up was Mara.
+{{< comparison "cities" >}}Apparently both of these people saw [*Bike Around NYC*](https://neongamewall.com/game/bike-around-nyc) and decided to make their own versions.{{< /comparison >}}
 
-Here's a browser game I came across called [*Lantern Cove: The Borrowed Light*](https://lantern-cove.akartit.chatgpt.site/). The lighthouse has gone dark. Guess what the protagonist's name is.
+## Friday-night quotas
 
-**Mara.**
+This wave coincides with two model launches ten days apart. On December 11, [OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/) announced three times as much GPT-6.3 Astra usage as GPT-6.2 Astra on ChatGPT Plus, Pro and Business. On December 21, [Anthropic released Claude Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) and began a [holiday promotion](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion) doubling usage on eligible Claude plans through January 3. Some subscribers also got a one-time reset to use by 11:59 p.m. Pacific on Christmas Eve.
+
+Suppose it’s Friday night and you’ve used 42% of your coding plan with eleven hours to go before it resets. You could start a long-running job to just make a game!
+
+- There’s a Claude Code plugin called [burn-my-usage](https://github.com/FantasticSalad/burn-my-usage).
+- [High Sierra Labs](https://highsierralabs.github.io/End_of_week_challenge/) lists 18 leftover-quota projects, including an interactive polyhedron and a cosmic ray simulation.
+- [One Reddit poster](https://www.reddit.com/r/ClaudeCode/comments/1wydcos/i_gave_cc_10_hours_and_50_of_my_weekly_x20_limit/) gave Claude Code ten hours and half a weekly allowance to make a deliberately pointless game. [Another](https://www.reddit.com/r/ClaudeGameDev/comments/1xaaqgn/what_one_claude_max_weekly_limit_can_build_a/) framed a space sim around a week’s Claude Max limit.
+- Reformed IT, a British IT company, [built 24 arcade games](https://reformed-it.co.uk/how-we-built-advent-arcade-with-claude-code/) for an Advent calendar in about two days. They used at most 22% of one week’s Claude allowance, which they price at £4.57.
+- On Christmas night, [an Ask HN poster](https://news.ycombinator.com/item?id=51055923) had a holiday reset and a weekly reset coming up. One of the jobs they queued was polishing a 3D browser game they estimated was already 80% done.
+
+Some people even report how much of their quota a game took, in this case 2% and 4% of two different plans.
+
+{{< post-lines "rain" >}}
+
+{{< still "rain" 0 >}}*Black Rain: Requiem*. Token Gremlin used Astra and Binkg used Opus.{{< /still >}}
+
+*[How do you decide what to do with your own leftover quota?]*
+
+## The wall of clones
+
+Apparently BananaOfMercy spent [a week in November](https://x.com/BananaOfMercy/status/2123037856398733438) telling Fable 5.2 about the handling on a downhill mountain bike game called *Fall Line*. Nine days after the [December 13 camera update](https://x.com/BananaOfMercy/status/2132060849145819221), another game with the exact name pops up.
+
+{{< comparison "bikes" >}}Both games are called *Fall Line* and pressing **R** moves you back.{{< /comparison >}}
+
+I found it funny that these had name collisions though, so I wondered what the people making winter sports games had settled on.
+
+{{< comparison "frostline" >}}To be fair, these games are a bit different, but again, one’s called *Frostline* and the other’s called *Frostline Wildrun*.{{< /comparison >}}
+
+But let's not forget zombie shooters!
+
+{{< comparison "signal" >}}Yea bro you can have the homework just change it a little{{< /comparison >}}
+
+In both games you’re looking down a pistol at a stretch of wet ground, with your health in the bottom left and your ammo in the bottom right.
+
+Another great name collision is *Low Sun*, a sunset game where you move fast on 4 wheels!
+
+{{< comparison "sun" >}}Well, they both have 4 wheels{{< /comparison >}}
+
+NeonGameWall added [“Longboard”](https://neongamewall.com/game/low-sun-longboard) to resolve the name collision. The [car game](https://neongamewall.com/game/low-sun) won out! Odin’s [original racer](https://browsergaming.com/games/low-sun/) was already out earlier to be fair, and his post was just an update.
+
+*Dusk Patrol*(s) is a great example of how even the controls and the displays are the same!
+
+{{< comparison "dusk" >}}F to fire, Shift to boost, but R is different depending on which one you’re playing.{{< /comparison >}}
+
+Both projects credit Claude Opus 5.5 in their histories. [Josh Hamilton’s](https://github.com/nearbycoder/dusk-patrol/commit/32110faef8702972404ae95527437ed0e9b70ad3) is just about flying. In [jeiel85’s](https://github.com/jeiel85/dusk-patrol/commit/a79b65bbf6a69b750af9c28a0ba38fc3f9d6d2ed), you’re fighting off waves of enemies.
+
+<details class="examples">
+<summary>More games with similar names</summary>
+
+Even a simple brick breaker gets the same name twice.
+
+{{< comparison "breaker" >}}Two games called *Neon Breaker*, in two languages{{< /comparison >}}
+
+I couldn’t establish whether either [Neon](https://github.com/guozihan851-sys/neon-breaker) [Breaker](https://github.com/pikachu-code-ai/neon-breaker) developer used AI, though.
+
+{{< comparison "emberdeep" >}}They agree on the name, the gold lettering and the word *descent* in small type underneath.{{< /comparison >}}
+
+[A-z-i-z-z](https://github.com/A-z-i-z-z/emberdeep#built-100-locally-with-qwen4-strata-studio) describes building the nine-floor version locally with Qwen. The [first commit](https://github.com/jeffrichards314/emberdeep/commit/48454e2dcaf331b6869658f8e8899180392eac1e) for the endless one credits Claude Sonnet 5.5. Some of these games go back to October.
+
+Once you start looking for lanterns you get a lot of moths. I found two games called *Mothlight*, though they are pretty different.
+
+{{< comparison "mothlight" >}}One is a party game and the other is more of an arcade game{{< /comparison >}}
+
+</details>
+
+## Why they all look the same
+
+In May, Cornell researchers Sil Hamilton and David Mimno posted [*Elias in the Lighthouse, Again?*](https://arxiv.org/abs/2605.26492). They sampled 20,000 stories from four models using five prompts. **88.3%** contained at least one word from a list of eleven, including *Mara*, *Elias*, *lighthouse* and *clockmaker*. More than half featured a lighthouse.
+
+Now go look at [*Lantern Cove: The Borrowed Light*](https://lantern-cove.akartit.chatgpt.site/). Its opening line is “The lighthouse has gone dark.” Sure enough, the protagonist is named **Mara.**
 
 {{< lantern-cove >}}
 
-I'd love to see the prompt for that one. But you can also get a familiar sunset just by running the [Three.js ocean example](https://github.com/mrdoob/three.js/blob/dev/examples/webgl_shaders_ocean.html). The default elevation of the sun is two degrees.
+Even [Fal’s own game tutorial](https://fal.ai/learn/tools/how-to-build-a-game-with-gpt-6-astra) tells the model to make the rim light amber.
+
+[An analysis of 945 entries in Vibe Jam 2026](https://gamesbuiltwithai.com/blog/how-to-make-a-game-with-ai) found 618 that used Three.js, where the default elevation of the sun in the [ocean example](https://github.com/mrdoob/three.js/blob/dev/examples/webgl_shaders_ocean.html) is 2°.
 
 {{< sun-elevation >}}
 
-You can have a pretty good-looking sunset over the ocean before you've decided what the player is going to do there.
+## NO GAME ENGINE BRO!!!!!
 
-## Why make a game in the first place?
-
-[Someone on Reddit](https://www.reddit.com/r/ClaudeCode/comments/1wydcos/i_gave_cc_10_hours_and_50_of_my_weekly_x20_limit/) was going to bed with half a week's worth of Claude usage left. They gave it ten hours and this assignment.
-
-> I'd love for you to create a completely pointless game. The point is to use up all of the rest of my tokens.
-
-They got a game about wasting time at work and were delighted with it.
-
-There's even a [Claude Code plugin](https://github.com/FantasticSalad/burn-my-usage) for scheduling work before your limit resets.
-
-I can sympathize. There are very few things I'd let a coding agent spend ten hours doing to my production database while I'm asleep. I'd be very curious to see how much of Bogotá it could fit into [a browser tab](https://neongamewall.com/game/bogotown) by morning, though.
-
-And if I wanted to show you how good the new model is, how much time would you give me to walk you through a database migration?
+The posts repeat themselves as much as the games do, usually with something like "Free. In the browser. No game engine needed" or some crappy variation of that.
 
 {{< post-lines "boats" >}}
 
-On Monday, Rockstar supposedly spent thirteen years making GTA VI. By Tuesday, all thirteen years had gone into the water.
+{{< post-lines "surf" >}}
 
-## Can you measure leftover quota in speedboats?
+{{< still "surf" 1 >}}*Second Reef*. If you ever get lost in a browser surfing game, keep the mountains on your left and the wall of turquoise water on your right.{{< /still >}}
 
-On December 11, [OpenAI released GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) with three times the usage of its predecessor on several paid plans. On December 21, [Anthropic released Opus 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) and [started a holiday promotion](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion). On eligible plans your usage bar fills up half as fast through January 3.
+My favorite variation on this pitch comes from Leo himself, who opened two posts three days apart like this.
 
-Could you work backwards from the number of games getting posted and figure out how much of their subscriptions people usually leave on the table?
+<div class="post-lines" id="surfing-posts">
+  <p><a href="https://x.com/Leo_Elory/status/2135137966590984366">Dec 21 ↗</a> <q><mark>I asked Opus 5.6 to build me a</mark> big wave <mark>surfing game</mark></q></p>
+  <p><a href="https://x.com/Leo_Elory/status/2136176405067223504">Dec 24 ↗</a> <q><mark>I asked Opus 5.6 to build me a</mark> hyperrealistic subway <mark>surfing game</mark></q></p>
+</div>
 
-I tried counting posts first. I took the X links I'd collected from five sources while looking for examples and picked the day after each launch. I counted each post once. The lists include updates and demos, some of which aren't even games.
+*[Who’s the audience for “no game engine”?]*
+
+## Can you estimate how much quota is left over?
+
+Anyway, this is just my feed. I looked a bit more into NeonGameWall since it hosts a lot. [NeonGameWall explains how it picks games](https://neongamewall.com/how-we-check), and anything based on what makes it into a social feed has already been through a round of selection.
+
+*[What would you expect to happen to the number of browser game posts as people get closer to their weekly reset?]*
+
+The table counts distinct X posts linked from five sources on the day after each model launch, including updates and some non-game demos. Each post counts once per row even if several sites linked to it.
 
 | Where I looked | Dec 12 | Dec 22 |
 | :--- | ---: | ---: |
@@ -113,68 +160,56 @@ I tried counting posts first. I took the X links I'd collected from five sources
 | Leaving out Frontier Games | 75 | 50 |
 | Just NeonGameWall | 10 | 23 |
 
-I went from finding almost four times as many posts after the first launch to finding more than twice as many after the second. All I changed was where I looked.
+Frontier Games was the only source for 123 of the December 12 posts and none of the December 22 posts, which helps explain why the first two rows look so different.
 
 <details class="examples">
 <summary>Where the counts came from</summary>
 
-[Download the 248 links and source flags](posts.csv). The dates are UTC, taken from the X post IDs. I used my December 27 collection from [What People Made](https://www.whatpeoplemade.com/), [Frontier Games](https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml), the [Astra](https://github.com/JackChen-me/awesome-gpt-6.3-astra-games) and [Opus](https://github.com/JackChen-me/awesome-claude-opus-5.6-games) lists grouped together as GameLists, [NeonGameWall](https://neongamewall.com/) and [Player1AI](https://player1ai.com/).
+The [248 links in the spreadsheet](posts.csv) came from [What People Made](https://www.whatpeoplemade.com/), [Frontier Games](https://github.com/theolundqvist/frontier-games/blob/main/data/games.yaml), the [Astra](https://github.com/JackChen-me/awesome-gpt-6.3-astra-games) and [Opus](https://github.com/JackChen-me/awesome-claude-opus-5.6-games) lists grouped together as GameLists, [NeonGameWall](https://neongamewall.com/) and [Player1AI](https://player1ai.com/). Dates come from the X post IDs in UTC.
 
-Coverage varies by date and some of my searches favored particular genres. Frontier Games was my only source for 123 of the December 12 links and none of the December 22 links. The second row keeps posts I also found elsewhere.
+The December 27 collection favored particular genres and the sites cover different dates. Even a single project can turn up twice, as Thomas Ricouard’s *Afterlight* did on [December 12](https://x.com/Dimillian/status/2131676819099361417) and [December 22](https://x.com/Dimillian/status/2135276440866496993) after [an update](https://neongamewall.com/game/afterlight).
 
 </details>
 
-Even the same game shows up in both columns. [On December 12](https://x.com/Dimillian/status/2131676819099361417), you could walk around an abandoned swimming pool in Thomas Ricouard's *Afterlight*. [Ten days later](https://x.com/Dimillian/status/2135276440866496993) the same project turned up again. By then [you had a flashlight, an inventory and a save file](https://neongamewall.com/game/afterlight). I'd have counted two games and missed the much more interesting fact that Thomas was still working on the first one.
+<details class="examples">
+<summary>How much quota would 100 posts represent?</summary>
 
-Let's try some made-up numbers. Say I follow 10,000 people on the same plan for a week and see 100 games made specifically to burn spare quota. Give each game [the 4% of a weekly allowance Binkg reported for *Blackout District*](https://x.com/dummerspast39/status/2135111025188065743). That's one person's experience. I don't know the average.
+Suppose 10,000 people on the same plan post 100 games in a week, each made to use up spare quota. For this example, assume each game takes [the 4% of a weekly allowance Binkg reported for *Blackout District*](https://x.com/dummerspast39/status/2135111025188065743).
 
-If one in ten of those games gets posted, I'd estimate 1,000 games. At 4% each, that's 40 full weekly allowances, or **0.4% of the group's quota**. If one in a hundred gets posted, I'd estimate 10,000 games and **4% of the group's quota**.
+- If people post one game in ten, 1,000 games would use 40 full weekly allowances, or **0.4%** of the group’s quota.
+- If people post one in a hundred, 10,000 games would use 400 full weekly allowances, or **4%** of the group’s quota.
 
-The same 100 posts give me estimates a factor of ten apart. And even if I knew exactly how much spare quota went into games, I'd still know nothing about the guy who closed his laptop with 80% left.
+Both estimates depend on an assumed posting rate and leave out any quota that actually expires unused.
 
-I think the posts might be useful for tracking **when** developers have quota to spare. I'd ask a group of subscribers to record their remaining allowance a day before each weekly reset. In the weeks when they have half their quota left, do they start more games that last day than in the weeks when they've almost run out?
+</details>
 
-I'd track the games they never posted, too. If the fraction they share stays fairly steady, counting posts could tell us something. A drop after January 3 alone wouldn't convince me. That's also about when everybody goes back to work.
+*[How would you test this when Anthropic’s promotion ends on January 3, given that people are also coming back from the holidays?]*
 
-## So what about Astrocade?
+## Who plays them?
+
+On December 11, [Thomas Ricouard](https://x.com/Dimillian/status/2131480908460957867) posted his Paris Métro simulator and the next day [Nil Ni](https://x.com/_nilni/status/2131881125442420767) shared *Paris Metro Driver*. Both cover all 16 lines.
+
+{{< still "paris" 0 >}}Ricouard’s *Métro Paris*{{< /still >}}
+
+[*Paris Metro Driver*](https://www.aigameshare.com/games/paris-metro-driver) had 1,165 plays and just under 38 hours of playtime in AIGameShare’s December 28 snapshot of the last 30 days, or about **two minutes a play**.
+
+## What about Astrocade?
 
 On December 9, [Astrocade announced a $60 million round](https://www.astrocade.com/blog/astrocade-125-million-funding) co-led by Sequoia and Peak XV, bringing its total funding to $125 million.
 
-If I'm so skeptical about all these AI games, do I think Sequoia made a silly investment?
-
-I'd take the bet seriously. [Sequoia describes Astrocade](https://sequoiacap.com/companies/astrocade) as a place to discover things to play. Imagine scrolling through your feed, seeing that clip of *Fall Line* and being able to steer the bike with your thumb.
-
-I might crash into a tree, play something else and never touch *Fall Line* again. If I open Astrocade on the train tomorrow and play ten completely different games, Astrocade has a returning player.
-
-[Astrocade reported player numbers](https://www.astrocade.com/blog/astrocade-125-million-funding) for two months, both well before the December wave of demos. I added the last column.
+[Sequoia describes Astrocade](https://sequoiacap.com/companies/astrocade) as a place to create and discover games. The last column shows plays per monthly player using [Astrocade’s figures](https://www.astrocade.com/blog/astrocade-125-million-funding).
 
 | Month | Monthly players | Plays | Plays per player |
 | :--- | ---: | ---: | ---: |
 | May 2026 | About 5 million | 140 million | About 28 |
 | October 2026 | Over 15 million | 350 million | About 23 or fewer |
 
-The audience roughly tripled while plays per person appear to have gone down. That could happen even if the people who joined in May played more in October. All it takes is a lot of new people trying a handful of games.
+The monthly totals don’t tell us how many of the people who played in May came back in October, or how often they came back to play a different game.
 
-As a developer, I'd want to know how many of those 350 million plays I could get paid for. [Astrocade's creator program](https://www.astrocade.com/create/earn) requires 100,000 *significant* plays to qualify. The funding announcement doesn't say how many plays met that definition.
+*[How would you evaluate Sequoia’s investment if players kept coming back to Astrocade but never played the same game twice?]*
 
-As an investor, I'd start with the five million people who played in May. How many came back in October? On how many separate days? Twenty games on one train ride and one game on each of twenty commutes look exactly the same in that table.
+## Back to Fall Line
 
-Then I'd ask how much revenue those returning players brought in relative to the cost of finding them, generating the games and paying the creators. I can see the appeal of owning the feed. I'd need those numbers and the price of the deal to judge the investment.
+In [BananaOfMercy’s game](https://neongamewall.com/game/fall-line), tapping **R** rewinds about two seconds, whereas in [Raster Rain’s](https://neongamewall.com/game/fall-line-raster-rain) it sends you back to the last checkpoint with the clock still running.
 
-## What happens when you hit a tree?
-
-If I were trying to figure out whether to spend the next year of my life making a mountain biking game, I'd run a much cheaper experiment.
-
-I'd randomly split the audience for the same clip of *Fall Line*. One group sees a caption about which model made it and how long it took. The other gets a challenge to beat my time down the mountain. Both get the same Play link.
-
-For every thousand people who saw each version, how many came back the next day for another run?
-
-That's where I'd start worrying about what happens when you hit a tree. Both games let you press **R** when you screw up.
-
-If you're wearing [orange sleeves](https://neongamewall.com/game/fall-line-raster-rain), you go back to the last checkpoint. The clock keeps running. If you're wearing [blue sleeves](https://neongamewall.com/game/fall-line), you rewind about two seconds. Hold the key down and you can go back further.
-
-If I miss the same turn five times, I'd really like to be able to practice that turn without riding down half the mountain again. If I'm racing a friend, I have some pretty strong opinions about letting him rewind time.
-
-[BananaOfMercy reportedly logged 59 riding sessions in a week](https://neongamewall.com/game/fall-line). If I were making a mountain biking game, I'd get more out of reading about two of those sessions than I got out of scrolling through hundreds of launch posts.
-
-What felt so wrong about riding that bike on Tuesday that you went back and changed it on Wednesday?
+*[What would make you want to ride down the same hill again, and how would you measure that as a game developer?]*
