@@ -478,7 +478,7 @@ details[open] > summary::after { content: "−"; }
 @container (max-width: 19.5rem) {
   #compare-cities blockquote { white-space: normal; }
 }
-.comparison-item mark, .post-lines mark {
+.comparison-item mark, .post-lines mark, .game-gallery mark {
   color: hsl(var(--accent-hue) 100% 92%);
   background: hsl(var(--accent-hue) 80% 72% / .22);
   padding-inline: .08em;
@@ -536,6 +536,44 @@ details[open] > summary::after { content: "−"; }
   background: black;
 }
 .frame:hover img { outline: 1px solid var(--blog-accent); }
+.game-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem 1rem;
+  margin-block: 1.5rem 2rem;
+  scroll-margin-top: 2rem;
+}
+.game-gallery figure {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.45;
+}
+.game-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  margin-bottom: .5rem;
+}
+.gallery-title { font-weight: 700; }
+.gallery-title:hover img { outline: 1px solid var(--blog-accent); }
+.story .gallery-credit {
+  margin-left: .4rem;
+  color: var(--muted);
+  white-space: nowrap;
+  font-size: .875rem;
+}
+.game-gallery figcaption { margin-top: .25rem; text-wrap: pretty; }
+.game-gallery mark { margin-inline: 0; }
+@media (min-width: 20rem) {
+  #compare-surf mark { white-space: nowrap; }
+}
+@media (max-width: 34rem) {
+  .game-gallery { gap: 1.25rem .75rem; }
+  .game-gallery figure { font-size: .9375rem; }
+  .story .gallery-credit { display: block; margin: 0; }
+}
 .frame-credit { grid-row: 4; }
 .story-still { max-width: var(--measure); margin: 2rem 0; }
 .story-still figcaption > a:last-child { font-size: .85rem; white-space: nowrap; }
@@ -631,8 +669,12 @@ details[open] > summary::after { content: "−"; }
 @media (max-width: 42rem) {
   .harbor-evidence { display: block; }
   .harbor-evidence a { display: block; margin-bottom: .9rem; }
-  .comparison-pair { display: block; }
-  .comparison-item { display: flex; flex-direction: column; gap: .7rem; margin-bottom: 1.25rem; }
+  .comparison:not(#compare-paris) .comparison-pair { display: block; }
+  .comparison:not(#compare-paris) .comparison-item { display: flex; flex-direction: column; gap: .7rem; margin-bottom: 1.25rem; }
   .comparison-item blockquote { font-size: 1.0625rem; }
+  #compare-paris .comparison-pair { gap: .7rem .75rem; }
+  #compare-paris blockquote { font-size: .9375rem; }
+  #compare-paris :is(.post-credit, .frame-credit) { display: block; }
+  #compare-paris :is(.post-credit span, .frame-credit a) { display: block; }
   #compare-cities blockquote, #compare-boats blockquote { font-size: clamp(1rem, 5cqi, 1.0625rem); }
 }

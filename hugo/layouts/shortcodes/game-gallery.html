@@ -1,0 +1,17 @@
+{{- $key := .Get 0 -}}
+<div class="game-gallery" id="{{ $key }}">
+  {{ range index hugo.Data.mirage_gallery $key }}
+    {{ $frame := resources.Get (printf "images/mirage/%s" .image) }}
+    {{ $thumb := $frame.Fit "800x450 webp q85" }}
+    <figure>
+      <a class="gallery-title" href="{{ .url }}">
+        <img src="{{ $thumb.RelPermalink }}" alt="{{ .alt }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" loading="lazy" decoding="async">
+        {{ .title }} ↗
+      </a>
+      {{ if .credit }}<a class="gallery-credit" href="{{ .source }}">{{ .credit }} ↗</a>{{ end }}
+      <figcaption>
+        <q cite="{{ .source | default .url }}">{{ partial "highlight-phrases.html" (dict "text" .quote "phrases" .highlights) }}</q>
+      </figcaption>
+    </figure>
+  {{ end }}
+</div>

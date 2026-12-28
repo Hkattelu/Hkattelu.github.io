@@ -149,6 +149,20 @@ Ellipses mark cuts. The first omits Harukjan’s reference to the developer head
 
 [The subway version](https://x.com/Leo_Elory/status/2136176405067223504) on December 24 is a second post from Leo, compared with his own December 21 opener. [What People Made](https://www.whatpeoplemade.com/i/a-hyperrealistic-subway-surfing-game-from-one-html-file-223504.html) records the wording. It is not a third person pitching a wave simulator.
 
+## [Surf gallery in the revised draft](http://127.0.0.1:1313/blog/why-is-everyone-making-the-same-game/#compare-surf)
+
+Checked December 28, 2026. I selected the first four examples for their wording. The first two excerpts come from the posts above, the next two from project READMEs. These are public descriptions. The original prompts, how independently the games were made and the authors’ reasons for making them are separate questions. Leo's first link opens a video. The other five open games.
+
+| Game | Source of the wording | Source of the frame |
+| --- | --- | --- |
+| [Surf](https://surf-ruby.vercel.app/) | [poro’s README](https://github.com/poro/surf/blob/835f00cbf6532616f57578849b3e260f66b6725b/README.md) | Browser capture of the first wave, `surf-poro.jpg`. |
+| [SurfSaga](https://surfsaga.vercel.app/) | [Aarya Mhatre’s README](https://github.com/Aarya-Mhatre69/surfsaga/blob/42ff09bb2dca2964155a9402d5e9a5a7ac008b22/README.md) | Frame 100, counting from zero, from [the developer’s gameplay clip](https://github.com/Aarya-Mhatre69/surfsaga/blob/42ff09bb2dca2964155a9402d5e9a5a7ac008b22/docs/surfsaga.webp). [MIT license](https://github.com/Aarya-Mhatre69/surfsaga/blob/42ff09bb2dca2964155a9402d5e9a5a7ac008b22/LICENSE), copyright © 2026 Aarya Mhatre. |
+| [Offshore](https://playoffshore.vercel.app/) | [Tony Simons’s video description](https://www.youtube.com/watch?v=dPuFGoOWGK4) and [repository](https://github.com/tony-simons-aiowa/offshore-surf) confirm the title and game link. | [BrowserGaming](https://browsergaming.com/games/offshore/) · [gameplay still](https://browsergaming.com/_astro/offshore.D4dKizx3.jpg) |
+| [Lướt Sóng](https://one61-surf.vercel.app/) | [161seconds’ README](https://github.com/161seconds/one61-surf/blob/100754989099dce74df4773f21998ae624a81e2d/README.md) | [The developer’s Hạ Long Bay still](https://github.com/161seconds/one61-surf/blob/100754989099dce74df4773f21998ae624a81e2d/docs/ha-long.jpg) |
+| [Leo’s subway demo](https://x.com/Leo_Elory/status/2136176405067223504) | [Indexed post](https://www.whatpeoplemade.com/i/a-hyperrealistic-subway-surfing-game-from-one-html-file-223504.html) | [The video poster](https://pbs.twimg.com/amplify_video_thumb/2136175767893442560/img/f-ukSkWUf3m6maq1.jpg), paired with the December 21 footage above. |
+
+[Ritesh Pokharel’s README](https://github.com/RiteshPokharel/endless-surf/blob/b43e3dc57491e349f2116ba33ac514ffb21d5a1b/README.md) gives the reason for making [Endless Surf](https://surf.riteshpokharel.com.np/). It uses a track, so the quota section cites it separately.
+
 ## [Sun elevation](http://localhost:1313/blog/the-overnight-dream-game-mirage/#sun-elevation)
 
 Two local browser captures of the [Three.js ocean example](https://threejs.org/examples/webgl_shaders_ocean.html), by the Three.js authors, on December 27. The [source](https://github.com/mrdoob/three.js/blob/dev/examples/webgl_shaders_ocean.html) sets elevation to 2°. I hid the controls and fixed the example’s time at 1.35 seconds for both frames. The camera, material, clouds and exposure are the same. Only the sun elevation changed, from 2° to 30°. The published asset would be two stills with an HTML slider. Three.js is [MIT licensed](https://github.com/mrdoob/three.js/blob/dev/LICENSE). No engine code or source textures are embedded.

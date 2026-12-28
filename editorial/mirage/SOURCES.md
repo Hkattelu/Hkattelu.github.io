@@ -65,7 +65,7 @@ Reviewed December 27, 2026. Each row links to a distinct citation from the draft
 | [Sunwake](https://vibegamer.io/game/sunwake) | Water and amber shards confirmed. |
 | [Wake Rush](https://neongamewall.com/game/wake-rush) | Speedboat racing confirmed. |
 | [Second Reef](https://neongamewall.com/game/second-reef) | Dominik Sobe’s surfing game and inspiration verified. Prompt count is self-reported. |
-| [Surfing video](https://www.youtube.com/watch?v=dPuFGoOWGK4) | Metadata indicates a 3D surfing game. Could not confirm Offshore as the title. |
+| [Surfing video](https://www.youtube.com/watch?v=dPuFGoOWGK4) | Rechecked December 28. Tony Simons names *Offshore* in the video title and links both the [game](https://playoffshore.vercel.app/) and [source](https://github.com/tony-simons-aiowa/offshore-surf). |
 | [Big-wave surfing](https://www.reddit.com/r/accelerate/comments/1yqlevu/i_asked_opus_56_to_build_me_a_big_wave_surfing/) | The one-hour claim is in the post. No independent build log. |
 | [Jet ski](https://www.reddit.com/r/ClaudeAI/comments/1yrhel0/opus_56_blew_my_mind_i_built_a_jet_ski_game_with/) | Showcase exists. Could not verify the attributed browser-tab quip in accessible replies. |
 | [Slopwater](https://neongamewall.com/game/slopwater-opus) | Same creator made an Opus version of an earlier Astra build. Reuse needs an explicit counting rule. |

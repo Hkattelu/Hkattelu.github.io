@@ -52,6 +52,7 @@ This wave coincides with two model launches ten days apart. On December 11, [Ope
 
 Suppose it’s Friday night and you’ve used 42% of your coding plan with eleven hours to go before it resets. You could start a long-running job to just make a game!
 
+- In the [README](https://github.com/RiteshPokharel/endless-surf/blob/b43e3dc57491e349f2116ba33ac514ffb21d5a1b/README.md) for [*Endless Surf*](https://surf.riteshpokharel.com.np/), Ritesh Pokharel writes “claude gave everyone 2x tokens for christmas so I had to burn them all lol.”
 - There’s a Claude Code plugin called [burn-my-usage](https://github.com/FantasticSalad/burn-my-usage).
 - [High Sierra Labs](https://highsierralabs.github.io/End_of_week_challenge/) lists 18 leftover-quota projects, including an interactive polyhedron and a cosmic ray simulation.
 - [One Reddit poster](https://www.reddit.com/r/ClaudeCode/comments/1wydcos/i_gave_cc_10_hours_and_50_of_my_weekly_x20_limit/) gave Claude Code ten hours and half a weekly allowance to make a deliberately pointless game. [Another](https://www.reddit.com/r/ClaudeGameDev/comments/1xaaqgn/what_one_claude_max_weekly_limit_can_build_a/) framed a space sim around a week’s Claude Max limit.
@@ -123,26 +124,23 @@ Now go look at [*Lantern Cove: The Borrowed Light*](https://lantern-cove.akartit
 
 Even [Fal’s own game tutorial](https://fal.ai/learn/tools/how-to-build-a-game-with-gpt-6-astra) tells the model to make the rim light amber.
 
-[An analysis of 945 entries in Vibe Jam 2026](https://gamesbuiltwithai.com/blog/how-to-make-a-game-with-ai) found 618 that used Three.js, where the default elevation of the sun in the [ocean example](https://github.com/mrdoob/three.js/blob/dev/examples/webgl_shaders_ocean.html) is 2°.
-
-{{< sun-elevation >}}
-
 ## NO GAME ENGINE BRO!!!!!
 
 The posts repeat themselves as much as the games do, usually with something like "Free. In the browser. No game engine needed" or some crappy variation of that.
 
 {{< post-lines "boats" >}}
 
-{{< post-lines "surf" >}}
+Just looking at surfing games, I found the exact phrase “no game engine” in two posts and two READMEs. I threw in *Offshore* and *Lướt Sóng* at the bottom for comparison.
 
-{{< still "surf" 1 >}}*Second Reef*. If you ever get lost in a browser surfing game, keep the mountains on your left and the wall of turquoise water on your right.{{< /still >}}
+{{< game-gallery "compare-surf" >}}
+
+If you ever get lost in either of the first two games, keep the mountains on your left and the wall of turquoise water on your right.
+
+Also, how did *Surf* and *SurfSaga* manage to list “the wave, sky, cliffs, surfer” in the exact same order?
 
 My favorite variation on this pitch comes from Leo himself, who opened two posts three days apart like this.
 
-<div class="post-lines" id="surfing-posts">
-  <p><a href="https://x.com/Leo_Elory/status/2135137966590984366">Dec 21 ↗</a> <q><mark>I asked Opus 5.6 to build me a</mark> big wave <mark>surfing game</mark></q></p>
-  <p><a href="https://x.com/Leo_Elory/status/2136176405067223504">Dec 24 ↗</a> <q><mark>I asked Opus 5.6 to build me a</mark> hyperrealistic subway <mark>surfing game</mark></q></p>
-</div>
+{{< game-gallery "surfing-posts" >}}
 
 *[Who’s the audience for “no game engine”?]*
 
@@ -189,7 +187,7 @@ Both estimates depend on an assumed posting rate and leave out any quota that ac
 
 On December 11, [Thomas Ricouard](https://x.com/Dimillian/status/2131480908460957867) posted his Paris Métro simulator and the next day [Nil Ni](https://x.com/_nilni/status/2131881125442420767) shared *Paris Metro Driver*. Both cover all 16 lines.
 
-{{< still "paris" 0 >}}Ricouard’s *Métro Paris*{{< /still >}}
+{{< comparison "paris" >}}Both screenshots show Line 6, one on the Pont de Bir-Hakeim and the other at Trocadéro.{{< /comparison >}}
 
 [*Paris Metro Driver*](https://www.aigameshare.com/games/paris-metro-driver) had 1,165 plays and just under 38 hours of playtime in AIGameShare’s December 28 snapshot of the last 30 days, or about **two minutes a play**.
 
@@ -210,6 +208,18 @@ The monthly totals don’t tell us how many of the people who played in May came
 
 ## Back to Fall Line
 
-In [BananaOfMercy’s game](https://neongamewall.com/game/fall-line), tapping **R** rewinds about two seconds, whereas in [Raster Rain’s](https://neongamewall.com/game/fall-line-raster-rain) it sends you back to the last checkpoint with the clock still running.
+If I were trying to figure out whether to spend the next year of my life making a mountain biking game, I'd run a much cheaper experiment.
 
-*[What would make you want to ride down the same hill again, and how would you measure that as a game developer?]*
+I'd randomly split the audience for the same clip of *Fall Line*. One group sees a caption about which model made it and how long it took. The other gets a challenge to beat my time down the mountain. Both get the same Play link.
+
+For every thousand people who saw each version, how many came back the next day for another run?
+
+That's where I'd start worrying about what happens when you hit a tree. Both games let you press **R** when you screw up.
+
+If you're wearing [orange sleeves](https://neongamewall.com/game/fall-line-raster-rain), you go back to the last checkpoint. The clock keeps running. If you're wearing [blue sleeves](https://neongamewall.com/game/fall-line), you rewind about two seconds. Hold the key down and you can go back further.
+
+If I miss the same turn five times, I'd really like to be able to practice that turn without riding down half the mountain again. If I'm racing a friend, I have some pretty strong opinions about letting him rewind time.
+
+[BananaOfMercy reportedly logged 59 riding sessions in a week](https://neongamewall.com/game/fall-line). If I were making a mountain biking game, I'd get more out of reading about two of those sessions than I got out of scrolling through hundreds of launch posts.
+
+What felt so wrong about riding that bike on Tuesday that you went back and changed it on Wednesday?

@@ -1,0 +1,61 @@
+compare-surf:
+  - title: Big wave video
+    url: https://www.whatpeoplemade.com/i/surfing-game-built-in-one-hour-with-raw-code-and-math-984366.html
+    image: big-wave.jpg
+    alt: Spray comes off a turquoise wave with mountains on the left.
+    credit: Leo
+    source: https://x.com/Leo_Elory/status/2135137966590984366
+    quote: "No game engine just raw code and math"
+    highlights: ["No game engine"]
+  - title: Second Reef
+    url: https://secondreef.surf/
+    image: second-reef-pumping.jpg
+    alt: A first-person view down a board, mountains on the left and the wave on the right.
+    credit: Dominik Sobe
+    source: https://x.com/sobedominik/status/2135809222478909569
+    quote: "No game engine. The wave physics run entirely in your browser."
+    highlights: ["No game engine"]
+  - title: Surf
+    url: https://surf-ruby.vercel.app/
+    image: surf-poro.jpg
+    alt: A surfer climbs a steep blue wave opposite green cliffs.
+    credit: poro
+    source: https://github.com/poro/surf/blob/835f00cbf6532616f57578849b3e260f66b6725b/README.md
+    quote: "There is no game engine, no library, no build step and no asset file"
+    highlights: ["no game engine"]
+  - title: SurfSaga
+    url: https://surfsaga.vercel.app/
+    image: surf-saga.png
+    alt: A surfer rides a red board inside the curl of the wave.
+    credit: Aarya Mhatre
+    source: https://github.com/Aarya-Mhatre69/surfsaga/blob/42ff09bb2dca2964155a9402d5e9a5a7ac008b22/README.md
+    quote: "There is no game engine and there are no asset files."
+    highlights: ["no game engine"]
+  - title: Offshore
+    url: https://playoffshore.vercel.app/
+    image: offshore.jpg
+    alt: A surfer crouches inside a breaking green wave.
+    credit: Tony Simons
+    source: https://www.youtube.com/watch?v=dPuFGoOWGK4
+    quote: "Catch physics-based waves, land tricks, and chase your best score in surf contest heats."
+  - title: Lướt Sóng
+    url: https://one61-surf.vercel.app/
+    image: luot-song.jpg
+    alt: A surfer launches off a turquoise wave in front of the islands of Hạ Long Bay.
+    credit: 161seconds
+    source: https://github.com/161seconds/one61-surf/blob/100754989099dce74df4773f21998ae624a81e2d/README.md
+    quote: "Reshape the seabed and the wave changes under your board."
+
+surfing-posts:
+  - title: Dec 21
+    url: https://x.com/Leo_Elory/status/2135137966590984366
+    image: big-wave.jpg
+    alt: Leo’s first-person ride on a breaking wave.
+    quote: "I asked Opus 5.6 to build me a big wave surfing game"
+    highlights: ["I asked Opus 5.6 to build me a", "surfing game"]
+  - title: Dec 24
+    url: https://x.com/Leo_Elory/status/2136176405067223504
+    image: subway-leo.jpg
+    alt: A character in a red hoodie balances on the roof of a moving train.
+    quote: "I asked Opus 5.6 to build me a hyperrealistic subway surfing game"
+    highlights: ["I asked Opus 5.6 to build me a", "surfing game"]
