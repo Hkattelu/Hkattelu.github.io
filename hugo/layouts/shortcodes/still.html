@@ -1,5 +1,5 @@
 {{- $key := .Get 0 -}}
-{{- $item := index (index site.Data.mirage_posts $key) (int (.Get 1)) -}}
+{{- $item := index (index hugo.Data.mirage_posts $key) (int (.Get 1)) -}}
 {{- $source := $item.source -}}
 {{- if not $item.credit }}{{ $source = printf "https://neongamewall.com/game/%s" $source }}{{ end -}}
 <figure class="story-still" id="still-{{ $key }}">

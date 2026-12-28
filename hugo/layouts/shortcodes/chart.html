@@ -1,5 +1,5 @@
 {{- $name := .Get 0 -}}
-{{- $data := index site.Data .Page.Params.charts $name -}}
+{{- $data := index hugo.Data .Page.Params.charts $name -}}
 <figure class="chart" aria-labelledby="{{ $name }}-title">
   <figcaption>
     <strong id="{{ $name }}-title">{{ $data.title }}</strong>
