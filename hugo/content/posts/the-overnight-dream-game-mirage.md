@@ -16,22 +16,45 @@ teaser: "Very familiar ways of announcing you made a browser game"
 These last couple of weeks, I've been randomly seeing posts about people making browser games across
 my various feeds. At a rate that I had never seen before.
 
-Now, obviously this is to be expected as more and more people are using LLMs to code.This wave coincides with two
+Now, obviously this is to be expected as more and more people are using LLMs to code. This wave coincides with two
 model launches ten days apart. OpenAI released [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) on 
 December 11, 2026. Anthropic followed with [Claude Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) on December 21. 
 
-Every single time i would open my app or refresh a feed, I would see a game post from a different person.
-And i wasn't event engaging with any of them. So, I started to look a little closer and started to
-recognize a few patterns. 
+Every single time I would open my app or refresh a feed, I would see a game post from a different person.
+And I wasn't even engaging with any of them. So, I started to look a little closer and started to
+recognize a few patterns.
 
-The first egregious example I found was about cyberpunk racers
+I think a big part of this boom is AI quota. Subscription usage expires if you don't use it, and a browser game is an easy thing to spend it on.
+
+The first egregious example I found was about cyberpunk racers.
 
 {{< comparison "racers" >}}"a genuine AAA game"{{< /comparison >}}
 
 Look pretty similar if you ask me. In Jason Zhu’s archive, [Token Gremlin’s two prompts](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2132062028676112460) and [August’s](https://jasonzhu.ai/en/prompts/gpt-6-3-astra/2133580606076297447) match for **all 234 words**. The only difference is one says “Prompt 2,” the other says “and.”
 
+Then there are the city games.
 
 {{< comparison "cities" >}}Apparently both of these people saw [*Bike Around NYC*](https://neongamewall.com/game/bike-around-nyc) and decided to dump quota on their own versions.{{< /comparison >}}
+
+## Friday-night quotas and the sunk cost fallacy
+
+The timing lines up with how the subscriptions work. On December 11, [OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/) announced three times as much GPT-6.3 Astra usage as GPT-6.2 Astra on ChatGPT Plus, Pro and Business. On December 21, **Anthropic** began a [holiday promotion](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion) doubling usage on eligible Claude plans through January 3. Some subscribers also got a one-time reset to use by 11:59 p.m. Pacific on Christmas Eve.
+
+Suppose it’s Friday night. You’ve used 42% of your coding plan and the allowance resets in eleven hours. You could start a long running job to just make a game instead! People are already doing versions of this:
+
+- There’s a Claude Code plugin called [burn-my-usage](https://github.com/FantasticSalad/burn-my-usage).
+- [High Sierra Labs](https://highsierralabs.github.io/End_of_week_challenge/) lists 18 leftover-quota projects, including an interactive polyhedron and a cosmic ray simulation.
+- [One Reddit poster](https://www.reddit.com/r/ClaudeCode/comments/1wydcos/i_gave_cc_10_hours_and_50_of_my_weekly_x20_limit/) gave Claude Code ten hours and half a weekly allowance to make a deliberately pointless game. [Another](https://www.reddit.com/r/ClaudeGameDev/comments/1xaaqgn/what_one_claude_max_weekly_limit_can_build_a/) framed a space sim around a week’s Claude Max limit.
+- Reformed IT, a British IT company, [built 24 arcade games](https://reformed-it.co.uk/how-we-built-advent-arcade-with-claude-code/) for an Advent calendar in about two days. They used at most 22% of one week’s Claude allowance, which they price at £4.57.
+- On Christmas night, [an Ask HN poster](https://news.ycombinator.com/item?id=51055923) had a holiday reset and a weekly reset coming up. One of the jobs they queued was polishing a 3D browser game they estimated was already 80% done.
+
+Some people even report how much of their quota a game took. These two makers say 2% and 4%:
+
+{{< post-lines "rain" >}}
+
+{{< still "rain" 0 >}}*Black Rain: Requiem*. Token Gremlin used Astra and Binkg used Opus.{{< /still >}}
+
+When a game costs that little of an allowance that is about to expire, it’s easy to see why someone would make one. And people keep making the same ones.
 
 ## The wall of clones
 
@@ -39,8 +62,8 @@ Apparently BananaOfMercy spent [a week in November](https://x.com/BananaOfMercy/
 
 {{< comparison "bikes" >}}Both games are called *Fall Line* and pressing **R** moves you back.{{< /comparison >}}
 
-Perhaps these people ( or bots ) spent a lot of time testing. But maybe not. I found it funny that thse had
-name collisions though.  I wondered what the people making winter sports games had settled on.
+Perhaps these people (or bots) spent a lot of time testing. But maybe not. I found it funny that these had
+name collisions though. I wondered what the people making winter sports games had settled on.
 
 {{< comparison "frostline" >}}To be fair, these games are a bit different, but again, the name is the same and the concept is the same.{{< /comparison >}}
 
@@ -54,7 +77,23 @@ Another great name collision is *Low Sun*. A sunset game where you move fast on 
 
 {{< comparison "sun" >}}Well, they both have 4 wheels{{< /comparison >}}
 
-NeonGameWall added [“Longboard”](https://neongamewall.com/game/low-sun-longboard) to resolve the name collision. The [car game](https://neongamewall.com/game/low-sun) won out!. Odin’s [original racer](https://browsergaming.com/games/low-sun/) was already out earlier to be fair, and his post was just an update.
+NeonGameWall added [“Longboard”](https://neongamewall.com/game/low-sun-longboard) to resolve the name collision. The [car game](https://neongamewall.com/game/low-sun) won out! Odin’s [original racer](https://browsergaming.com/games/low-sun/) was already out earlier to be fair, and his post was just an update.
+
+*Dusk Patrol*(s) is a great example of how even the controls and the displays are the same!
+
+{{< comparison "dusk" >}}F to fire, Shift to boost. R is different though.{{< /comparison >}}
+
+Both projects credit Claude Opus 5.5 in their histories. [Josh Hamilton’s](https://github.com/nearbycoder/dusk-patrol/commit/32110faef8702972404ae95527437ed0e9b70ad3) is just about flying. In [jeiel85’s](https://github.com/jeiel85/dusk-patrol/commit/a79b65bbf6a69b750af9c28a0ba38fc3f9d6d2ed), you’re fighting off waves of enemies.
+
+Even a simple brick breaker gets the same name twice.
+
+{{< comparison "breaker" >}}Two games called *Neon Breaker*, in two languages{{< /comparison >}}
+
+I couldn’t establish whether either [Neon](https://github.com/guozihan851-sys/neon-breaker) [Breaker](https://github.com/pikachu-code-ai/neon-breaker) developer used AI, though.
+
+It happened with the Paris Métro too, one day apart. On December 11, [Thomas Ricouard](https://x.com/Dimillian/status/2131480908460957867) posted his Paris Métro simulator. On December 12, [Nil Ni](https://x.com/_nilni/status/2131881125442420767) shared *Paris Metro Driver*. Both cover all 16 lines.
+
+{{< still "paris" 0 >}}Ricouard’s *Métro Paris*{{< /still >}}
 
 ### How close are the matches?
 
@@ -69,7 +108,7 @@ Other names get you a much looser match.
 | Name | One game | Another game | What they share |
 | :---- | :---- | :---- | :---- |
 | Afterlight | [Afterlight](https://vibegamer.io/game/afterlight) by Thomas Ricouard | [Afterlight FPS](https://neongamewall.com/game/afterlight-fps) by Andres Gonzalez | Shooting a rifle at a temple cannot be a coincidence |
-| Emberwick | [Simon Willison’s game](https://simonwillison.net/2026/oct/28/vibe-game-development/) | [Shikhar’s game](https://neongamewall.com/game/emberwick) | Even the made-up word matches.  |
+| Emberwick | [Simon Willison’s game](https://simonwillison.net/2026/oct/28/vibe-game-development/) | [Shikhar’s game](https://neongamewall.com/game/emberwick) | Even the made-up word matches. |
 | Meridian | [Meridian](https://vibegamer.io/game/meridian-drive) | [Meridian / Motorsport](https://meridian-futuristic-race.openai.chatgpt.site/) | In my own testing I see "meridian" a lot |
 | Ash, bells and vows | [Ashen Bell III](https://neongamewall.com/game/ashen-bell-iii) and [Ashen Vow](https://evolink.ai/blog/gpt-6-3-astra-game) | [Ashes of the Bells](https://vibegamer.io/model/claude-opus-5-6-games) and [The Ember Vow](https://vibegamer.io/game/the-ember-vow) | This is just ridiculous |
 
@@ -81,9 +120,13 @@ Anyway, this is just my feed. I looked a bit more into NeonGameWall since it hos
 
 One wrinkle with counting words is that titles that are very similar *[Sunwind](https://neongamewall.com/game/sunwind)*, *[Sunward](https://vibegamer.io/game/sunward)* and *[Sunwake](https://vibegamer.io/game/sunwake)* give you three unique words. I'm not even counting *[Tidewind](https://www.reddit.com/r/ClaudeCode/comments/1yrtm5s/im_making_a_multiplayer_browser_game_where_you/)*.
 
+The same scenes keep recurring too.
+
+{{< chart "motifs" >}}
+
 ### Five recurring themes in the games
 
-Once you start looking for lanterns you get a lot of moths. I found two games called *Mothlight*, though they are pretty different
+Once you start looking for lanterns you get a lot of moths. I found two games called *Mothlight*, though they are pretty different.
 
 {{< comparison "mothlight" >}}One is a party game and the other is more of an arcade game{{< /comparison >}}
 
@@ -186,23 +229,9 @@ Some of the city builders explicitly credit [Bike Around NYC](https://neongamewa
 
 </details>
 
-## Fingerprints
+## Why they all look the same
 
-*Dusk Patrol*(s) is a great example of how even the controls and the displays are te same!
-
-{{< comparison "dusk" >}}F to fire, Shift to boost. R is different though.{{< /comparison >}}
-
-Both projects credit Claude Opus 5.5 in their histories. [Josh Hamilton’s](https://github.com/nearbycoder/dusk-patrol/commit/32110faef8702972404ae95527437ed0e9b70ad3) is just about flying. In [jeiel85’s](https://github.com/jeiel85/dusk-patrol/commit/a79b65bbf6a69b750af9c28a0ba38fc3f9d6d2ed), you’re fighting off waves of enemies.
-
-Sometimes the giveaway is in the sales pitch.
-
-{{< post-lines "boats" >}}
-
-Generall speaking, there are many recurring words though.
-
-{{< chart "motifs" >}}
-
-## Under the hood
+Quota helps explain why there are so many of these games. The models and their tools help explain why they look alike.
 
 ### Elias in the lighthouse
 
@@ -212,17 +241,19 @@ Now go look at [*Lantern Cove: The Borrowed Light*](https://lantern-cove.akartit
 
 {{< lantern-cove >}}
 
-The researchers found traces of this pattern in data used to teach models which answers people prefer. On a related note, A [separate study by Paech and colleagues](https://arxiv.org/html/2510.15061) found that *flickered* made the list of overrepresented words for 66 of 67 models.
+The researchers found traces of this pattern in data used to teach models which answers people prefer. On a related note, a [separate study by Paech and colleagues](https://arxiv.org/html/2510.15061) found that *flickered* made the list of overrepresented words for 66 of 67 models.
 
-<<<<<<< HEAD
-### NO GAME ENGINE BRO!!!!!
-=======
-An [earlier experiment](https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532) looked at what happens when people write with the model’s suggestions. Anil Doshi and Oliver Hauser had 293 people write eight-sentence stories, some of them with ideas from GPT-4. Readers rated the stories written with AI ideas as better written and more enjoyable. Those stories were also more similar to each other. One of the three assigned topics was an adventure on the open seas, so I’d like to apologize to everyone I just accused of making a boat game.
+An [earlier experiment](https://pmc.ncbi.nlm.nih.gov/articles/PMC11244532) looked at what happens when people write with the model’s suggestions. Anil Doshi and Oliver Hauser had 293 people write eight-sentence stories, some of them with ideas from GPT-4. Readers rated the stories written with AI ideas as better written and more enjoyable. Those stories were also more similar to each other.
 
-Sometimes the person typing is the one who asked for the glow. [Fal’s own game tutorial](https://fal.ai/learn/tools/how-to-build-a-game-with-gpt-6-astra) tells the model what color to make the rim light. It’s amber.
->>>>>>> 1da38a3965161569ed16df2d5d1e19f016509b6f
+The prompt matters as well. [Fal’s own game tutorial](https://fal.ai/learn/tools/how-to-build-a-game-with-gpt-6-astra) tells the model what color to make the rim light. It’s amber.
 
-One commonolaity you will often notice is the tendency to say something like "Free. In the browser. No game engine needed" or some crappy variation of that.
+The games also share a toolkit. [An analysis of 945 entries in Vibe Jam 2026](https://gamesbuiltwithai.com/blog/how-to-make-a-game-with-ai) found 618 that used Three.js.
+
+## NO GAME ENGINE BRO!!!!!
+
+The posts repeat themselves as much as the games do. One commonality you will often notice is the tendency to say something like "Free. In the browser. No game engine needed" or some crappy variation of that.
+
+{{< post-lines "boats" >}}
 
 {{< post-lines "surf" >}}
 
@@ -235,87 +266,24 @@ My favorite variation on this pitch comes from Leo himself. Here are the opening
   <p><a href="https://x.com/Leo_Elory/status/2136176405067223504">Dec 24 ↗</a> <q><mark>I asked Opus 5.6 to build me a</mark> hyperrealistic subway <mark>surfing game</mark></q></p>
 </div>
 
-There’s a pretty substantial tool kit hiding in that browsers. [An analysis of 945 entries in Vibe Jam 2026](https://gamesbuiltwithai.com/blog/how-to-make-a-game-with-ai) found 618 that used Three.js.
-
-## Friday-night quotas and the sunk cost fallacy
-
-Suppose it’s Friday night. You’ve used 42% of your coding plan and the allowance resets in eleven hours. You could start a long running job to just make a game instead!
-
-- There’s a Claude Code plugin called [burn-my-usage](https://github.com/FantasticSalad/burn-my-usage).
-- [High Sierra Labs](https://highsierralabs.github.io/End_of_week_challenge/) lists 18 leftover-quota projects, including an interactive polyhedron and a cosmic ray simulation.
-- [One Reddit poster](https://www.reddit.com/r/ClaudeCode/comments/1wydcos/i_gave_cc_10_hours_and_50_of_my_weekly_x20_limit/) gave Claude Code ten hours and half a weekly allowance to make a deliberately pointless game. [Another](https://www.reddit.com/r/ClaudeGameDev/comments/1xaaqgn/what_one_claude_max_weekly_limit_can_build_a/) framed a space sim around a week’s Claude Max limit.
-- Reformed IT, a British IT company, [built 24 arcade games](https://reformed-it.co.uk/how-we-built-advent-arcade-with-claude-code/) for an Advent calendar in about two days. They used at most 22% of one week’s Claude allowance, which they price at £4.57.
-- On Christmas night, [an Ask HN poster](https://news.ycombinator.com/item?id=51055923) had a holiday reset and a weekly reset coming up. One of the jobs they queued was polishing a 3D browser game they estimated was already 80% done.
-
-December made for a particularly good experiment. On December 11, [OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/) announced three times as much GPT-6.3 Astra usage as GPT-6.2 Astra on ChatGPT Plus, Pro and Business. On December 21, **Anthropic** began a [holiday promotion](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion) doubling usage on eligible Claude plans through January 3. Some subscribers also got a one-time reset to use by 11:59 p.m. Pacific on Christmas Eve.
-
-{{< post-lines "rain" >}}
-
-{{< still "rain" 0 >}}*Black Rain: Requiem*. Token Gremlin used Astra and Binkg used Opus. {{< /still >}}
-
 ## Who posts the games?
 
 Well, a lot of people. In a lot of countries! I mainly seem to see them on LinkedIn, and occasionally on X.
 
-{{< comparison "breaker" >}}Two games called *Neon Breaker*, in two languages{{< /comparison >}}
-
 [Pangram](https://www.pangram.com/blog/ai-in-your-feed) estimated that 41% of the LinkedIn posts over 250 words in its sample were fully AI-generated.
 
-<<<<<<< HEAD
-=======
-The [Chinese menu](https://github.com/guozihan851-sys/neon-breaker) offers a wider paddle, three balls and a laser. So does the [English one](https://github.com/pikachu-code-ai/neon-breaker). I can tell you what all twelve boxes do. I couldn’t establish whether either developer used AI.
+On X, the payouts changed this fall. It [retired Creator Revenue Sharing](https://internationalfinance.com/technology/x-kills-revenue-sharing-to-start-paying-only-for-work-you-actually-made/) on September 7. The replacement, Original Content Rewards, excludes copied and lightly edited posts and pays for views from Premium subscribers on the home timeline.
 
-There’s a temptation to sort everyone into hobbyists, advertisers and people farming engagement. Try doing it for someone who spent a week polishing a bike game, sells a developer tool and genuinely loves mountain biking.
-
-[Pangram](https://www.pangram.com/blog/ai-in-your-feed) estimated that 41% of the LinkedIn posts over 250 words in its sample were fully AI-generated. That tells us something about long posts on LinkedIn. It doesn’t tell us who’s getting paid for a twenty-second clip of a jet ski.
-
-X did change what it pays for this fall. It [retired Creator Revenue Sharing](https://internationalfinance.com/technology/x-kills-revenue-sharing-to-start-paying-only-for-work-you-actually-made/) on September 7. The replacement, Original Content Rewards, excludes copied and lightly edited posts and pays for views from Premium subscribers on the home timeline. An impression counts once half the post is on screen. Nobody has to press Play.
-
-The strangest example I found was a [reported $4.62 attempt to imitate a racing game](https://tech.yahoo.com/ai/chatgpt/articles/person-used-chatgpt-clone-indie-101518008.html) that Rozz Games had spent five years developing. Here’s how the person behind the imitation described the playtest.
+Actually playing the game can be optional. One person made a [reported $4.62 attempt to imitate a racing game](https://tech.yahoo.com/ai/chatgpt/articles/person-used-chatgpt-clone-indie-101518008.html) that Rozz Games had spent five years developing. They said:
 
 > I never even booted the game up to see how it plays
 
-It’s possible to get all the way to the argument about whether you’ve replaced a game developer without ever pressing Play.
->>>>>>> 1da38a3965161569ed16df2d5d1e19f016509b6f
+## Who plays them?
 
-## The Steam disconnect
+It’s hard to tell from a post. [Muhammad Hasham’s gallery](https://hasham.online/built-with-ai/gpt-6-3-astra) listed 2,896 Astra projects on December 27, games and otherwise. It had demo links for **98** of them.
 
-On December 11, [Thomas Ricouard](https://x.com/Dimillian/status/2131480908460957867) posted his Paris Métro simulator. On December 12, [Nil Ni](https://x.com/_nilni/status/2131881125442420767) shared *Paris Metro Driver*.
+[*Paris Metro Driver*](https://www.aigameshare.com/games/paris-metro-driver) does have a link, and AIGameShare publishes the numbers. On December 28 it showed 1,165 plays in 30 days and just under 38 hours of total playtime. That’s about **two minutes a play**.
 
-<<<<<<< HEAD
-{{< still "paris" 0 >}}.{{< /still >}}
-=======
-{{< still "paris" 0 >}}Ricouard’s *Métro Paris* on the Pont de Bir-Hakeim. [The other train](https://www.code2film.com/playbook/paris-metro-driver) is at Trocadéro, [two stops from Bir-Hakeim](https://www.ratp.fr/mediateur/sites/default/files/plans-lignes/Reseaux/Metro/m6.1508751153.pdf).{{< /still >}}
+This browser game boom also seems to exist completely separately from Steam. The games run in a browser tab and get announced in a feed.
 
-The part that’s hard to measure on X is what happens after someone clicks through. That takes a link. [Muhammad Hasham’s gallery](https://hasham.online/built-with-ai/gpt-6-3-astra) listed 2,896 Astra projects on December 27, games and otherwise. It had demo links for **98** of them.
-
-[*Paris Metro Driver*](https://www.aigameshare.com/games/paris-metro-driver) does have a link, and AIGameShare publishes the numbers. On December 28 it showed 1,165 plays in 30 days and just under 38 hours of total playtime. That’s about **two minutes a play**, for a game with 16 metro lines in it. The number I’d still like to see is how many people came back the next day to drive another train.
->>>>>>> 1da38a3965161569ed16df2d5d1e19f016509b6f
-
-Steam gives us a different angle. [SteamDB](https://steamdb.info/app/753/charts/) recorded **43.5 million** accounts online at once in October. With that many potential players, how much time goes to new games?
-
-{{< chart "steam" >}}
-
-[SteamDB](https://steamdb.info/stats/releases/) listed **35,554 releases** for 2026 when I checked on December 27. That’s about **68% more** than in all of 2025 and nearly as many as the 35,766 it lists from 2006 through 2019 combined. In a separate [December 1 snapshot](https://www.gamesradar.com/games/valve-doesnt-want-to-talk-about-it-but-steams-slop-problem-is-obvious-ai-disclosures-are-up-nearly-500-percent-in-2-years-and-most-games-never-crack-10-concurrent-players/), 12,311 of 29,554 releases carried a generative AI disclosure. 
-
-[Steam Replay](https://shiftdelete.net/en/steam-replay-2026-playtime-new-releases-older-games) puts the share of playtime going to that year’s releases at **15% in 2024, 14% in 2025 and 10% in 2026**. Games at least eight years old took 46% in the 2026 report, which counted play through December 14.
-
-[Alinea Analytics](https://alineaanalytics.substack.com/p/steams-discoverability-crisis) looked at 11,127 games, demos and DLC releases in November. Only 1,925 crossed ten simultaneous players during the observation period. The other 83% could still find an audience later.
-
-There’s a similar gap in [Chris Zukowski’s October Next Fest snapshot](https://howtomarketagame.com/2026/10/21/how-sloppy-is-the-october-2026-steam-next-fest/). He ranked the demos by peak concurrent players and counted the generative AI disclosures. They showed up on **8%** of the top 25, 12% of the next 25, 26% of the 50 after that and **35%** of the 6,942 below the top 100. The rankings can’t tell us whether a player even saw the disclosure. They do tell us who had a head start. The day before the festival, the median top 25 demo had 5,519 followers. Below the top 100, it was 15. Valve [canceled the February 2027 festival](https://kotaku.com/valve-is-so-overwhelmed-right-now-its-canceling-the-february-2027-steam-next-fest-2001001983) amid concerns about the volume of submissions.
-
-For a better sense of what players actually object to, [Northeastern researchers](https://hcirxiv.org/2026.pacm-chiplay.71/) studied 508,192 English-language Steam reviews and took a closer look at 600 of them. [One recurring complaint](https://www.gamesradar.com/games/steam-review-study-finds-players-reject-gen-ai-focused-on-what-it-can-automate-rather-than-on-what-players-need-and-are-quick-to-call-out-slop/) was that a developer had found a way to save themselves work at the player’s expense. The researchers named the dominant negative view “It Looks Like Nobody Cared.” Players were more open to AI when it gave them something new, like dialogue that responds to them.
-
-<<<<<<< HEAD
-Take [*Slotbound*](https://palai.media/en/articles/case-1-33m-profit-codex-claude). Min Kim spent about a year on the AI-assisted game, built in Lua and LÖVE. It had already passed 100,000 wishlists before launch. Kim reported 200,000 copies sold and **$1.33 million in gross revenue** in its first week.
-=======
-The effect on review scores is smaller than you’d guess from the comments. [Originality.ai](https://originality.ai/blog/game-slop-study), which sells AI detection, compared 17,734 Steam games with at least 20 reviews. Games with an AI disclosure averaged 76.2% positive. The rest averaged 82%. The comparison doesn’t control for price, genre or studio size.
-
-People will show up for something made quickly. [*1 in 8 Billion*](https://en.wikipedia.org/wiki/1_in_8_Billion) was reportedly built in four hours with Claude Opus 5.5. It gives you the life of a randomly generated person somewhere on Earth, one year per turn. It went viral in South Korea, and the creator of *Dragon Quest* praised it.
-
-Then there’s [*Slotbound*](https://palai.media/en/articles/case-1-33m-profit-codex-claude). Min Kim spent about a year on the AI-assisted game, built in Lua and LÖVE. It had already passed 100,000 wishlists before launch. Kim reported 200,000 copies sold and **$1.33 million in gross revenue** in its first week. Gamalytic puts the average playtime at **20.5 hours**. At two minutes a ride, that’s about 615 trips on the Paris Métro.
-
-I keep thinking about that first *Fall Line* post. Seven days riding down the same hill, telling a machine what felt wrong about a bicycle.
-
-I’d happily watch a twenty-second clip of either game. The thing that might keep me up until three in the morning is the difference between rewinding two seconds to try that corner again and being sent all the way back to the last checkpoint.
->>>>>>> 1da38a3965161569ed16df2d5d1e19f016509b6f
+It runs on quota instead. Anthropic’s holiday promotion ends on January 3. If quota is a big part of this boom, the posts should slow down after that.
