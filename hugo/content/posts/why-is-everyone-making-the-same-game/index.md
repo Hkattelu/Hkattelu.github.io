@@ -138,10 +138,6 @@ If you ever get lost in either of the first two games, keep the mountains on you
 
 Also, how did *Surf* and *SurfSaga* manage to list “the wave, sky, cliffs, surfer” in the exact same order?
 
-My favorite variation on this pitch comes from Leo himself, who opened two posts three days apart like this.
-
-{{< game-gallery "surfing-posts" >}}
-
 *[Who’s the audience for “no game engine”?]*
 
 ## Can you estimate how much quota is left over?
@@ -206,20 +202,12 @@ The monthly totals don’t tell us how many of the people who played in May came
 
 *[How would you evaluate Sequoia’s investment if players kept coming back to Astrocade but never played the same game twice?]*
 
-## Back to Fall Line
+## A personal note
 
-If I were trying to figure out whether to spend the next year of my life making a mountain biking game, I'd run a much cheaper experiment.
+I think my feed could’ve filled up with browser games over Christmas just from people trying to use up their extra quota, even if the audience for those games hadn’t grown at all.
 
-I'd randomly split the audience for the same clip of *Fall Line*. One group sees a caption about which model made it and how long it took. The other gets a challenge to beat my time down the mountain. Both get the same Play link.
+*[Which of your own games did you want to make even though you could already play a dozen versions of it?]*
 
-For every thousand people who saw each version, how many came back the next day for another run?
+*[What did you spend way too much time tweaking just for your own amusement?]*
 
-That's where I'd start worrying about what happens when you hit a tree. Both games let you press **R** when you screw up.
-
-If you're wearing [orange sleeves](https://neongamewall.com/game/fall-line-raster-rain), you go back to the last checkpoint. The clock keeps running. If you're wearing [blue sleeves](https://neongamewall.com/game/fall-line), you rewind about two seconds. Hold the key down and you can go back further.
-
-If I miss the same turn five times, I'd really like to be able to practice that turn without riding down half the mountain again. If I'm racing a friend, I have some pretty strong opinions about letting him rewind time.
-
-[BananaOfMercy reportedly logged 59 riding sessions in a week](https://neongamewall.com/game/fall-line). If I were making a mountain biking game, I'd get more out of reading about two of those sessions than I got out of scrolling through hundreds of launch posts.
-
-What felt so wrong about riding that bike on Tuesday that you went back and changed it on Wednesday?
+I mean, if I told you I was going to spend Friday night making a surfing game and you sent me all six links from earlier in this article, I’d probably thank you and spend Friday night making a surfing game anyway.

@@ -45,17 +45,3 @@ compare-surf:
     credit: 161seconds
     source: https://github.com/161seconds/one61-surf/blob/100754989099dce74df4773f21998ae624a81e2d/README.md
     quote: "Reshape the seabed and the wave changes under your board."
-
-surfing-posts:
-  - title: Dec 21
-    url: https://x.com/Leo_Elory/status/2135137966590984366
-    image: big-wave.jpg
-    alt: Leo’s first-person ride on a breaking wave.
-    quote: "I asked Opus 5.6 to build me a big wave surfing game"
-    highlights: ["I asked Opus 5.6 to build me a", "surfing game"]
-  - title: Dec 24
-    url: https://x.com/Leo_Elory/status/2136176405067223504
-    image: subway-leo.jpg
-    alt: A character in a red hoodie balances on the roof of a moving train.
-    quote: "I asked Opus 5.6 to build me a hyperrealistic subway surfing game"
-    highlights: ["I asked Opus 5.6 to build me a", "surfing game"]
