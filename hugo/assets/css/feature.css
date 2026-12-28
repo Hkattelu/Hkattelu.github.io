@@ -53,6 +53,13 @@ body {
   border-bottom: 1px solid var(--blog-rule);
 }
 .masthead > div { width: 61%; }
+.masthead.has-cover {
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1.5rem, 3vw, 3rem);
+}
+.masthead.has-cover > div { width: auto; }
+.feature-cover, .feature-cover img { display: block; width: 100%; }
+.feature-cover img { height: auto; }
 .byline, .contents summary, .return, .story thead, .story td::before {
   font: 700 .75rem/1.5 var(--mono);
   text-transform: uppercase;
@@ -363,6 +370,7 @@ details[open] > summary::after { content: "−"; }
   .masthead > div { width: auto; }
   .masthead h1 { font-size: clamp(1.55rem, 8vw, 3.2rem); }
   .masthead p { max-width: none; margin-top: 1.1rem; }
+  .feature-cover { margin: 1.5rem auto 2rem; max-width: 34rem; }
   .coast { position: relative; width: min(100%, 24rem); margin: 0 auto; inset: auto; transform: none; }
   .site-nav { gap: 1.25rem; height: 3.25rem; }
   .byline { font-size: .67rem; gap: .6rem; letter-spacing: .04em; }

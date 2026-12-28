@@ -25,3 +25,14 @@ enableRobotsTXT = true
 [outputs]
   home = ["HTML", "RSS"]
   section = ["HTML", "RSS"]
+
+# Reuse the site's background and display face when Hugo renders share cards.
+[[module.mounts]]
+  source = "assets"
+  target = "assets"
+[[module.mounts]]
+  source = "static/images/dark-background.jpg"
+  target = "assets/cards/background.jpg"
+[[module.mounts]]
+  source = "static/fonts/lust-display-regular.otf"
+  target = "assets/cards/display.otf"

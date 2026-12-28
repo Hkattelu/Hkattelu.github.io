@@ -6,7 +6,8 @@
 
 {{ define "main" }}
 <article class="feature" id="top">
-  <header class="masthead">
+  {{ $cover := partial "post-cover.html" . }}
+  <header class="masthead{{ if $cover }} has-cover{{ end }}">
     <div>
       <div class="byline">
         {{ with .Params.tags }}<span>{{ delimit . " / " }}</span>{{ end }}
@@ -16,7 +17,13 @@
       <h1>{{ if and .Params.highlight (hasSuffix .Title .Params.highlight) }}{{ strings.TrimSuffix .Params.highlight .Title }}<em>{{ .Params.highlight }}</em>{{ else }}{{ .Title }}{{ end }}</h1>
       <p>{{ .Description | markdownify }}</p>
     </div>
-    {{ with .Params.illustration }}{{ partial . $ }}{{ end }}
+    {{ with $cover }}
+      {{ $target := .image.RelPermalink }}
+      {{ with .comparison }}{{ $target = printf "#compare-%s" . }}{{ end }}
+      <a class="feature-cover" href="{{ $target }}">
+        <img src="{{ .image.RelPermalink }}" width="{{ .image.Width }}" height="{{ .image.Height }}" alt="{{ .alt }}" fetchpriority="high">
+      </a>
+    {{ else with .Params.illustration }}{{ partial . $ }}{{ end }}
   </header>
 
   <div class="reading">

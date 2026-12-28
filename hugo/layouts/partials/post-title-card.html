@@ -1,0 +1,12 @@
+{{- $font := resources.Get "cards/display.otf" -}}
+{{- $background := (resources.Get "cards/background.jpg").Fill "1200x630 center jpg q90" -}}
+{{- $size := 92 -}}
+{{- if gt (len .Title) 36 }}{{ $size = 76 }}{{ end -}}
+{{- if gt (len .Title) 60 }}{{ $size = 62 }}{{ end -}}
+{{- $topic := .Date.Format "Jan 2, 2006" -}}
+{{- with .Params.tags }}{{ $topic = printf "%s   /   %s" (index . 0) $topic }}{{ end -}}
+{{- $byline := images.Text "Himanshu Kattelu" (dict "font" $font "size" 42 "x" 78 "y" 64 "color" "#f5a3f5") -}}
+{{- $title := images.Text .Title (dict "font" $font "size" $size "x" 78 "y" 310 "aligny" "center" "linespacing" 12 "color" "#ffffff") -}}
+{{- $info := images.Text $topic (dict "size" 31 "x" 78 "y" 528 "color" "#e0e5f3") -}}
+{{- $base := $background.Filter (images.GaussianBlur 2) (images.Contrast -55) (images.Brightness -22) -}}
+{{- return ($base.Filter $byline $title $info) -}}
