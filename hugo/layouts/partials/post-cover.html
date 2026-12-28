@@ -1,0 +1,14 @@
+{{- $cover := false -}}
+{{- with .Resources.GetMatch "{cover,featured}.{jpg,jpeg,png,webp}" -}}
+  {{- $cover = dict "image" (.Fill "1200x630 center jpg q92") "alt" ($.Params.imagealt | default $.Title) -}}
+{{- else with .Resources.Get "cover.yaml" -}}
+  {{- $spec := . | transform.Unmarshal -}}
+  {{- $pair := index hugo.Data.mirage_posts $spec.comparison -}}
+  {{- $left := resources.Get (printf "images/mirage/%s" (index $pair 0).image) -}}
+  {{- $right := resources.Get (printf "images/mirage/%s" (index $pair 1).image) -}}
+  {{- $left = ($left.Crop $spec.left).Resize "600x630" -}}
+  {{- $right = ($right.Crop $spec.right).Resize "600x630" -}}
+  {{- $image := $left.Filter (images.Padding 0 600 0 0) (images.Overlay $right 600 0) (images.Process "jpg q94") -}}
+  {{- $cover = dict "image" $image "alt" $spec.alt "comparison" $spec.comparison -}}
+{{- end -}}
+{{- return $cover -}}
