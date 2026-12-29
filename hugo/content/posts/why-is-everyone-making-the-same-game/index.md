@@ -220,9 +220,43 @@ I keep seeing new places to put a browser game, and I was starting to wonder who
 - [Playgama](https://playgama.com/) — “Free Online Games — Play now on Playgama”
 - [Playgama for coding agents](https://playgama.com/mcp) — “Your Agent Publishes, We Bring the Players”
 
-I found [five sites](#platform-sources) where I could ask the same coding assistant that made my game to publish it for me. On November 5, the same day [Spawn explained how it was paying creators](https://www.spawn.co/about/make-games-full-time), [Jest announced a second developer fund](https://about.jest.com/blog/jest-fund-ii-now-open/). Jest says the first one doubled its catalogue from 30 to 60 apps in ten weeks.
+Just for browser games, I found **25 sites** with instructions for getting the same coding assistant that made your game to put it online for you.
 
-Now if you actually go to [the eleven homepages I checked](platforms.csv), eight of them have the word *play* in the title. What I find funny is that when I open one of these sites as a developer, the thing they’re trying to sell me is *you*.
+<div class="examples" id="publishing-sites">
+
+- [Agent Games](https://agentgames.dev/docs/mcp)
+- [AIGameShare](https://www.aigameshare.com/publish)
+- [aimade.games](https://aimade.games/docs/mcp)
+- [Arcadible](https://developer.arcadible.com/build/ai-agents)
+- [Astrocade](https://www.astrocade.com/blog/introducing-astrocade-mcp)
+- [Clawcade](https://clawcade.gg/publish)
+- [Dedi](https://dedi.run/)
+- [Fifth Door](https://play.fifthdoor.com/docs/mcp)
+- [Gamealia](https://gamealia.app/docs/publishing-with-ai)
+- [GameFoundry](https://www.gamefoundry.net/help/publish-via-mcp)
+- [Genex](https://genex.games/docs/guide/publish-your-game)
+- [IDC Games](https://developer.idcgames.com/en-US/quick-start)
+- [Mable](https://mable.gg/publish-html-game)
+- [Mixel](https://mixel.games/developers)
+- [Moonspell](https://docs.moonspell.app/start/publish-to-moonspell)
+- [Nimble Fox](https://nimblefox.ai/docs/agents)
+- [OriginGame](https://www.origingame.ai/docs?hl=en)
+- [Phaser](https://phaser.io/cli/deep-agents)
+- [PlayDrop](https://www.playdrop.ai/create/learn/mcp-publishing)
+- [Playgama](https://playgama.com/blog/main/built-a-game-with-ai-get-your-first-players-and-ad-revenue-with-playgama-mcp/)
+- [Rallycade](https://rallycade.games/docs/mcp)
+- [Sekai](https://sekai.ai/blog/can-my-ai-publish-my-game)
+- [VibeGameBox](https://vibegamebox.com/mcp/)
+- [YouGame](https://yougame.co/plugin)
+- [Zyplo](https://zyplo.io/en/integrate)
+
+</div>
+
+Now, there’s a pretty big difference between Dedi giving me a link I can send to my friends and Playgama offering to go out and find me some players. On Gamealia and GameFoundry the game still has to get past a human reviewer.
+
+On November 5, the same day [Spawn explained how it was paying creators](https://www.spawn.co/about/make-games-full-time), [Jest announced a second developer fund](https://about.jest.com/blog/jest-fund-ii-now-open/). Jest says the first one doubled its catalogue from 30 to 60 apps in ten weeks.
+
+I also did a separate check of [eleven gaming sites’ homepages](platforms.csv). Eight of them had the word *play* in the title. What I find funny is that when I open one of these sites as a developer, the thing they’re trying to sell me is *you*.
 
 ## What about Astrocade?
 
@@ -274,9 +308,11 @@ I mean, if I told you I was going to spend Friday night making a surfing game an
 The same script can also recount the [635 titles](game-titles.csv), [platform pages](platforms.csv), [catalogue totals](aigameshare-growth.csv) and [individual listings](aigameshare-listings.csv) if you save those files alongside it.
 
 <details class="examples" id="platform-sources">
-<summary>Where could I publish a game straight from a coding assistant?</summary>
+<summary>How did I count the publishing sites?</summary>
 
-I found dated instructions or announcements from five sites in 2026. These are the dates on the pages, so a feature may have been available earlier.
+I counted a service once if its own instructions showed how a coding assistant could put a browser game online or submit it for publication. I included game hosts and playtest links, and left out general web hosting and sites where I could only upload a ZIP by hand. The [links in the list](#publishing-sites) go to those instructions. I didn’t try publishing a game on all 25.
+
+Here are five dated examples from 2026. The dates are from the pages themselves, so a feature may have been available earlier.
 
 | Site | What the developer can do |
 | :--- | :--- |
@@ -286,7 +322,7 @@ I found dated instructions or announcements from five sites in 2026. These are t
 | [Mable, November 25](https://mable.gg/publish-html-game) | Submit a build and see who played past 30 seconds. |
 | [Sekai, December 1](https://sekai.ai/blog/can-my-ai-publish-my-game) | Publish to the feed from the same chat. |
 
-I also checked [Spawn](https://www.spawn.co/about/bring-a-game), [Mana](https://mana.gs/about), [Jest](https://about.jest.com/blog/jest-fund-ii-now-open/), [CrazyGames](https://docs.crazygames.com/), [Arkadium](https://corporate.arkadium.com/newsroom/arkadium-unveils-new-third-party-publishing-for-game-developers-alongside-its-apf1-one-million-dollar-fund/) and [Neon Gamewall](https://neongamewall.com/about). They do different jobs. Arkadium had already announced a $1 million publishing fund in 2024. Neon Gamewall reviews games hosted elsewhere and said it had picked six of 92 submissions.
+For the separate homepage check I used those five sites plus [Spawn](https://www.spawn.co/about/bring-a-game), [Mana](https://mana.gs/about), [Jest](https://about.jest.com/blog/jest-fund-ii-now-open/), [CrazyGames](https://docs.crazygames.com/), [Arkadium](https://corporate.arkadium.com/newsroom/arkadium-unveils-new-third-party-publishing-for-game-developers-alongside-its-apf1-one-million-dollar-fund/) and [Neon Gamewall](https://neongamewall.com/about). They do different jobs. Arkadium had already announced a $1 million publishing fund in 2024. Neon Gamewall reviews games hosted elsewhere and said it had picked six of 92 submissions.
 
 [The spreadsheet](platforms.csv) pairs each homepage with its developer or submission page. I counted *play* as a whole word in the English browser tab title on December 28. Five of the eleven also used *make*, *create* or *share*, with four sites in both groups. I picked sites I’d come across while researching the article. This can’t tell us how many companies launched this year or where they spend their advertising money.
 
