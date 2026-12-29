@@ -310,7 +310,13 @@ Well, it looks to be pretty different depending on whether you are a player, an 
  2. For developers, the [creator program](https://www.astrocade.com/create/earn) says that a significant play means [somebody stuck around for at least 30 seconds](https://www.astrocade.com/blog/analytics-transforming-creation)
  3. For "creators" (a play and social media view count the same, so it could be an influencer or a developers or both) in the [Creator contest](https://www.astrocade.com/contests/100k-creator-contest-2026), it simply says ["10.2 Plays are determined solely by Astrocade.](https://www.astrocade.com/contests/100k-creator-contest-2026/rules). Under [the scoring rules](https://www.astrocade.com/contests/100k-creator-contest-2026/rules), I’d get as many points for 1,000 qualifying views of a TikTok about my surfing game as I would for 1,000 valid plays of the game itself.
 
-If I tried six surfing games in one night and never came back, would I look any different in October’s numbers from someone who played the same game six days in a row?
+Maybe this is just my bias as a game developer, but when you tell me that 350 million games were played on your platform in October, my very next question is how many of those people came back the following day.
+
+If I tried six surfing games in one night and never opened Astrocade again, would I look any different in October’s numbers from someone who played the same game six days in a row?
+
+I'd imagine Sequoia had access to considerably more information than I do. But for a company that's published so many impressive numbers about how much people are playing its games, I'm genuinely surprised by how difficult it is to find anything about retention.
+
+From the outside looking in, I find it really difficult to evaluate a gaming platform when I don't know exactly what constitutes a play or how many of its players are consistently coming back.
 
 [Astrocade already tracks return visits and how much people interact with a game](https://www.astrocade.com/blog/hardest-recommendation-problem-in-tech). If I were sitting in on that Sequoia meeting I’d want to see a graph for each week’s new players, leaving out anybody who’d published a game. **What percentage came back the following week and spent at least 30 seconds playing somebody else’s game?**
 
