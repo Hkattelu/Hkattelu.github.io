@@ -288,6 +288,12 @@ I counted [this Astrocade thread](https://x.com/PlayAstrocade/status/21370218366
 
 Only **11 posts** asked for submissions or showed me how to get my game onto the platform. All 11 came from [IDC Games](https://x.com/idcgames/status/2133514027082952827), [Mixel](https://x.com/mixelgames1/status/2128816327242711436), [Playgama](https://www.linkedin.com/posts/playgama_still-the-only-person-whos-played-your-game-activity-7539658353086656514-OHqt) and [VibeGameBox](https://x.com/vibegamebox/status/2127774386140930088), four sites I’d put in the *Play* group above.
 
+I was curious whether anybody cared about the games as much as they cared about how to make them. If I set aside the threads like *Rimeburn* that do both, the 49 game recommendations on X got a [median of **111 views and 2 likes**](#engagement-check). The 14 posts about making games got roughly five times as many views and four times as many likes.
+
+The trouble is that ten of those recommendations came from PlayDrop in the last three days, and if I leave that one account out, 111 jumps to 345. Only five accounts posted both kinds and on four of them the median was actually higher for the games.
+
+When I added up all 3.4 million views on the game recommendations, **99.4%** came from two Astrocade posts about [*Techbro Kombat*](https://x.com/PlayAstrocade/status/2135811824109166625) and [*OceanBound*](https://x.com/PlayAstrocade/status/2135210513969914073). The second one talks about a developer getting 36.7 million plays across all their games. It got 1,349,836 views, while [the reply where Astrocade links to *OceanBound*](https://x.com/PlayAstrocade/status/2135211284677500944) got 11,997. I’d love to know how many people got in the boat.
+
 </div>
 
 What I find funny is that when I open one of these sites as a developer, the thing they’re trying to sell me is *you*.
@@ -318,6 +324,20 @@ The audience roughly tripled while plays per player appear to have gone down. I 
 I’m pretty skeptical of the **350 million plays**, especially since Astrocade gets a lot pickier about what counts as a play when it comes time to pay developers. To qualify for the [creator program](https://www.astrocade.com/create/earn) you need 100,000 “significant plays,” which means [somebody stuck around for at least 30 seconds](https://www.astrocade.com/blog/analytics-transforming-creation). How many of October’s plays made it that far?
 
 I’m also curious how many plays came from developers testing their own games, bots or people farming engagement by agreeing to play each other’s games. Astrocade’s [creator contest rules](https://www.astrocade.com/contests/100k-creator-contest-2026/rules) exclude starts in the editor and let it throw out self-plays, bots, click farms and play swaps. I couldn’t find anything in the funding announcement about which of those filters applied to October’s numbers or how many plays they’d remove.
+
+<div id="astrocade-tiktok">
+
+When I looked up [Astrocade on TikTok](https://www.tiktok.com/discover/astrocade) I kept seeing what looked like ads for making games. Then I came across [one TikTok about blowing up planets](https://www.tiktok.com/@astrocadestories/video/7702553055635508494) and [another about flinging a ragdoll around](https://www.tiktok.com/@astrocadedaily/video/7703248953948540174). They’re from different accounts but both captions end with the same instructions.
+
+> Search "Astrocade" to play it free.
+
+On [the hashtag page](https://www.tiktok.com/tag/astrocade) I counted [37 captions that actually used #astrocade](#tiktok-check) once I’d weeded out the ones about the old Bally console. Seven asked me to play and four pitched me on making games. Most were a lot harder to figure out from the caption alone, like [“did she get my hint”](https://www.tiktok.com/@genee.lee/video/7716875219259968798).
+
+A separate result on the page was tagged [#astrocadepartner](https://www.tiktok.com/@chuddlercheese/video/7724530303980621057). I have no idea which of these people got paid, but I did find [a brief on LaunchPoint](https://launchpoint.sh/deals/08b71f85-e21e-42bf-955d-f12fc274bb8d) offering **$40 for 1,000 views** on an Astrocade video, going all the way up to **$3,000 for 3 million**. TikTok was one of four places you could post it.
+
+I went back to those contest rules because [the person who made *Mermaid Lagoon*](https://www.tiktok.com/@vibecreai/video/7720935959059008774) mentioned entering Astrocade’s [$100,000 creator competition](https://www.astrocade.com/blog/100k-creator-competition). Under [section 10.1](https://www.astrocade.com/contests/100k-creator-contest-2026/rules), I could get as many points for 1,000 qualifying views of a TikTok about my surfing game as I could for 1,000 plays, even if none of you ever got on the surfboard.
+
+</div>
 
 [Astrocade already tracks return visits and how much people interact with a game](https://www.astrocade.com/blog/hardest-recommendation-problem-in-tech). If I were sitting in on that Sequoia meeting I’d want to see a graph for each week’s new players, leaving out anybody who’d published a game. **What percentage came back the following week and spent at least 30 seconds playing somebody else’s game?**
 
@@ -382,7 +402,7 @@ I picked these sites because they support publishing from a coding assistant. Th
 
 I looked for company accounts on X and LinkedIn for the [same 29 sites](social-accounts.csv). On December 28 (US Eastern time) I took up to ten of the most recent posts I could see on each account dated November 1 through December 28, 2026 (UTC). I used the first public timeline page on [Teapawt](https://www.nitter.cf/playastrocade) for X and the updates on each public LinkedIn company page. I checked account links against the companies’ sites, announcements or the web addresses in their profiles.
 
-I found posts I could use for 17 companies. The other 12 may well be posting somewhere I couldn’t see. Public feeds can be incomplete or out of date, and a company posting five times a day can fill its ten slots in a weekend. I don’t know how many people saw each post.
+I found posts I could use for 17 companies. The other 12 may well be posting somewhere I couldn’t see. Public feeds can be incomplete or out of date, and a company posting five times a day can fill its ten slots in a weekend. I could see [some public counters](#engagement-check), although I couldn’t tell how many different people saw each post.
 
 | What the company posted | X | LinkedIn | Total |
 | :--- | ---: | ---: | ---: |
@@ -401,6 +421,47 @@ I sorted by date so pinned posts got no special treatment. I counted a thread on
 Only Astrocade, IDC Games, Playgama and Rosebud had posts in my sample on both networks. Even among those four, I found game recommendations in 19 of 34 posts on X and three of 17 on LinkedIn.
 
 [All 148 posts with links, dates and my notes](social-posts.csv) · [Accounts and coverage](social-accounts.csv) · [Recount the results](check-counts.py)
+
+</details>
+
+<details class="examples" id="engagement-check">
+<summary>Did people get more views and likes talking about making games?</summary>
+
+I went back to the [same 148 posts](social-posts.csv) and split the ones aimed exclusively at creators into three groups. I put game design, development tools, mods and interviews about making games under *Make*. I kept the requests for submissions and publishing instructions separate. The rest included things like funding, analytics and avatar tools.
+
+| Topic on X | Posts | Median views | Median likes |
+| :--- | ---: | ---: | ---: |
+| Play | 49 | 111 | 2 |
+| Make | 14 | 536.5 | 8.5 |
+| Publish | 7 | 27 | 1 |
+| Other creator | 8 | 358 | 10 |
+| Both audiences | 8 | 1,705 | 25.5 |
+| Neither | 22 | 1,586 | 20.5 |
+
+Combining those three groups on X gives me 29 posts with a median of 366 views and 5 likes. I used the opening post’s counters even when the game link was in a reply. [X counts repeat views and includes promoted posts](https://help.x.com/en/using-x/view-counts). I can’t tell how many people clicked a link or whether anyone paid to promote a post.
+
+I used the public counters I saved on December 28, Eastern time. The X mirror showed a heart with no number 29 times, including 22 game recommendations and one post about making games. I counted those as zero. Leaving them out gives me 4 likes for *Play* and 10 for *Make*.
+
+Some posts had weeks to pick up views and others had hours. If I cut December 26–28 from both groups I get 359 views for *Play* and 536.5 for *Make*. Comparing medians within each account, game recommendations got more views at GameFoundry, Phaser, Playgama and Rosebud. Genex went the other way. Each comparison had just one or two posts on at least one side.
+
+On LinkedIn I could only see reactions, with a median of 0 reactions on 12 game recommendations, 4.5 on eight posts about making games and 10 on four about publishing. Fifth Door alone accounted for ten of the 12 recommendations.
+
+[Post and reply counts](social-posts.csv) · [Run the comparisons](check-counts.py)
+
+</details>
+
+<details class="examples" id="tiktok-check">
+<summary>What showed up under #astrocade on TikTok?</summary>
+
+I saved [the 16 results on Discover](tiktok-discover.csv) while signed out and [the 59 results on the hashtag page](tiktok-hashtag.csv) while signed in on December 28, Eastern time. Eleven videos appeared on both pages. Discover showed rounded views and likes. Fifteen of those 16 videos came from outside @playastrocade and seven came from just two accounts. The hashtag grid showed captions from 34 accounts and no counters.
+
+Of the 59 results on [#astrocade](https://www.tiktok.com/tag/astrocade), 42 had the exact hashtag in the caption, including five about [the old Bally console](https://www.tiktok.com/@retrotecheq/video/7108397774185581830). Of the **37** left, seven invited me to play, four pitched making games and 26 had no clear invitation either way.
+
+I counted [an invitation to play *Noodle Ninja*](https://www.tiktok.com/@tiffminzee/video/7714507815712263430) and [a request to comment for a game link](https://www.tiktok.com/@kevingamesit/video/7724507537474686260) as *Play*. Half the *Make* posts came from one account [pitching the MCP integration](https://www.tiktok.com/@xtrm_raze3/video/7700017699945975073) and then [doing it again](https://www.tiktok.com/@xtrm_raze3/video/7700022262149205280). I counted [a description of making a chess game](https://www.tiktok.com/@kritty008/video/7720970312237501735) as neither because it didn’t ask me to do anything.
+
+Across the whole grid, excluding six Bally videos, I got eight invitations to play and six to create, including [Astrocade’s call for contest entries](https://www.tiktok.com/@playastrocade/video/7704769637371628830). I only scored the captions. A video could make a pitch the caption never mentions, and the results you see may be different.
+
+The LaunchPoint offer uses the first 14 days and pays once per video based on the platform where it got the most views. The separate contest excludes paid amplification from scoring under section 10A.5. I couldn’t connect either program to a specific payout or measure what Astrocade spends on TikTok ads.
 
 </details>
 

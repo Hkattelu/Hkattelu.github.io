@@ -3,7 +3,8 @@
 Save screened.csv, posts.csv, prompts.csv and paris-activity.csv next to this file.
 For the other sections add game-titles.csv, platforms.csv, aigameshare-growth.csv
 and aigameshare-listings.csv. For social posts add social-posts.csv and
-social-accounts.csv. Run python check-counts.py. This checks snapshot
+social-accounts.csv. For TikTok add tiktok-discover.csv and tiktok-hashtag.csv.
+Run python check-counts.py. This checks snapshot
 arithmetic offline. It doesn't retrieve posts or score prompts.
 """
 import csv
@@ -184,6 +185,99 @@ if available("social-posts.csv", "social-accounts.csv"):
     if available("platforms.csv"):
         print("Homepage pitches for those sites:", {s: pitch[s] for s in asks})
 
+
+if available("social-posts.csv"):
+    from statistics import median
+
+    # Each thread has one set of counters, taken from the opening post.
+    measured = read("social-posts.csv")
+    groups = ("Play", "Make", "Publish", "Other creator", "Both", "Neither")
+    for row in measured:
+        play, creator = row["play"] == "1", row["creator"] == "1"
+        if play:
+            allowed = {"Both" if creator else "Play"}
+        elif row["submit"] == "1":
+            allowed = {"Publish"}
+        else:
+            allowed = {"Make", "Other creator"} if creator else {"Neither"}
+        check(row["focus"] in allowed, "Check focus for " + row["post_url"])
+        if row["network"] == "X":
+            check(row["x_views"].isdigit() and not row["linkedin_reactions"], "Check X views")
+            check(row["x_blank_heart"] == ("0" if row["x_likes"] else "1"), "Check blank likes")
+            check(bool(row["thread_followups"]) == row["x_reply_views"].isdigit(), "Check X reply")
+        else:
+            check(row["network"] == "LinkedIn" and row["linkedin_reactions"].isdigit()
+                  and not row["x_views"] and not row["x_likes"], "Check LinkedIn counters")
+
+    def engagement(label, sample):
+        if not sample:
+            return
+        if sample[0]["network"] == "LinkedIn":
+            print(label, len(sample), "median reactions", median(int(r["linkedin_reactions"]) for r in sample))
+            return
+        views = [int(r["x_views"]) for r in sample]
+        likes = [int(r["x_likes"] or 0) for r in sample]
+        shown = [int(r["x_likes"]) for r in sample if r["x_likes"]]
+        print(label, len(sample), "median views / likes", median(views), median(likes),
+              "blank hearts", len(likes) - len(shown), "median if omitted", median(shown) if shown else "-")
+
+    for network in ("X", "LinkedIn"):
+        for group in groups:
+            engagement(network + " " + group, [r for r in measured
+                       if r["network"] == network and r["focus"] == group])
+
+    xp = [r for r in measured if r["network"] == "X"]
+    games = [r for r in xp if r["focus"] == "Play"]
+    builds = [r for r in xp if r["focus"] == "Make"]
+    engagement("X creators including publishing and other tools", [r for r in xp
+               if r["creator"] == "1" and r["play"] == "0"])
+    engagement("Game picks without PlayDrop", [r for r in games if r["site"] != "PlayDrop"])
+    for label, sample in (("Play", games), ("Make", builds)):
+        engagement(label + " through Dec 25", [r for r in sample if r["date_utc"] < "2026-12-26"])
+    shared = {r["site"] for r in games} & {r["site"] for r in builds}
+    wins = Counter()
+    for name in sorted(shared):
+        a, b = [[int(r["x_views"]) for r in sample if r["site"] == name] for sample in (games, builds)]
+        print(name, "Play vs Make (count, median views)", (len(a), median(a)), (len(b), median(b)))
+        wins["Play" if median(a) > median(b) else "Make" if median(a) < median(b) else "Tie"] += 1
+    print("Higher median views by account:", dict(wins))
+    top = sorted(games, key=lambda r: int(r["x_views"]), reverse=True)[:2]
+    total = sum(int(r["x_views"]) for r in games)
+    top_views = sum(int(r["x_views"]) for r in top)
+    if total:
+        print("Top two game picks:", top_views, "of", total, f"({top_views / total:.1%})",
+              [r["post_url"] for r in top])
+
+    for r in top:
+        print("Opening views and reply views:", r["x_views"], r["x_reply_views"], r["thread_followups"])
+    li_games = [r for r in measured if r["network"] == "LinkedIn" and r["focus"] == "Play"]
+    print("LinkedIn game recommendations by site:", dict(Counter(r["site"] for r in li_games)))
+
+if available("tiktok-discover.csv"):
+    clips = read("tiktok-discover.csv")
+    check(len({c["url"] for c in clips}) == len(clips), "Repeated TikTok URL")
+    handles = Counter(c["account"] for c in clips)
+    print("TikTok results:", len(clips), "accounts:", len(handles), "outside the official handle:",
+          len(clips) - handles["playastrocade"], "top two:", handles.most_common(2))
+
+
+if available("tiktok-hashtag.csv"):
+    grid = read("tiktok-hashtag.csv")
+    urls = {v["url"] for v in grid}
+    check(len(urls) == len(grid), "Repeated hashtag result")
+    check(all(v["caption_invitation"] in {"Make", "Play", "Other", "Bally"}
+              and v["exact_hashtag"] in {"0", "1"} for v in grid), "Check hashtag coding")
+    print("TikTok hashtag grid:", len(grid), "results from", len({v["account"] for v in grid}), "accounts")
+    for label, group in (("Grid", grid), ("Exact tag", [v for v in grid if v["exact_hashtag"] == "1"])):
+        by_pitch = Counter(v["caption_invitation"] for v in group)
+        print(label, len(group), dict(by_pitch), "excluding Bally", len(group) - by_pitch["Bally"])
+        print("Creation invitations:", dict(Counter(v["account"] for v in group
+                                                    if v["caption_invitation"] == "Make")))
+    if available("tiktok-discover.csv"):
+        positions = {c["url"]: c["position"] for c in clips}
+        check(all(v["discover_position"] == positions.get(v["url"], "") for v in grid),
+              "Check overlap with Discover")
+        print("Videos on both pages:", len(urls & positions.keys()))
 
 if available("aigameshare-growth.csv", "aigameshare-listings.csv"):
     from bisect import bisect_left
