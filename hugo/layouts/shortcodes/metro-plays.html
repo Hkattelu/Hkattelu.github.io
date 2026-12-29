@@ -5,8 +5,9 @@
     <strong id="metro-title">How long did 67 plays last?</strong>
     Each dot is a day with at least one play of <em>Paris Metro Driver</em>. The two pink dots have the same play count.
   </figcaption>
-  <svg viewBox="0 0 452 285" role="img" aria-labelledby="metro-desc">
-    <title id="metro-desc">Daily plays and total hours played. AIGameShare recorded 67 plays on December 17 and December 27. Time played fell from 3 hours 13 minutes to 1 hour 19 minutes.</title>
+  <svg viewBox="-24 0 476 292" role="img" aria-labelledby="metro-desc">
+    <title id="metro-desc">Plays per day on the horizontal axis and total hours played per day on the vertical axis. AIGameShare recorded 67 plays on December 17 and December 27. Time played fell from 3 hours 13 minutes to 1 hour 19 minutes.</title>
+    <text text-anchor="middle" transform="translate(-7 130) rotate(-90)">Total hours played per day</text>
     {{ range seq 0 6 }}
       {{ $y := sub 244 (mul 38 .) }}
       <line x1="38" x2="428" y1="{{ $y }}" y2="{{ $y }}" stroke="var(--blog-rule)" />
