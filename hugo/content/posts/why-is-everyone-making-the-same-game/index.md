@@ -276,6 +276,20 @@ If you went by [Spawn’s](https://www.spawn.co/) browser tab, “Your Place to 
 
 I went back and looked for that little button on the other sites too. On **12 of the 18** that led with play, I could see something like “Make a game,” “Upload a game” or “For developers” without scrolling.
 
+<div id="social-posts">
+
+Remember all that extra quota over Christmas? Here’s [Playgama on X](https://x.com/PlaygamaCom/status/2136768514505519115) and [LinkedIn](https://www.linkedin.com/posts/playgama_everyones-on-holiday-but-were-here-for-activity-7542529428661297152-9mES) on December 26.
+
+> So if you finish a game somewhere between Christmas dinner and New Year’s fireworks, send it our way.
+
+I went looking for more posts like that on X and LinkedIn. Of the [148 posts I could check from 17 of the 29 companies](#social-check), **72** recommended a game, a playable demo or a collection of games. **61** had something for creators, like [Jest’s advice on what to show players in the first five minutes](https://www.linkedin.com/posts/jest-com_carousel-activity-7525616228636381184-Fp56).
+
+I counted [this Astrocade thread](https://x.com/PlayAstrocade/status/2137021836621951322) in both groups because it starts out teaching me how to prompt for wet roads and snow spray and then [invites me to play *Rimeburn*](https://x.com/PlayAstrocade/status/2137021837876023390).
+
+Only **11 posts** asked for submissions or showed me how to get my game onto the platform. All 11 came from [IDC Games](https://x.com/idcgames/status/2133514027082952827), [Mixel](https://x.com/mixelgames1/status/2128816327242711436), [Playgama](https://www.linkedin.com/posts/playgama_still-the-only-person-whos-played-your-game-activity-7539658353086656514-OHqt) and [VibeGameBox](https://x.com/vibegamebox/status/2127774386140930088), four sites I’d put in the *Play* group above.
+
+</div>
+
 What I find funny is that when I open one of these sites as a developer, the thing they’re trying to sell me is *you*.
 
 ## What about Astrocade?
@@ -325,7 +339,7 @@ I mean, if I told you I was going to spend Friday night making a surfing game an
 - [Daily plays and minutes for *Paris Metro Driver*](paris-activity.csv) and [the live activity chart](https://www.aigameshare.com/games/paris-metro-driver#activity-title).
 - [Python script to check the counts](check-counts.py). Save it alongside the four data files above and run `python check-counts.py`. It uses the saved numbers and links, so you don’t need an X account.
 
-The same script can also recount the [635 titles](game-titles.csv), [29 homepages](platforms.csv), [catalogue totals](aigameshare-growth.csv) and [individual listings](aigameshare-listings.csv) if you save those files alongside it.
+The same script can also recount the [635 titles](game-titles.csv), [29 homepages](platforms.csv), [social posts](social-posts.csv) with [the account list](social-accounts.csv), [catalogue totals](aigameshare-growth.csv) and [individual listings](aigameshare-listings.csv) if you save those files alongside it.
 
 <details class="examples" id="platform-sources">
 <summary>How did I count the publishing sites?</summary>
@@ -360,6 +374,33 @@ On the 18 pages I put under *Play*, I also looked for a button or link with word
 By coincidence, *play* appeared as a whole word in 18 page titles too. Only 13 were the same sites. [Download my notes and all 29 titles](platforms.csv) if you want to change any of my calls and [rerun the count](check-counts.py).
 
 I picked these sites because they support publishing from a coding assistant. This tells me what they put on the homepage that day. I don’t know who actually visited or where the companies spent their advertising money.
+
+</details>
+
+<details class="examples" id="social-check">
+<summary>Were the posts asking people to play a game or publish one?</summary>
+
+I looked for company accounts on X and LinkedIn for the [same 29 sites](social-accounts.csv). On December 28 (US Eastern time) I took up to ten of the most recent posts I could see on each account dated November 1 through December 28, 2026 (UTC). I used the first public timeline page on [Teapawt](https://www.nitter.cf/playastrocade) for X and the updates on each public LinkedIn company page. I checked account links against the companies’ sites, announcements or the web addresses in their profiles.
+
+I found posts I could use for 17 companies. The other 12 may well be posting somewhere I couldn’t see. Public feeds can be incomplete or out of date, and a company posting five times a day can fill its ten slots in a weekend. I don’t know how many people saw each post.
+
+| What the company posted | X | LinkedIn | Total |
+| :--- | ---: | ---: | ---: |
+| Play only | 49 | 12 | 61 |
+| Creators only | 29 | 21 | 50 |
+| Both | 8 | 3 | 11 |
+| Neither | 22 | 4 | 26 |
+| Total | 108 | 40 | 148 |
+
+I counted a specific game, playable demo or collection as a recommendation. Saying a game was made with Codex didn’t automatically make the post a pitch to developers. I looked for an invitation to make something, tools, advice or funding. I left general company news, reactions and greetings in *Neither*.
+
+Of the 61 posts for creators, seven on X and four on LinkedIn invited uploads, offered to host a demo or walked through getting a game onto the service. Jest’s three [calls for fund applications](https://www.linkedin.com/posts/jest-com_jest-fund-jestcom-activity-7538732711495077888-RaTC) count as funding. I excluded tool announcements from the submission count when they mentioned publishing as a feature without asking for games or explaining how to submit one.
+
+I sorted by date so pinned posts got no special treatment. I counted a thread once, including the company’s own follow-ups shown with it. I used the company’s words and links, excluding replies to other accounts, plain reposts, quoted authors’ words and anything shown only in a video. I counted the same message on two networks twice.
+
+Only Astrocade, IDC Games, Playgama and Rosebud had posts in my sample on both networks. Even among those four, I found game recommendations in 19 of 34 posts on X and three of 17 on LinkedIn.
+
+[All 148 posts with links, dates and my notes](social-posts.csv) · [Accounts and coverage](social-accounts.csv) · [Recount the results](check-counts.py)
 
 </details>
 

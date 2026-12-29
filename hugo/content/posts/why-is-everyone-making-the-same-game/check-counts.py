@@ -2,7 +2,8 @@
 
 Save screened.csv, posts.csv, prompts.csv and paris-activity.csv next to this file.
 For the other sections add game-titles.csv, platforms.csv, aigameshare-growth.csv
-and aigameshare-listings.csv. Run python check-counts.py. This checks snapshot
+and aigameshare-listings.csv. For social posts add social-posts.csv and
+social-accounts.csv. Run python check-counts.py. This checks snapshot
 arithmetic offline. It doesn't retrieve posts or score prompts.
 """
 import csv
@@ -142,6 +143,47 @@ if available("platforms.csv"):
     first = {r["site"] for r in pages if r["primary_pitch"] == "Play"}
     print("Title words: play", len(play), "make/share/create", len(make), "both", len(play & make))
     print("Play in title and play first:", len(play & first), "Different calls:", sorted(play ^ first))
+
+if available("social-posts.csv", "social-accounts.csv"):
+    # Count the manually coded captions, without depending on a live social feed.
+    social = read("social-posts.csv")
+    coverage = read("social-accounts.csv")
+    sites = {r["site"] for r in coverage}
+    check(len(sites) == len(coverage), "Duplicate site in coverage")
+    if available("platforms.csv"):
+        pitch = {r["site"]: r["primary_pitch"] for r in read("platforms.csv")}
+        check(sites == pitch.keys(), "Homepage and social samples differ")
+    networks = {"X": "x", "LinkedIn": "linkedin"}
+    counts = Counter((r["network"], r["site"]) for r in social)
+    check(len({r["post_url"] for r in social}) == len(social), "Duplicate social post")
+    for r in social:
+        check(r["site"] in sites and r["network"] in networks, "Unknown account")
+        check("2026-11-01" <= r["date_utc"] <= "2026-12-28", "Outside social sample window")
+        check(all(r[k] in {"0", "1"} for k in ("play", "creator", "submit", "fund")), "Bad flag")
+        check(int(r["creator"]) >= max(int(r["submit"]), int(r["fund"])), "Missing creator flag")
+    for r in coverage:
+        for network, key in networks.items():
+            n = counts[network, r["site"]]
+            check(n == int(r[key + "_sampled"]) <= 10, "Account count mismatch")
+            check(not n or r[key + "_account"], "Missing account link")
+
+    shared = {s for s in sites if all(counts[n, s] for n in networks)}
+    print("Social sample:", len({r["site"] for r in social}), "of", len(sites), "sites")
+    for network in ("X", "LinkedIn", "Total"):
+        subset = [r for r in social if network in ("Total", r["network"])]
+        flags = Counter((int(r["play"]), int(r["creator"])) for r in subset)
+        print(network, len(subset), "play only, creators only, both, neither:",
+              flags[1, 0], flags[0, 1], flags[1, 1], flags[0, 0])
+        print("Including overlap:", {k: sum(int(r[k]) for r in subset)
+                                     for k in ("play", "creator", "submit", "fund")})
+        matched = [r for r in subset if r["site"] in shared]
+        print("Same sites on both networks:", len(shared), "sites,",
+              sum(int(r["play"]) for r in matched), "play posts of", len(matched))
+    asks = Counter(r["site"] for r in social if r["submit"] == "1")
+    print("Submission posts:", dict(asks))
+    if available("platforms.csv"):
+        print("Homepage pitches for those sites:", {s: pitch[s] for s in asks})
+
 
 if available("aigameshare-growth.csv", "aigameshare-listings.csv"):
     from bisect import bisect_left
