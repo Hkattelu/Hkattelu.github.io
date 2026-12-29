@@ -220,7 +220,7 @@ I keep seeing new places to put a browser game, and I was starting to wonder who
 - [Playgama](https://playgama.com/) — “Free Online Games — Play now on Playgama”
 - [Playgama for coding agents](https://playgama.com/mcp) — “Your Agent Publishes, We Bring the Players”
 
-Just for browser games, I found **25 sites** with instructions for getting the same coding assistant that made your game to put it online for you.
+Just for browser games, I found **29 sites** where the same coding assistant that made your game can help you get it online.
 
 <div class="examples" id="publishing-sites">
 
@@ -236,7 +236,9 @@ Just for browser games, I found **25 sites** with instructions for getting the s
 - [GameFoundry](https://www.gamefoundry.net/help/publish-via-mcp)
 - [Genex](https://genex.games/docs/guide/publish-your-game)
 - [IDC Games](https://developer.idcgames.com/en-US/quick-start)
+- [Jest](https://docs.jest.com/dev-console/mcp)
 - [Mable](https://mable.gg/publish-html-game)
+- [Mana](https://mana.gs/skill.md)
 - [Mixel](https://mixel.games/developers)
 - [Moonspell](https://docs.moonspell.app/start/publish-to-moonspell)
 - [Nimble Fox](https://nimblefox.ai/docs/agents)
@@ -245,14 +247,16 @@ Just for browser games, I found **25 sites** with instructions for getting the s
 - [PlayDrop](https://www.playdrop.ai/create/learn/mcp-publishing)
 - [Playgama](https://playgama.com/blog/main/built-a-game-with-ai-get-your-first-players-and-ad-revenue-with-playgama-mcp/)
 - [Rallycade](https://rallycade.games/docs/mcp)
+- [Rosebud](https://rosebud.ai/docs/connector)
 - [Sekai](https://sekai.ai/blog/can-my-ai-publish-my-game)
+- [Spawn](https://www.spawn.co/about/bring-a-game)
 - [VibeGameBox](https://vibegamebox.com/mcp/)
 - [YouGame](https://yougame.co/plugin)
 - [Zyplo](https://zyplo.io/en/integrate)
 
 </div>
 
-Now, there’s a pretty big difference between Dedi giving me a link I can send to my friends and Playgama offering to go out and find me some players. On Gamealia and GameFoundry the game still has to get past a human reviewer.
+Now, there’s a pretty big difference between Dedi giving me a link I can send to my friends and Playgama offering to go out and find me some players. On Gamealia, GameFoundry and [Jest](https://docs.jest.com/dev-console/apps), the game still has to pass review before it goes live.
 
 On November 5, the same day [Spawn explained how it was paying creators](https://www.spawn.co/about/make-games-full-time), [Jest announced a second developer fund](https://about.jest.com/blog/jest-fund-ii-now-open/). Jest says the first one doubled its catalogue from 30 to 60 apps in ten weeks.
 
@@ -310,7 +314,7 @@ The same script can also recount the [635 titles](game-titles.csv), [platform pa
 <details class="examples" id="platform-sources">
 <summary>How did I count the publishing sites?</summary>
 
-I counted a service once if its own instructions showed how a coding assistant could put a browser game online or submit it for publication. I included game hosts and playtest links, and left out general web hosting and sites where I could only upload a ZIP by hand. The [links in the list](#publishing-sites) go to those instructions. I didn’t try publishing a game on all 25.
+I counted a service once if its own instructions showed how a coding assistant could upload or import a browser game for testing, review or publication. I included game hosts and playtest links, and left out general web hosting and sites where I could only upload a ZIP by hand. The [links in the list](#publishing-sites) go to those instructions. I didn’t try publishing a game on all 29.
 
 Here are five dated examples from 2026. The dates are from the pages themselves, so a feature may have been available earlier.
 
