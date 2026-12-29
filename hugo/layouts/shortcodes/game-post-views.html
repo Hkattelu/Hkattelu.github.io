@@ -15,15 +15,15 @@
   </figcaption>
   <table aria-labelledby="views-title">
     <thead>
-      <tr><th scope="col">Astrocade thread</th><th scope="col">Opening post</th><th scope="col">Reply with game link</th></tr>
+      <tr><th scope="col">Astrocade thread</th><th scope="col">Opening post views</th><th scope="col">Reply views</th></tr>
     </thead>
     <tbody>
       {{ range sort $threads "date" "desc" }}
         {{ $date := time.Format "Jan 2" .date }}
         <tr>
           <th scope="row"><small>{{ $date }}</small>{{ .label }}</th>
-          <td class="number" data-label="Opening post"><a href="{{ .post }}"><span class="sr-only">{{ $date }} opening post, </span>{{ lang.FormatNumber 0 .views }}<span class="sr-only"> views</span></a></td>
-          <td class="number" data-label="Reply with game link"><a href="{{ .reply }}"><span class="sr-only">{{ $date }} game link reply, </span>{{ lang.FormatNumber 0 .replyViews }}<span class="sr-only"> views</span></a></td>
+          <td class="number" data-label="Opening post views"><a href="{{ .post }}"><span class="sr-only">{{ $date }} opening post, </span>{{ lang.FormatNumber 0 .views }}<span class="sr-only"> views</span></a></td>
+          <td class="number" data-label="Reply views"><a href="{{ .reply }}"><span class="sr-only">{{ $date }} game link reply, </span>{{ lang.FormatNumber 0 .replyViews }}<span class="sr-only"> views</span></a></td>
         </tr>
       {{ end }}
     </tbody>
