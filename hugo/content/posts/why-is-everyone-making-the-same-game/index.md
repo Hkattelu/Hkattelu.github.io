@@ -310,9 +310,7 @@ Well, it looks to be pretty different depending on whether you are a player, an 
  2. For developers, the [creator program](https://www.astrocade.com/create/earn) says that a significant play means [somebody stuck around for at least 30 seconds](https://www.astrocade.com/blog/analytics-transforming-creation)
  3. For "creators" (a play and social media view count the same, so it could be an influencer or a developers or both) in the [Creator contest](https://www.astrocade.com/contests/100k-creator-contest-2026), it simply says ["10.2 Plays are determined solely by Astrocade.](https://www.astrocade.com/contests/100k-creator-contest-2026/rules). Under [the scoring rules](https://www.astrocade.com/contests/100k-creator-contest-2026/rules), I’d get as many points for 1,000 qualifying views of a TikTok about my surfing game as I would for 1,000 valid plays of the game itself.
 
-This is already odd, but let's take a step back a bit and pardon my french.
-
-**HOW THE FUCK ARE YOU A GAMING COMPANY, AND YOU CAN'T EVEN DEFINE WHAT A PLAY IS? WHY THE ACTUAL FUCK WOULD YOU DECLINE SHARING RETENTION NUMBERS????**
+If I tried six surfing games in one night and never came back, would I look any different in October’s numbers from someone who played the same game six days in a row?
 
 [Astrocade already tracks return visits and how much people interact with a game](https://www.astrocade.com/blog/hardest-recommendation-problem-in-tech). If I were sitting in on that Sequoia meeting I’d want to see a graph for each week’s new players, leaving out anybody who’d published a game. **What percentage came back the following week and spent at least 30 seconds playing somebody else’s game?**
 
