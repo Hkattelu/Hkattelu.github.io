@@ -273,6 +273,28 @@ details[open] > summary::after { content: "−"; }
   color: var(--muted);
 }
 .chart .note { margin-top: 1.5rem; }
+.breakdown-row + .breakdown-row { margin-top: 1.25rem; }
+.breakdown-label {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .25rem .75rem;
+  flex-wrap: wrap;
+}
+.breakdown-label b { font-size: 1rem; color: var(--blog-ink); }
+.breakdown-track {
+  display: flex;
+  height: .875rem;
+  margin-top: .4rem;
+  background: var(--blog-rule);
+}
+.breakdown-track i { background: var(--series); }
+.breakdown-track i + i {
+  background: repeating-linear-gradient(120deg, transparent 0 3px, hsl(var(--hue) 38% 22% / .4) 3px 5px), var(--contrast);
+}
+.breakdown .legend { margin: .5rem 0 0; gap: .2rem 1rem; }
+.breakdown-total { margin-top: 1.35rem; padding-top: .8rem; border-top: 1px solid var(--blog-rule); }
+.breakdown-total b { color: var(--series); font-size: 1.125rem; }
 .title-matches .legend { display: flex; gap: .5rem 1.2rem; }
 .title-matches details { border-top: 1px solid var(--blog-rule); }
 .title-matches summary {

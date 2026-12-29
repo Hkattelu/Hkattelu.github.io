@@ -197,23 +197,7 @@ December 17 and 27 both had exactly 67 plays, but people spent almost two and a 
 
 As a game developer I’m probably a terrible person to have in your analytics. If I’m making a surfing game I have a very good reason to open all six of the ones I linked earlier, and once I’ve figured out how you did the water I’m going right back to working on mine.
 
-## Who’s filling up all these sites?
-
-By the way, [Nil Ni also made AIGameShare](https://www.aigameshare.com/about), the site I got those playtime numbers from. He watched somebody make a game with GPT over the course of a meal and [built the first version of the site that same day](https://www.aigameshare.com/history).
-
-If I wanted to convince you that everybody spent their Christmas holidays making video games, I’d send you straight to [AIGameShare’s stats page](https://www.aigameshare.com/stats). **547 games** went up in the four weeks ending December 27, almost ten times as many as in the previous four weeks.
-
-Then I went through [the listings](aigameshare-listings.csv) to see who’d posted them.
-
-| Games added to AIGameShare | Nov 2–29 | Nov 30–Dec 27 |
-| :--- | ---: | ---: |
-| [Nil’s account](https://www.aigameshare.com/profile/nil) | 13 | 476 |
-| Everybody else | 44 | 71 |
-| Total | 57 | 547 |
-
-On December 26 alone, 237 of the 239 games linked back to Nil’s account. I can actually link you to the other two, [*Alien Shipwrecks*](https://www.aigameshare.com/games/alienshipwrecks) and [*TIME SCAR*](https://www.aigameshare.com/games/timescar).
-
-I have no idea how many of those games Nil made himself, or when. The [number of other accounts posting games](#listing-sources) went from 8 to 30, which is a pretty big jump in itself. But 463 of the 490 extra listings came from the account of the guy who runs the site.
+## The platform gold rush
 
 I keep seeing new places to put a browser game, and I was starting to wonder who exactly these sites were being marketed to. Here’s how Playgama describes itself in two different browser tabs.
 
@@ -274,29 +258,35 @@ On November 5, the same day [Spawn explained how it was paying creators](https:/
 
 If you went by [Spawn’s](https://www.spawn.co/) browser tab, “Your Place to Make Games with Friends,” you’d probably think it was aimed at people making games. When I opened it, the big Play button was for a game called *earth (modded)* and “Make a game” was a little button up in the corner.
 
-I went back and looked for that little button on the other sites too. On **12 of the 18** that led with play, I could see something like “Make a game,” “Upload a game” or “For developers” without scrolling.
+I went back and looked for that little button on the other sites too. On **12 of the 18** that led with play in [the original homepage survey](#homepage-check), I could see something like “Make a game,” “Upload a game” or “For developers” without scrolling.
+
+## Who’s filling up all these sites?
+
+[AIGameShare](https://www.aigameshare.com/stats) added 57 games in four weeks and then **547** in the next four. I wanted to know how many more people had started putting their games up over Christmas, so I went through [the listings](aigameshare-listings.csv) and counted the accounts.
+
+I kept ending up on [the profile of Nil Ni](https://www.aigameshare.com/profile/nil), [the guy who built AIGameShare](https://www.aigameshare.com/about).
+
+{{< catalogue-growth >}}
+
+Of the 490 extra listings, **463 came from Nil’s account**. I have no idea how many of those games he made himself, or when.
+
+The [number of other accounts posting games](#listing-sources) went from eight to 30. Between them they put up 71 games over the holidays, up from 44.
+
+## How much attention do the games get on X?
 
 <div id="social-posts">
 
-Remember all that extra quota over Christmas? Here’s [Playgama on X](https://x.com/PlaygamaCom/status/2136768514505519115) and [LinkedIn](https://www.linkedin.com/posts/playgama_everyones-on-holiday-but-were-here-for-activity-7542529428661297152-9mES) on December 26.
+When [Playgama tells developers](https://playgama.com/mcp) “We Bring the Players,” I’m curious how they do it. How often do these companies use their own accounts to get people to try a game?
 
-> So if you finish a game somewhere between Christmas dinner and New Year’s fireworks, send it our way.
+I went through [108 posts on X from 14 of the companies](#social-check). In **49 of them** they recommended a specific game, demo or collection of games without also pitching me on making one. I added up the views on those 49 posts, using just the first post in each thread.
 
-I went looking for more posts like that on X and LinkedIn. Of the [148 posts I could check from 17 of the 29 companies](#social-check), **72** recommended a game, a playable demo or a collection of games. **61** had something for creators, like [Jest’s advice on what to show players in the first five minutes](https://www.linkedin.com/posts/jest-com_carousel-activity-7525616228636381184-Fp56).
+{{< game-post-views >}}
 
-I counted [this Astrocade thread](https://x.com/PlayAstrocade/status/2137021836621951322) in both groups because it starts out teaching me how to prompt for wet roads and snow spray and then [invites me to play *Rimeburn*](https://x.com/PlayAstrocade/status/2137021837876023390).
+Two posts from Astrocade accounted for **99.4% of all those views**. The [median across the 49 posts](#engagement-check) was 111 views and two likes.
 
-Only **11 posts** asked for submissions or showed me how to get my game onto the platform. All 11 came from [IDC Games](https://x.com/idcgames/status/2133514027082952827), [Mixel](https://x.com/mixelgames1/status/2128816327242711436), [Playgama](https://www.linkedin.com/posts/playgama_still-the-only-person-whos-played-your-game-activity-7539658353086656514-OHqt) and [VibeGameBox](https://x.com/vibegamebox/status/2127774386140930088), four sites I’d put in the *Play* group above.
-
-I was curious whether anybody cared about the games as much as they cared about how to make them. If I set aside the threads like *Rimeburn* that do both, the 49 game recommendations on X got a [median of **111 views and 2 likes**](#engagement-check). The 14 posts about making games got roughly five times as many views and four times as many likes.
-
-The trouble is that ten of those recommendations came from PlayDrop in the last three days, and if I leave that one account out, 111 jumps to 345. Only five accounts posted both kinds and on four of them the median was actually higher for the games.
-
-When I added up all 3.4 million views on the game recommendations, **99.4%** came from two Astrocade posts about [*Techbro Kombat*](https://x.com/PlayAstrocade/status/2135811824109166625) and [*OceanBound*](https://x.com/PlayAstrocade/status/2135210513969914073). The second one talks about a developer getting 36.7 million plays across all their games. It got 1,349,836 views, while [the reply where Astrocade links to *OceanBound*](https://x.com/PlayAstrocade/status/2135211284677500944) got 11,997. I’d love to know how many people got in the boat.
+In the case of *OceanBound*, Astrocade put [the link to the game in a reply](https://x.com/PlayAstrocade/status/2135211284677500944). That reply had 11,997 views. I couldn’t tell how many people clicked through to the game.
 
 </div>
-
-What I find funny is that when I open one of these sites as a developer, the thing they’re trying to sell me is *you*.
 
 ## What about Astrocade?
 
@@ -325,17 +315,21 @@ I’m pretty skeptical of the **350 million plays**, especially since Astrocade 
 
 I’m also curious how many plays came from developers testing their own games, bots or people farming engagement by agreeing to play each other’s games. Astrocade’s [creator contest rules](https://www.astrocade.com/contests/100k-creator-contest-2026/rules) exclude starts in the editor and let it throw out self-plays, bots, click farms and play swaps. I couldn’t find anything in the funding announcement about which of those filters applied to October’s numbers or how many plays they’d remove.
 
+### What’s Astrocade selling on TikTok?
+
 <div id="astrocade-tiktok">
 
-When I looked up [Astrocade on TikTok](https://www.tiktok.com/discover/astrocade) I kept seeing what looked like ads for making games. Then I came across [one TikTok about blowing up planets](https://www.tiktok.com/@astrocadestories/video/7702553055635508494) and [another about flinging a ragdoll around](https://www.tiktok.com/@astrocadedaily/video/7703248953948540174). They’re from different accounts but both captions end with the same instructions.
+When I looked up [Astrocade on TikTok](https://www.tiktok.com/discover/astrocade), I thought I was seeing a bunch of ads aimed at developers. [This one about paying rent](https://www.tiktok.com/@_virtue_of_wisdom_/video/7721252233387576589) takes you through downloading the app, describing a game, testing it and submitting it for review in about 36 seconds.
 
-> Search "Astrocade" to play it free.
+I found 37 videos about the platform tagged [#astrocade](https://www.tiktok.com/tag/astrocade). For 26 of them I couldn’t tell from the caption whether they wanted me to make a game or play one. When I [checked the footage](#tiktok-check), **23 of those 26 showed a game or quiz in progress**.
 
-On [the hashtag page](https://www.tiktok.com/tag/astrocade) I counted [37 captions that actually used #astrocade](#tiktok-check) once I’d weeded out the ones about the old Bally console. Seven asked me to play and four pitched me on making games. Most were a lot harder to figure out from the caption alone, like [“did she get my hint”](https://www.tiktok.com/@genee.lee/video/7716875219259968798).
+Take a look at [“Actually horrible at this game?”](https://www.tiktok.com/@ray.arcade/video/7724492503071640863) At 29 seconds he’s guessing how much a pack of Uno cards costs. Watch the word *Astrocade* at the bottom of the screen. At 31 seconds a little white star takes its place and you’re asked to comment **“ASTRO”** to get the game.
 
-A separate result on the page was tagged [#astrocadepartner](https://www.tiktok.com/@chuddlercheese/video/7724530303980621057). I have no idea which of these people got paid, but I did find [a brief on LaunchPoint](https://launchpoint.sh/deals/08b71f85-e21e-42bf-955d-f12fc274bb8d) offering **$40 for 1,000 views** on an Astrocade video, going all the way up to **$3,000 for 3 million**. TikTok was one of four places you could post it.
+I saw the same star and the same instructions [on his block puzzle at 0:30](https://www.tiktok.com/@ray.arcade/video/7724190680414735629), [on Kevin’s detective game at 0:18](https://www.tiktok.com/@kevingamesit/video/7724507537474686260) and [on a third account at 0:22](https://www.tiktok.com/@chuddlercheese/video/7724530303980621057).
 
-I went back to those contest rules because [the person who made *Mermaid Lagoon*](https://www.tiktok.com/@vibecreai/video/7720935959059008774) mentioned entering Astrocade’s [$100,000 creator competition](https://www.astrocade.com/blog/100k-creator-competition). Under [section 10.1](https://www.astrocade.com/contests/100k-creator-contest-2026/rules), I could get as many points for 1,000 qualifying views of a TikTok about my surfing game as I could for 1,000 plays, even if none of you ever got on the surfboard.
+All four looked like ads to me, and all four were trying to get me to play. I couldn’t verify whether any of those accounts got paid. I did find [a brief on LaunchPoint](https://launchpoint.sh/deals/08b71f85-e21e-42bf-955d-f12fc274bb8d) offering **$40 for 1,000 views** on an Astrocade video, going up to **$3,000 for 3 million**.
+
+[The developer of *Mermaid Lagoon*](https://www.tiktok.com/@vibecreai/video/7720935959059008774) mentioned entering [Astrocade’s $100,000 creator competition](https://www.astrocade.com/blog/100k-creator-competition), which gave me another reason to look at the fine print. Under [the scoring rules](https://www.astrocade.com/contests/100k-creator-contest-2026/rules), I’d get as many points for 1,000 qualifying views of a TikTok about my surfing game as I would for 1,000 valid plays of the game itself.
 
 </div>
 
@@ -359,7 +353,7 @@ I mean, if I told you I was going to spend Friday night making a surfing game an
 - [Daily plays and minutes for *Paris Metro Driver*](paris-activity.csv) and [the live activity chart](https://www.aigameshare.com/games/paris-metro-driver#activity-title).
 - [Python script to check the counts](check-counts.py). Save it alongside the four data files above and run `python check-counts.py`. It uses the saved numbers and links, so you don’t need an X account.
 
-The same script can also recount the [635 titles](game-titles.csv), [29 homepages](platforms.csv), [social posts](social-posts.csv) with [the account list](social-accounts.csv), [catalogue totals](aigameshare-growth.csv) and [individual listings](aigameshare-listings.csv) if you save those files alongside it.
+The same script can also recount the [635 titles](game-titles.csv), [29 homepages](platforms.csv), [social posts](social-posts.csv) with [the account list](social-accounts.csv), [catalogue totals](aigameshare-growth.csv) and [individual listings](aigameshare-listings.csv) if you save those files alongside it. For the [TikTok review](#tiktok-check), include [Discover](tiktok-discover.csv), [the hashtag results](tiktok-hashtag.csv) and [my notes on the videos](tiktok-videos.csv).
 
 <details class="examples" id="platform-sources">
 <summary>How did I count the publishing sites?</summary>
@@ -400,9 +394,9 @@ I picked these sites because they support publishing from a coding assistant. Th
 <details class="examples" id="social-check">
 <summary>Were the posts asking people to play a game or publish one?</summary>
 
-I looked for company accounts on X and LinkedIn for the [same 29 sites](social-accounts.csv). On December 28 (US Eastern time) I took up to ten of the most recent posts I could see on each account dated November 1 through December 28, 2026 (UTC). I used the first public timeline page on [Teapawt](https://www.nitter.cf/playastrocade) for X and the updates on each public LinkedIn company page. I checked account links against the companies’ sites, announcements or the web addresses in their profiles.
+I looked for company accounts on X and LinkedIn for the [29 sites in my original sample](social-accounts.csv). On December 28 (US Eastern time) I took up to ten of the most recent posts I could see on each account dated November 1 through December 28, 2026 (UTC). I used the first public timeline page on [Teapawt](https://www.nitter.cf/playastrocade) for X and the updates on each public LinkedIn company page. I checked account links against the companies’ sites, announcements or the web addresses in their profiles.
 
-I found posts I could use for 17 companies. The other 12 may well be posting somewhere I couldn’t see. Public feeds can be incomplete or out of date, and a company posting five times a day can fill its ten slots in a weekend. I could see [some public counters](#engagement-check), although I couldn’t tell how many different people saw each post.
+I found posts I could use for 17 companies, including 14 on X. The other 12 may well be posting somewhere I couldn’t see. Public feeds can be incomplete or out of date, and a company posting five times a day can fill its ten slots in a weekend. I could see [some public counters](#engagement-check), although I couldn’t tell how many different people saw each post.
 
 | What the company posted | X | LinkedIn | Total |
 | :--- | ---: | ---: | ---: |
@@ -415,6 +409,14 @@ I found posts I could use for 17 companies. The other 12 may well be posting som
 I counted a specific game, playable demo or collection as a recommendation. Saying a game was made with Codex didn’t automatically make the post a pitch to developers. I looked for an invitation to make something, tools, advice or funding. I left general company news, reactions and greetings in *Neither*.
 
 Of the 61 posts for creators, seven on X and four on LinkedIn invited uploads, offered to host a demo or walked through getting a game onto the service. Jest’s three [calls for fund applications](https://www.linkedin.com/posts/jest-com_jest-fund-jestcom-activity-7538732711495077888-RaTC) count as funding. I excluded tool announcements from the submission count when they mentioned publishing as a feature without asking for games or explaining how to submit one.
+
+On December 26, Playgama put the same invitation on [X](https://x.com/PlaygamaCom/status/2136768514505519115) and [LinkedIn](https://www.linkedin.com/posts/playgama_everyones-on-holiday-but-were-here-for-activity-7542529428661297152-9mES).
+
+> So if you finish a game somewhere between Christmas dinner and New Year’s fireworks, send it our way.
+
+The other three companies asking for games or explaining how to publish them were [IDC Games](https://x.com/idcgames/status/2133514027082952827), [Mixel](https://x.com/mixelgames1/status/2128816327242711436) and [VibeGameBox](https://x.com/vibegamebox/status/2127774386140930088). All four led with games to play on their homepages.
+
+I counted [Jest’s advice on the first five minutes of a game](https://www.linkedin.com/posts/jest-com_carousel-activity-7525616228636381184-Fp56) under *Creators only*. I put [Astrocade’s thread about how to prompt for wet roads and snow spray](https://x.com/PlayAstrocade/status/2137021836621951322) under *Both* because it also [invites you to play *Rimeburn*](https://x.com/PlayAstrocade/status/2137021837876023390).
 
 I sorted by date so pinned posts got no special treatment. I counted a thread once, including the company’s own follow-ups shown with it. I used the company’s words and links, excluding replies to other accounts, plain reposts, quoted authors’ words and anything shown only in a video. I counted the same message on two networks twice.
 
@@ -440,6 +442,10 @@ I went back to the [same 148 posts](social-posts.csv) and split the ones aimed e
 
 Combining those three groups on X gives me 29 posts with a median of 366 views and 5 likes. I used the opening post’s counters even when the game link was in a reply. [X counts repeat views and includes promoted posts](https://help.x.com/en/using-x/view-counts). I can’t tell how many people clicked a link or whether anyone paid to promote a post.
 
+To reproduce the [views chart](#game-post-views), filter [the spreadsheet](social-posts.csv) to `network = X` and `focus = Play`, then add up `x_views`. The two biggest posts were [*Techbro Kombat*](https://x.com/PlayAstrocade/status/2135811824109166625) with 2,059,104 views and [*OceanBound*](https://x.com/PlayAstrocade/status/2135210513969914073) with 1,349,836. The other 47 added up to 21,689. I kept the views on replies in a separate column.
+
+Ten of the 49 recommendations came from PlayDrop in the last three days. Leaving that account out raises the median from 111 to 345 views.
+
 I used the public counters I saved on December 28, Eastern time. The X mirror showed a heart with no number 29 times, including 22 game recommendations and one post about making games. I counted those as zero. Leaving them out gives me 4 likes for *Play* and 10 for *Make*.
 
 Some posts had weeks to pick up views and others had hours. If I cut December 26–28 from both groups I get 359 views for *Play* and 536.5 for *Make*. Comparing medians within each account, game recommendations got more views at GameFoundry, Phaser, Playgama and Rosebud. Genex went the other way. Each comparison had just one or two posts on at least one side.
@@ -453,15 +459,29 @@ On LinkedIn I could only see reactions, with a median of 0 reactions on 12 game 
 <details class="examples" id="tiktok-check">
 <summary>What showed up under #astrocade on TikTok?</summary>
 
-I saved [the 16 results on Discover](tiktok-discover.csv) while signed out and [the 59 results on the hashtag page](tiktok-hashtag.csv) while signed in on December 28, Eastern time. Eleven videos appeared on both pages. Discover showed rounded views and likes. Fifteen of those 16 videos came from outside @playastrocade and seven came from just two accounts. The hashtag grid showed captions from 34 accounts and no counters.
+On December 28, 2026 (US Eastern time), I saved [16 results from Discover](tiktok-discover.csv) while signed out and [59 from the hashtag page](tiktok-hashtag.csv) while signed in. Eleven videos appeared on both pages. I removed those duplicates and six about [the old Bally console](https://www.tiktok.com/@retrotecheq/video/7108397774185581830), leaving [58 videos from 32 accounts](tiktok-videos.csv). Your feed may look different.
 
-Of the 59 results on [#astrocade](https://www.tiktok.com/tag/astrocade), 42 had the exact hashtag in the caption, including five about [the old Bally console](https://www.tiktok.com/@retrotecheq/video/7108397774185581830). Of the **37** left, seven invited me to play, four pitched making games and 26 had no clear invitation either way.
+I looked at the captions first. On the hashtag page, 37 videos about the platform actually had #astrocade in the caption. Seven asked me to play, four pitched making games and 26 did neither. For example, I counted [a request to comment for a game link](https://www.tiktok.com/@kevingamesit/video/7724507537474686260) as *Play* and [a pitch for the MCP integration](https://www.tiktok.com/@xtrm_raze3/video/7700017699945975073) as *Make*. [“did she get my hint”](https://www.tiktok.com/@genee.lee/video/7716875219259968798) went in the unclear group.
 
-I counted [an invitation to play *Noodle Ninja*](https://www.tiktok.com/@tiffminzee/video/7714507815712263430) and [a request to comment for a game link](https://www.tiktok.com/@kevingamesit/video/7724507537474686260) as *Play*. Half the *Make* posts came from one account [pitching the MCP integration](https://www.tiktok.com/@xtrm_raze3/video/7700017699945975073) and then [doing it again](https://www.tiktok.com/@xtrm_raze3/video/7700022262149205280). I counted [a description of making a chess game](https://www.tiktok.com/@kritty008/video/7720970312237501735) as neither because it didn’t ask me to do anything.
+I sampled nine frames from near the beginning to near the end of each of the 58 videos and checked extra frames on eight. I also ran a local speech recognizer on 16 clips as a spot check. I based the counts below on what I could see, so I could have missed a quick cut or a spoken pitch.
 
-Across the whole grid, excluding six Bally videos, I got eight invitations to play and six to create, including [Astrocade’s call for contest entries](https://www.tiktok.com/@playastrocade/video/7704769637371628830). I only scored the captions. A video could make a pitch the caption never mentions, and the results you see may be different.
+I counted a game or quiz in progress as *Game*, even if the person never told me to play. *Make* covers a walkthrough of how to create or submit a game, or an explicit invitation to do it. I used *Both* for videos that pitched playing and creating, and left things like skits with a random matchup filter in *Other*.
 
-The LaunchPoint offer uses the first 14 days and pays once per video based on the platform where it got the most views. The separate contest excludes paid amplification from scoring under section 10A.5. I couldn’t connect either program to a specific payout or measure what Astrocade spends on TikTok ads.
+| Videos | Game | Make | Both | Other |
+| :--- | ---: | ---: | ---: | ---: |
+| All 58 | 37 | 6 | 2 | 13 |
+| With #astrocade | 28 | 3 | 2 | 4 |
+| Of those, unclear from the caption | 23 | 0 | 0 | 3 |
+
+Each row is a subset of the one above it. Of the 26 with unclear captions, 12 showed a person above the game with the Astrocade name on screen. Nine were [the same guy playing the same word game](https://www.tiktok.com/@genee.lee/video/7716875219259968798). Across all 58, I saw the split screen with Astrocade branding 17 times.
+
+The four videos asking for the same comment came from three accounts across the full sample. [One used #astrocadepartner](https://www.tiktok.com/@chuddlercheese/video/7724530303980621057) so it’s outside the 37 with the exact hashtag. I don’t know whether somebody sent them a template or they copied each other.
+
+You can also miss the pitch if you only watch the first few seconds. In [this dating skit](https://www.tiktok.com/@nuju_08/video/7719403455856528653) I didn’t see the Astrocade logo until about 52 seconds into a 57-second video.
+
+The player labeled [*Mermaid Lagoon*](https://www.tiktok.com/@vibecreai/video/7720935959059008774) “Promotional content.” [TikTok uses that label for self-promotion](https://support.tiktok.com/en/business-and-creator/creator-and-business-accounts/promoting-a-brand-product-or-service?lang=en) and a separate “Paid partnership” label for third-party branded content. I couldn’t verify which creators, if any, Astrocade paid for these videos.
+
+The LaunchPoint offer counts the first 14 days and pays once per video based on the platform where it got the most views. TikTok was one of four eligible platforms. The separate creator contest excludes paid amplification under section 10A.5. Neither program tells me how much Astrocade spent on ads or how it counted plays in October.
 
 </details>
 
@@ -469,6 +489,8 @@ The LaunchPoint offer uses the first 14 days and pays once per video based on th
 <summary>How did I check who posted the games on AIGameShare?</summary>
 
 I saved [the daily catalogue totals](aigameshare-growth.csv) from [AIGameShare’s stats page](https://www.aigameshare.com/stats) at 9:45 p.m. UTC on December 28 and matched them to [the first 17 pages of listings](aigameshare-listings.csv) sorted [newest first](https://www.aigameshare.com/games?sort=new#all-games). I compared two four-week periods ending on Sundays and left out December 28, which was still in progress. The site only counts games still up when I checked.
+
+On December 26 alone, 237 of the 239 games linked back to Nil’s account. The other two were [*Alien Shipwrecks*](https://www.aigameshare.com/games/alienshipwrecks) and [*TIME SCAR*](https://www.aigameshare.com/games/timescar).
 
 The listings file shows the date inferred from that order and the profile credited on each game. I checked the publication times on both sides of the cutoffs and on the two December 26 games credited to other accounts. Those 12 timestamps are in the last column. I also checked the links against [Nil’s profile](https://www.aigameshare.com/profile/nil). A game listed under an account could have been made earlier or by somebody else.
 

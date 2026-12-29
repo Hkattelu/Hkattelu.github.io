@@ -1,0 +1,40 @@
+{{- $csv := .Page.Resources.Get "aigameshare-listings.csv" -}}
+{{- $rows := after 1 (transform.Unmarshal (dict "format" "csv") $csv) -}}
+{{- $periods := slice -}}
+{{- $max := 0 -}}
+{{- range $window := slice
+  (dict "label" "Nov 2–29" "start" "2026-11-02" "end" "2026-11-29")
+  (dict "label" "Nov 30–Dec 27" "start" "2026-11-30" "end" "2026-12-27") -}}
+  {{- $owner := 0 -}}
+  {{- $others := 0 -}}
+  {{- range $row := $rows -}}
+    {{- $date := index $row 1 -}}
+    {{- if and (ge $date $window.start) (le $date $window.end) -}}
+      {{- if eq (index $row 3) "https://www.aigameshare.com/profile/nil" -}}
+        {{- $owner = add $owner 1 -}}
+      {{- else -}}
+        {{- $others = add $others 1 -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $total := add $owner $others -}}
+  {{- $max = math.Max $max $total -}}
+  {{- $periods = $periods | append (dict "label" $window.label "owner" $owner "others" $others "total" $total) -}}
+{{- end -}}
+<figure class="chart breakdown" aria-labelledby="catalogue-title">
+  <figcaption>
+    <strong id="catalogue-title">New games on AIGameShare</strong>
+    Each bar covers four weeks in 2026.
+  </figcaption>
+  {{ range $periods }}
+    <div class="breakdown-row">
+      <div class="breakdown-label"><span>{{ .label }}</span><b>{{ .total }} games</b></div>
+      <div class="breakdown-track" aria-hidden="true">
+        <i style="width: {{ div (mul 100.0 .owner) $max }}%"></i>
+        <i style="width: {{ div (mul 100.0 .others) $max }}%"></i>
+      </div>
+      <div class="legend"><span>Nil’s account ({{ .owner }})</span><span>All others ({{ .others }})</span></div>
+    </div>
+  {{ end }}
+  <small class="note"><a href="{{ $csv.RelPermalink }}">Game listings (CSV)</a> · <a href="#listing-sources">How I matched the accounts</a></small>
+</figure>

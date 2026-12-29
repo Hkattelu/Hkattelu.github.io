@@ -1,0 +1,35 @@
+{{- $csv := .Page.Resources.Get "social-posts.csv" -}}
+{{- $rows := after 1 (transform.Unmarshal (dict "format" "csv") $csv) -}}
+{{- $titles := dict
+  "https://x.com/PlayAstrocade/status/2135811824109166625" "Techbro Kombat"
+  "https://x.com/PlayAstrocade/status/2135210513969914073" "OceanBound" -}}
+{{- $games := slice -}}
+{{- $total := 0 -}}
+{{- range $row := $rows -}}
+  {{- if and (eq (index $row 1) "X") (eq (index $row 10) "Play") -}}
+    {{- $views := int (index $row 11) -}}
+    {{- $games = $games | append (dict "url" (index $row 3) "views" $views) -}}
+    {{- $total = add $total $views -}}
+  {{- end -}}
+{{- end -}}
+{{- $top := first 2 (sort $games "views" "desc") -}}
+{{- $remaining := $total -}}
+{{- range $top }}{{ $remaining = sub $remaining .views }}{{ end -}}
+{{- $bars := $top | append (dict "views" $remaining) -}}
+<figure class="chart breakdown" id="game-post-views" aria-labelledby="views-title">
+  <figcaption>
+    <strong id="views-title">Views on {{ len $games }} X posts recommending games</strong>
+    X counts repeat views. The same person can show up more than once.
+  </figcaption>
+  {{ range $bars }}
+    <div class="breakdown-row">
+      <div class="breakdown-label">
+        {{ with .url }}<a href="{{ . }}">{{ index $titles . }}</a>{{ else }}<span>Other {{ sub (len $games) 2 }} posts</span>{{ end }}
+        <b>{{ lang.FormatNumber 0 .views }}</b>
+      </div>
+      <div class="breakdown-track" aria-hidden="true"><i style="width: {{ div (mul 100.0 .views) $total }}%"></i></div>
+    </div>
+  {{ end }}
+  <div class="breakdown-label breakdown-total"><strong>Total post views</strong><b>{{ lang.FormatNumber 0 $total }}</b></div>
+  <small class="note">Counts on December 28, 2026 · <a href="{{ $csv.RelPermalink }}">Post data (CSV)</a> · <a href="#engagement-check">Views and likes by topic</a></small>
+</figure>
