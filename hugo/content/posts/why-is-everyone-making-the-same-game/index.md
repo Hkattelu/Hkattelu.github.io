@@ -338,7 +338,9 @@ Astrocade, and other platform companies are trying to take advantage of this. Th
 
 But there is really very little evidence to me - as both a developer and player of games - that there are people consistently playing these games.
 
-Or maybe I'm just lying to myself and I should get in on the rush instead of making a console based comedy game.
+Or maybe I'm just lying to myself and I should get in on the rush instead of making a console-based comedy game.
+
+*If you want to see what I'm working on, check out [Real Bizarre Software](https://www.realbizarresoftware.com/), [sign up to playtest my game](https://www.realbizarresoftware.com/plus-one), or follow me on [X](https://x.com/HimanMakesGames), [Threads](https://www.threads.com/@realbizarresoftware) or [YouTube](https://www.youtube.com/@Glowstringman).*
 
 ## Appendix and sources
 
