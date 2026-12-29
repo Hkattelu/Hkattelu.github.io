@@ -2,7 +2,7 @@
 {{- $games := after 1 (transform.Unmarshal (dict "format" "csv") $csv) -}}
 <figure class="chart title-matches" id="title-matches" aria-labelledby="word-title">
   <figcaption>
-    <strong id="word-title">How many game titles contain these letters?</strong>
+    <strong id="word-title">How many game titles contain these words?</strong>
     {{ len $games }} games in Frontier Games, December 13, 2026. Open a row to see the titles.
   </figcaption>
   <div class="legend"><span>Whole word</span><span>Part of a longer word</span></div>
