@@ -4,6 +4,7 @@ Save screened.csv, posts.csv, prompts.csv and paris-activity.csv next to this fi
 For the other sections add game-titles.csv, platforms.csv, aigameshare-growth.csv
 and aigameshare-listings.csv. For social posts add social-posts.csv and
 social-accounts.csv. For TikTok add tiktok-discover.csv and tiktok-hashtag.csv.
+For the frame review include tiktok-videos.csv as well.
 Run python check-counts.py. This checks snapshot
 arithmetic offline. It doesn't retrieve posts or score prompts.
 """
@@ -278,6 +279,45 @@ if available("tiktok-hashtag.csv"):
         check(all(v["discover_position"] == positions.get(v["url"], "") for v in grid),
               "Check overlap with Discover")
         print("Videos on both pages:", len(urls & positions.keys()))
+
+
+if available("tiktok-videos.csv"):
+    videos = read("tiktok-videos.csv")
+    by_url = {v["url"]: v for v in videos}
+    check(len(by_url) == len(videos), "Repeated video in frame review")
+    for v in videos:
+        moments = [float(t) for t in v["sample_seconds"].split()]
+        check(len(moments) >= 9 and moments == sorted(moments)
+              and 0 <= moments[0] < moments[-1] <= float(v["duration_seconds"]),
+              "Check sample times for " + v["url"])
+        check(min(abs(t - float(v["example_seconds"])) for t in moments) <= 1.1,
+              "Example outside sample " + v["url"])
+        check(v["visual_focus"] in {"Game", "Make", "Both", "Other"}, "Unknown video category")
+        check(all(v[k] in {"0", "1"} for k in ("face_above_game_with_brand",
+                  "comment_astro_for_game", "speech_check_attempted")), "Unknown video flag")
+    if available("tiktok-discover.csv", "tiktok-hashtag.csv"):
+        bally = {v["url"] for v in grid if v["caption_invitation"] == "Bally"}
+        check(set(by_url) == (urls | positions.keys()) - bally, "Review misses or adds a video")
+        for row in grid:
+            if row["url"] in bally:
+                continue
+            saved = by_url[row["url"]]
+            check((saved["exact_hashtag"], saved["grid_caption_invitation"], saved["grid_position"])
+                  == (row["exact_hashtag"], row["caption_invitation"], row["position"]),
+                  "Hashtag classification or position changed")
+        check(all(v["discover_position"] == positions.get(v["url"], "") for v in videos),
+              "Discover positions changed")
+    tagged = [v for v in videos if v["exact_hashtag"] == "1"]
+    unclear = [v for v in tagged if v["grid_caption_invitation"] == "Other"]
+    for label, sample in (("All", videos), ("Tagged", tagged), ("Unclear caption", unclear)):
+        print(label, len(sample), "videos from", len({v["account"] for v in sample}), "accounts",
+              dict(Counter(v["visual_focus"] for v in sample)))
+        for flag in ("face_above_game_with_brand", "comment_astro_for_game"):
+            who = Counter(v["account"] for v in sample if v[flag] == "1")
+            print(flag, sum(who.values()), dict(who))
+    print("Sampled frames:", sum(len(v["sample_seconds"].split()) for v in videos),
+          "speech checks attempted:", sum(int(v["speech_check_attempted"]) for v in videos))
+
 
 if available("aigameshare-growth.csv", "aigameshare-listings.csv"):
     from bisect import bisect_left
