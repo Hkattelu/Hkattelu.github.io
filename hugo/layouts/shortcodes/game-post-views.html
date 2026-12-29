@@ -1,35 +1,32 @@
 {{- $csv := .Page.Resources.Get "social-posts.csv" -}}
-{{- $rows := after 1 (transform.Unmarshal (dict "format" "csv") $csv) -}}
-{{- $titles := dict
-  "https://x.com/PlayAstrocade/status/2135811824109166625" "Techbro Kombat"
-  "https://x.com/PlayAstrocade/status/2135210513969914073" "OceanBound" -}}
-{{- $games := slice -}}
-{{- $total := 0 -}}
+{{- $rows := after 1 (transform.Unmarshal (dict "format" "csv") $csv.Content) -}}
+{{- $threads := slice -}}
 {{- range $row := $rows -}}
-  {{- if and (eq (index $row 1) "X") (eq (index $row 10) "Play") -}}
-    {{- $views := int (index $row 11) -}}
-    {{- $games = $games | append (dict "url" (index $row 3) "views" $views) -}}
-    {{- $total = add $total $views -}}
+  {{- if and (eq (index $row 0) "Astrocade") (eq (index $row 1) "X") (eq (index $row 10) "Play") -}}
+    {{- $threads = $threads | append (dict "date" (index $row 2) "label" (index $row 8)
+          "post" (index $row 3) "views" (int (index $row 11))
+          "reply" (index $row 9) "replyViews" (int (index $row 17))) -}}
   {{- end -}}
 {{- end -}}
-{{- $top := first 2 (sort $games "views" "desc") -}}
-{{- $remaining := $total -}}
-{{- range $top }}{{ $remaining = sub $remaining .views }}{{ end -}}
-{{- $bars := $top | append (dict "views" $remaining) -}}
-<figure class="chart breakdown" id="game-post-views" aria-labelledby="views-title">
+<figure class="chart thread-views" id="game-post-views" aria-labelledby="views-title">
   <figcaption>
-    <strong id="views-title">Views on {{ len $games }} X posts recommending games</strong>
-    X counts repeat views. The same person can show up more than once.
+    <strong id="views-title">Views on Astrocade’s posts and replies on X</strong>
+    Astrocade put the link to each game in a reply. Select a count to open that post.
   </figcaption>
-  {{ range $bars }}
-    <div class="breakdown-row">
-      <div class="breakdown-label">
-        {{ with .url }}<a href="{{ . }}">{{ index $titles . }}</a>{{ else }}<span>Other {{ sub (len $games) 2 }} posts</span>{{ end }}
-        <b>{{ lang.FormatNumber 0 .views }}</b>
-      </div>
-      <div class="breakdown-track" aria-hidden="true"><i style="width: {{ div (mul 100.0 .views) $total }}%"></i></div>
-    </div>
-  {{ end }}
-  <div class="breakdown-label breakdown-total"><strong>Total post views</strong><b>{{ lang.FormatNumber 0 $total }}</b></div>
-  <small class="note">Counts on December 28, 2026 · <a href="{{ $csv.RelPermalink }}">Post data (CSV)</a> · <a href="#engagement-check">Views and likes by topic</a></small>
+  <table aria-labelledby="views-title">
+    <thead>
+      <tr><th scope="col">Astrocade thread</th><th scope="col">Opening post</th><th scope="col">Reply with game link</th></tr>
+    </thead>
+    <tbody>
+      {{ range sort $threads "date" "desc" }}
+        {{ $date := time.Format "Jan 2" .date }}
+        <tr>
+          <th scope="row"><small>{{ $date }}</small>{{ .label }}</th>
+          <td class="number" data-label="Opening post"><a href="{{ .post }}"><span class="sr-only">{{ $date }} opening post, </span>{{ lang.FormatNumber 0 .views }}<span class="sr-only"> views</span></a></td>
+          <td class="number" data-label="Reply with game link"><a href="{{ .reply }}"><span class="sr-only">{{ $date }} game link reply, </span>{{ lang.FormatNumber 0 .replyViews }}<span class="sr-only"> views</span></a></td>
+        </tr>
+      {{ end }}
+    </tbody>
+  </table>
+  <small class="note">Post dates in UTC. Views recorded December 28, 2026 · <a href="{{ $csv.RelPermalink }}">Post data (CSV)</a> · <a href="#engagement-check">How I counted</a></small>
 </figure>

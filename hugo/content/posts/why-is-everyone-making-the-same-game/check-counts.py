@@ -242,15 +242,18 @@ if available("social-posts.csv"):
         print(name, "Play vs Make (count, median views)", (len(a), median(a)), (len(b), median(b)))
         wins["Play" if median(a) > median(b) else "Make" if median(a) < median(b) else "Tie"] += 1
     print("Higher median views by account:", dict(wins))
-    top = sorted(games, key=lambda r: int(r["x_views"]), reverse=True)[:2]
-    total = sum(int(r["x_views"]) for r in games)
-    top_views = sum(int(r["x_views"]) for r in top)
-    if total:
-        print("Top two game picks:", top_views, "of", total, f"({top_views / total:.1%})",
-              [r["post_url"] for r in top])
+    print("Astrocade on X: opening post and reply with game link (views)")
+    threads = [r for r in games if r["site"] == "Astrocade"]
+    urls = set()
+    for r in sorted(threads, key=lambda row: row["date_utc"], reverse=True):
+        print(r["date_utc"], r["reason"])
+        for key, counter in (("post_url", "x_views"), ("thread_followups", "x_reply_views")):
+            url = r[key]
+            check(re.fullmatch(r"https://x\.com/PlayAstrocade/status/[0-9]+", url)
+                  and url not in urls and r[counter].isdigit(), "Check Astrocade post " + url)
+            urls.add(url)
+            print(" ", counter, r[counter], url)
 
-    for r in top:
-        print("Opening views and reply views:", r["x_views"], r["x_reply_views"], r["thread_followups"])
     li_games = [r for r in measured if r["network"] == "LinkedIn" and r["focus"] == "Play"]
     print("LinkedIn game recommendations by site:", dict(Counter(r["site"] for r in li_games)))
 

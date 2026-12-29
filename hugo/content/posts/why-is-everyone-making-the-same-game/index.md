@@ -278,13 +278,15 @@ The [number of other accounts posting games](#listing-sources) went from eight t
 
 When [Playgama tells developers](https://playgama.com/mcp) “We Bring the Players,” I’m curious how they do it. How often do these companies use their own accounts to get people to try a game?
 
-I went through [108 posts on X from 14 of the companies](#social-check). In **49 of them** they recommended a specific game, demo or collection of games without also pitching me on making one. I added up the views on those 49 posts, using just the first post in each thread.
+I went through [108 posts on X from 14 of the companies](#social-check). In 49 of those threads they recommended something to play without also pitching me on making a game. The [median for the opening posts](#engagement-check) was 111 views and two likes.
+
+Astrocade got over two million views when it [announced *Techbro Kombat* on December 23](https://x.com/PlayAstrocade/status/2135811824109166625). Two days later, [Astrocade offered Sam Altman the same game](https://x.com/PlayAstrocade/status/2136289126228033579) by quoting [something he’d written in September about making games with Astra](https://x.com/sama/status/2096241436509544744). That second post got 1,934 views.
+
+In both threads Astrocade put the link to play in a reply, which has its own view count.
 
 {{< game-post-views >}}
 
-Two posts from Astrocade accounted for **99.4% of all those views**. The [median across the 49 posts](#engagement-check) was 111 views and two likes.
-
-In the case of *OceanBound*, Astrocade put [the link to the game in a reply](https://x.com/PlayAstrocade/status/2135211284677500944). That reply had 11,997 views. I couldn’t tell how many people clicked through to the game.
+With *OceanBound*, the post that got over a million views was [about one developer’s total plays across all their games](https://x.com/PlayAstrocade/status/2135210513969914073). The [reply with the game link](https://x.com/PlayAstrocade/status/2135211284677500944) got 11,997 views. I still have no idea how many people clicked through and played it.
 
 </div>
 
@@ -442,7 +444,7 @@ I went back to the [same 148 posts](social-posts.csv) and split the ones aimed e
 
 Combining those three groups on X gives me 29 posts with a median of 366 views and 5 likes. I used the opening post’s counters even when the game link was in a reply. [X counts repeat views and includes promoted posts](https://help.x.com/en/using-x/view-counts). I can’t tell how many people clicked a link or whether anyone paid to promote a post.
 
-To reproduce the [views chart](#game-post-views), filter [the spreadsheet](social-posts.csv) to `network = X` and `focus = Play`, then add up `x_views`. The two biggest posts were [*Techbro Kombat*](https://x.com/PlayAstrocade/status/2135811824109166625) with 2,059,104 views and [*OceanBound*](https://x.com/PlayAstrocade/status/2135210513969914073) with 1,349,836. The other 47 added up to 21,689. I kept the views on replies in a separate column.
+For the [three Astrocade threads](#game-post-views), I checked the [account timeline](https://www.nitter.cf/playastrocade) against the individual post IDs. In [the spreadsheet](social-posts.csv), filter to `site = Astrocade`, `network = X` and `focus = Play`. The opening post has its own URL and view count (`post_url`, `x_views`). The reply with the game link has a different pair (`thread_followups`, `x_reply_views`). I used UTC dates and left out the counters on posts by anyone Astrocade quoted, including Sam Altman. A person can see both posts, so adding the counters wouldn’t tell me how many people saw the game.
 
 Ten of the 49 recommendations came from PlayDrop in the last three days. Leaving that account out raises the median from 111 to 345 views.
 

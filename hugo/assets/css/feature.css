@@ -293,8 +293,12 @@ details[open] > summary::after { content: "−"; }
   background: repeating-linear-gradient(120deg, transparent 0 3px, hsl(var(--hue) 38% 22% / .4) 3px 5px), var(--contrast);
 }
 .breakdown .legend { margin: .5rem 0 0; gap: .2rem 1rem; }
-.breakdown-total { margin-top: 1.35rem; padding-top: .8rem; border-top: 1px solid var(--blog-rule); }
-.breakdown-total b { color: var(--series); font-size: 1.125rem; }
+.thread-views table { margin: 0; }
+.thread-views th:first-child { padding-left: 0; }
+.thread-views td:last-child, .thread-views th:last-child { padding-right: 0; }
+.thread-views td.number { vertical-align: middle; font: 700 1rem/1.5 var(--mono); }
+.thread-views thead th { color: var(--muted); }
+.thread-views tbody th small { margin-bottom: .2rem; }
 .title-matches .legend { display: flex; gap: .5rem 1.2rem; }
 .title-matches details { border-top: 1px solid var(--blog-rule); }
 .title-matches summary {
@@ -447,6 +451,7 @@ details[open] > summary::after { content: "−"; }
   .story thead { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
   .story tbody th { font-size: 1.125rem; }
   .story tbody tr { padding: 1rem .75rem; border-top: 1px solid var(--blog-rule); border-bottom: none; }
+  .story .thread-views tbody tr { padding-inline: 0; }
   .story tbody td, .story tbody th { display: block; padding: .25rem 0; }
   .story td::before { content: attr(data-label); display: block; margin: .5rem 0 .15rem; }
   .story td.number { display: flex; gap: .5rem; justify-content: space-between; align-items: baseline; }
