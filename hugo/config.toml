@@ -2,6 +2,8 @@ title = "Himanshu's Blog"
 baseURL = "https://hkattelu.com/"
 locale = "en-us"
 theme = "digio-theme"
+# Keep editor backups out of published pages and downloadable post resources.
+ignoreFiles = ['\.md\.backup$']
 
 [pagination]
   pagerSize = 10
