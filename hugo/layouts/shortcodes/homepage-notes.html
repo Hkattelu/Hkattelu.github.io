@@ -1,0 +1,20 @@
+{{- $csv := .Page.Resources.Get "platforms.csv" -}}
+{{- $rows := after 1 (transform.Unmarshal (dict "format" "csv") $csv) -}}
+<table id="homepage-notes">
+  <thead><tr><th scope="col">Homepage</th><th scope="col">Main pitch</th><th scope="col">What I saw</th></tr></thead>
+  <tbody>
+    {{- range $row := $rows }}
+    <tr>
+      <th scope="row"><a href="{{ index $row 1 }}">{{ index $row 0 }}</a></th>
+      <td data-label="Main pitch">{{ index $row 2 }}</td>
+      <td data-label="What I saw">
+        {{ index $row 3 }}
+        {{ if eq (index $row 5) "Indexed text" }}<em>Based on indexed text.</em>
+        {{ else if eq (index $row 2) "Play" }}
+          <br>{{ if eq (index $row 4) "None visible" }}<em>No visible creator label.</em>{{ else }}<em>Also visible — “{{ index $row 4 }}”</em>{{ end }}
+        {{ end }}
+      </td>
+    </tr>
+    {{- end }}
+  </tbody>
+</table>

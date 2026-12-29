@@ -122,9 +122,26 @@ if available("game-titles.csv"):
         print(term, exact, len(titles) - exact, len(titles), " / ".join(titles))
 
 if available("platforms.csv"):
-    tabs = [r["homepage_html_title_2026_12_28"] for r in read("platforms.csv")]
-    for pattern in (r"\bplay\b", r"\b(make|share|create)\b"):
-        print(pattern, sum(bool(re.search(pattern, t, re.I)) for t in tabs), "of", len(tabs))
+    # These are judgments recorded in the CSV. Recount them without visiting the sites.
+    pages = read("platforms.csv")
+    for key in ("site", "homepage", "creator_page"):
+        check(len({r[key] for r in pages if r[key]}) == len(pages), "Missing or duplicate " + key)
+    pitches = Counter(r["primary_pitch"] for r in pages)
+    check(set(pitches) <= {"Play", "Make", "Both"}, "Unknown homepage category")
+    check(all(r["reason"] and r["visible_creator_label"] and r["page_title"] for r in pages),
+          "Missing homepage evidence")
+    desktop = [r for r in pages if r["evidence"] == "Desktop"]
+    players = [r for r in desktop if r["primary_pitch"] == "Play"]
+    labels = [r for r in players if r["visible_creator_label"] != "None visible"]
+    print("Homepages:", len(pages), dict(pitches))
+    print("Desktop only:", len(desktop), dict(Counter(r["primary_pitch"] for r in desktop)))
+    print("Visible creator label on play-first pages:", len(labels), "of", len(players))
+    # Compare the title shortcut with the independent judgment of the main pitch.
+    play = {r["site"] for r in pages if re.search(r"\bplay\b", r["page_title"], re.I)}
+    make = {r["site"] for r in pages if re.search(r"\b(make|share|create)\b", r["page_title"], re.I)}
+    first = {r["site"] for r in pages if r["primary_pitch"] == "Play"}
+    print("Title words: play", len(play), "make/share/create", len(make), "both", len(play & make))
+    print("Play in title and play first:", len(play & first), "Different calls:", sorted(play ^ first))
 
 if available("aigameshare-growth.csv", "aigameshare-listings.csv"):
     from bisect import bisect_left

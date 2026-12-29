@@ -222,37 +222,49 @@ I keep seeing new places to put a browser game, and I was starting to wonder who
 
 Just for browser games, I found **29 sites** where the same coding assistant that made your game can help you get it online.
 
+I figured I’d stacked the deck pretty heavily in favor of developers by picking the sites that way. But when I went back and looked at [what each homepage was asking me to do](#homepage-check), **18 of the 29** wanted me to play a game. Six led with making or publishing one and five pitched me on both.
+
+Here’s how I grouped them. The links go to each site’s publishing instructions.
+
 <div class="examples" id="publishing-sites">
+
+**Play a game (18)**
 
 - [Agent Games](https://agentgames.dev/docs/mcp)
 - [AIGameShare](https://www.aigameshare.com/publish)
 - [aimade.games](https://aimade.games/docs/mcp)
-- [Arcadible](https://developer.arcadible.com/build/ai-agents)
 - [Astrocade](https://www.astrocade.com/blog/introducing-astrocade-mcp)
-- [Clawcade](https://clawcade.gg/publish)
-- [Dedi](https://dedi.run/)
 - [Fifth Door](https://play.fifthdoor.com/docs/mcp)
 - [Gamealia](https://gamealia.app/docs/publishing-with-ai)
-- [GameFoundry](https://www.gamefoundry.net/help/publish-via-mcp)
-- [Genex](https://genex.games/docs/guide/publish-your-game)
 - [IDC Games](https://developer.idcgames.com/en-US/quick-start)
 - [Jest](https://docs.jest.com/dev-console/mcp)
 - [Mable](https://mable.gg/publish-html-game)
 - [Mana](https://mana.gs/skill.md)
 - [Mixel](https://mixel.games/developers)
-- [Moonspell](https://docs.moonspell.app/start/publish-to-moonspell)
-- [Nimble Fox](https://nimblefox.ai/docs/agents)
-- [OriginGame](https://www.origingame.ai/docs?hl=en)
-- [Phaser](https://phaser.io/cli/deep-agents)
 - [PlayDrop](https://www.playdrop.ai/create/learn/mcp-publishing)
 - [Playgama](https://playgama.com/blog/main/built-a-game-with-ai-get-your-first-players-and-ad-revenue-with-playgama-mcp/)
-- [Rallycade](https://rallycade.games/docs/mcp)
-- [Rosebud](https://rosebud.ai/docs/connector)
 - [Sekai](https://sekai.ai/blog/can-my-ai-publish-my-game)
 - [Spawn](https://www.spawn.co/about/bring-a-game)
 - [VibeGameBox](https://vibegamebox.com/mcp/)
 - [YouGame](https://yougame.co/plugin)
 - [Zyplo](https://zyplo.io/en/integrate)
+
+**Make or publish a game (6)**
+
+- [Dedi](https://dedi.run/)
+- [GameFoundry](https://www.gamefoundry.net/help/publish-via-mcp)
+- [Genex](https://genex.games/docs/guide/publish-your-game)
+- [OriginGame](https://www.origingame.ai/docs?hl=en)
+- [Phaser](https://phaser.io/cli/deep-agents)
+- [Rosebud](https://rosebud.ai/docs/connector)
+
+**Both (5)**
+
+- [Arcadible](https://developer.arcadible.com/build/ai-agents)
+- [Clawcade](https://clawcade.gg/publish)
+- [Moonspell](https://docs.moonspell.app/start/publish-to-moonspell)
+- [Nimble Fox](https://nimblefox.ai/docs/agents)
+- [Rallycade](https://rallycade.games/docs/mcp)
 
 </div>
 
@@ -260,7 +272,11 @@ Now, there’s a pretty big difference between Dedi giving me a link I can send 
 
 On November 5, the same day [Spawn explained how it was paying creators](https://www.spawn.co/about/make-games-full-time), [Jest announced a second developer fund](https://about.jest.com/blog/jest-fund-ii-now-open/). Jest says the first one doubled its catalogue from 30 to 60 apps in ten weeks.
 
-I also did a separate check of [eleven gaming sites’ homepages](platforms.csv). Eight of them had the word *play* in the title. What I find funny is that when I open one of these sites as a developer, the thing they’re trying to sell me is *you*.
+If you went by [Spawn’s](https://www.spawn.co/) browser tab, “Your Place to Make Games with Friends,” you’d probably think it was aimed at people making games. When I opened it, the big Play button was for a game called *earth (modded)* and “Make a game” was a little button up in the corner.
+
+I went back and looked for that little button on the other sites too. On **12 of the 18** that led with play, I could see something like “Make a game,” “Upload a game” or “For developers” without scrolling.
+
+What I find funny is that when I open one of these sites as a developer, the thing they’re trying to sell me is *you*.
 
 ## What about Astrocade?
 
@@ -309,7 +325,7 @@ I mean, if I told you I was going to spend Friday night making a surfing game an
 - [Daily plays and minutes for *Paris Metro Driver*](paris-activity.csv) and [the live activity chart](https://www.aigameshare.com/games/paris-metro-driver#activity-title).
 - [Python script to check the counts](check-counts.py). Save it alongside the four data files above and run `python check-counts.py`. It uses the saved numbers and links, so you don’t need an X account.
 
-The same script can also recount the [635 titles](game-titles.csv), [platform pages](platforms.csv), [catalogue totals](aigameshare-growth.csv) and [individual listings](aigameshare-listings.csv) if you save those files alongside it.
+The same script can also recount the [635 titles](game-titles.csv), [29 homepages](platforms.csv), [catalogue totals](aigameshare-growth.csv) and [individual listings](aigameshare-listings.csv) if you save those files alongside it.
 
 <details class="examples" id="platform-sources">
 <summary>How did I count the publishing sites?</summary>
@@ -326,9 +342,24 @@ Here are five dated examples from 2026. The dates are from the pages themselves,
 | [Mable, November 25](https://mable.gg/publish-html-game) | Submit a build and see who played past 30 seconds. |
 | [Sekai, December 1](https://sekai.ai/blog/can-my-ai-publish-my-game) | Publish to the feed from the same chat. |
 
-For the separate homepage check I used those five sites plus [Spawn](https://www.spawn.co/about/bring-a-game), [Mana](https://mana.gs/about), [Jest](https://about.jest.com/blog/jest-fund-ii-now-open/), [CrazyGames](https://docs.crazygames.com/), [Arkadium](https://corporate.arkadium.com/newsroom/arkadium-unveils-new-third-party-publishing-for-game-developers-alongside-its-apf1-one-million-dollar-fund/) and [Neon Gamewall](https://neongamewall.com/about). They do different jobs. Arkadium had already announced a $1 million publishing fund in 2024. Neon Gamewall reviews games hosted elsewhere and said it had picked six of 92 submissions.
+My [earlier title count](platforms-original.csv) included [CrazyGames](https://docs.crazygames.com/), [Arkadium](https://corporate.arkadium.com/newsroom/arkadium-unveils-new-third-party-publishing-for-game-developers-alongside-its-apf1-one-million-dollar-fund/) and [Neon Gamewall](https://neongamewall.com/about). Those three are outside the 29. Arkadium had already announced a $1 million publishing fund in 2024. Neon Gamewall reviews games hosted elsewhere and said it had picked six of 92 submissions.
 
-[The spreadsheet](platforms.csv) pairs each homepage with its developer or submission page. I counted *play* as a whole word in the English browser tab title on December 28. Five of the eleven also used *make*, *create* or *share*, with four sites in both groups. I picked sites I’d come across while researching the article. This can’t tell us how many companies launched this year or where they spend their advertising money.
+</details>
+
+<details class="examples" id="homepage-check">
+<summary>Who was each homepage talking to?</summary>
+
+On December 28, 2026, I opened each of the 29 homepages in a fresh browser session, signed out, with the language set to US English. I used a 1366 × 768 window and looked at what was visible before scrolling. [GameFoundry](https://www.gamefoundry.net/) and [Phaser](https://phaser.io/) showed me verification screens, so I used the text of their homepages from the search index. Leaving those two out gives me 18 for play, four for making games and five for both.
+
+I went by the headline, the most prominent buttons and what took up the most space. A featured game or a catalogue counted as *Play*. A prompt to make a game, a set of development tools or an offer to host my game counted as *Make*. I counted invitations to first-time creators as well as pitches to professional developers. I used *Both* when the page made a big pitch for each. [Nimble Fox](https://nimblefox.ai/) literally split the screen down the middle. [Clawcade](https://clawcade.gg/) was a closer call because it offered to make a game for me right above two rows of games I could already play.
+
+On the 18 pages I put under *Play*, I also looked for a button or link with words inviting me to make, submit or publish a game, or a link explicitly for developers. I left out unlabeled icons and anything I’d have to open a menu to find.
+
+{{< homepage-notes >}}
+
+By coincidence, *play* appeared as a whole word in 18 page titles too. Only 13 were the same sites. [Download my notes and all 29 titles](platforms.csv) if you want to change any of my calls and [rerun the count](check-counts.py).
+
+I picked these sites because they support publishing from a coding assistant. This tells me what they put on the homepage that day. I don’t know who actually visited or where the companies spent their advertising money.
 
 </details>
 
