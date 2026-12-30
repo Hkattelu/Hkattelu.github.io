@@ -299,6 +299,8 @@ The audience roughly tripled while plays per player appear to have gone down. Th
 
 I spent a LOT of time trying to find retention numbers, and **I could not find ANY numbers on retention**. [The founders told TechCrunch that retention was high among creators whose games found an audience, but they didn’t give figures.](https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/)
 
+**Edit (12/30/26):** I did end up finding [this October article from Naavik](https://naavik.co/ai-gaming/prompt-to-game-is-here-which-platforms-are-positioned-to-win/) that uses Sensor Tower data to estimate 30-day retention for Astrocade’s Android app. AWS is listed as a sponsor of that issue of the newsletter, but I’m linking it here anyway because it seems to have some good information.
+
 [Cahn (who I went to high school with!) also says](https://x.com/DavidCahn6/status/2130742601351610419) that “many users” spend an hour a day playing. Out of 15 million people, how many is “many”?
 
 So how does Astrocade define a play?
