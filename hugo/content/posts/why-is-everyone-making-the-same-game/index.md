@@ -9,17 +9,17 @@ slug: "why-is-everyone-making-the-same-game"
 type: feature
 highlight: "same game?"
 illustration: lighthouse.html
-description: "On the Déjà vu every time I open a social media feed"
+description: "On the déjà vu I feel every time I open a social media feed"
 teaser: "Why is everyone making the same browser game?"
 ---
 
 These last couple of weeks, I've been seeing a flood of posts about people making browser games across my various social feeds at a rate that I had never seen before.
 
-Now, obviously this is to be expected as more and more people are using LLMs to code. But you might be mistaken in thinking that this is due to some _increased_ _interest_ in video games.
+Now, obviously, this is to be expected as more and more people are using LLMs to code. But you might be mistaken in thinking that this is due to some _increased_ _interest_ in video games.
 
 Every single time I would open my app or refresh a feed, I would see a game post from a different person, and I wasn't even engaging with any of them! So, I started to look a little closer and started to recognize a few patterns.
 
-I think a big part of this boom is the **sunk-cost fallacy for AI subscription quota**. Since subscription usage expires if you don't use it and a browser game is an easy thing to spend it on, especially if it's a personal account and not a business account.
+I think a big part of this boom is the **sunk-cost fallacy for AI subscription quota**. Subscription usage expires if you don't use it, and a browser game is an easy thing to spend it on, especially if it's a personal account and not a business account.
 
 * Tibo from OpenAI [has announced quota resets for the holidays](https://x.com/thsottiaux)
 * [Claude has been offering 2x usage](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion)
@@ -29,13 +29,13 @@ Now, it turns out most people simply don't have that much work to do outside of 
 
 One emerging trend is to blow this on a three.js browser game and nice visuals, which seem to do well in social media feed engagement.
 
-Now, an interesting side effect, is that people who don't know anything at all about video games, will kind of just prompt claude or codex to make a AAA game for social media engagement. This actually results in similar game results from completely different sides of the internet.
+Now, an interesting side effect is that people who don't know anything at all about video games will kind of just prompt Claude or Codex to make a triple-A game for social media engagement. This actually results in similar game results from completely different sides of the internet.
 
 The first egregious example I found was about cyberpunk racers.
 
 {{< comparison "racers" >}}"A genuine AAA racing game"{{< /comparison >}}
 
-Look pretty similar if you ask me, down to the 23 words in a row that [Token Gremlin](https://agentplugins.pro/ai-games/gpt-6-3-astra/cyberpunk-open-world-racing/) and [Ali Romman](https://agentplugins.pro/ai-games/gpt-6-3-astra/one-shot-cyberpunk-city-racer/) used in their prompts.
+They look pretty similar, if you ask me, down to the 23 words in a row that [Token Gremlin](https://agentplugins.pro/ai-games/gpt-6-3-astra/cyberpunk-open-world-racing/) and [Ali Romman](https://agentplugins.pro/ai-games/gpt-6-3-astra/one-shot-cyberpunk-city-racer/) used in their prompts.
 
 Then there are the city games.
 
@@ -67,11 +67,11 @@ Some people even report how much of their quota a game took, in this case 2% and
 
 {{< post-lines "rain" >}}
 
-{{< still "rain" 0 >}}*Black Rain: Requiem*. Token Gremlin used Astra and Binkg used Opus.{{< /still >}}
+{{< still "rain" 0 >}}Token Gremlin’s [*Black Rain: Requiem*](https://neongamewall.com/game/black-rain-requiem), made with Astra (pictured). Binkg used Opus for [*Blackout District*](https://neongamewall.com/game/blackout-district).{{< /still >}}
 
 Most people who have AI plans will have leftover quota. In fact, that model is probably how token cost is getting subsidized, similar to gym memberships where most people who have them aren't going in most of the time.
 
-Previously this might have been allocated to **obvious AI slop** images or videos, relegated to facebook feeds or WhatsApp groups. But this specific trend seems to be doing better in "techy" and "professional" feeds.
+Previously this might have been allocated to **obvious AI slop** images or videos, relegated to Facebook feeds or WhatsApp groups. But this specific trend seems to be doing better in "techy" and "professional" feeds.
 
 ## A wall of clones
 
@@ -108,7 +108,7 @@ Even a simple brick breaker gets the same name twice.
 
 {{< comparison "breaker" >}}Two games called *Neon Breaker*, in two languages{{< /comparison >}}
 
-I couldn’t establish whether either [Neon](https://github.com/guozihan851-sys/neon-breaker) [Breaker](https://github.com/pikachu-code-ai/neon-breaker) developer used AI, though.
+I couldn’t establish whether either *Neon Breaker* developer used AI, though (see [guozihan851-sys’s version](https://github.com/guozihan851-sys/neon-breaker) and [pikachu-code-ai’s version](https://github.com/pikachu-code-ai/neon-breaker)).
 
 {{< comparison "emberdeep" >}}They agree on the name, the gold lettering and the word *descent* in small type underneath.{{< /comparison >}}
 
@@ -136,9 +136,9 @@ Also, how did *Surf* and *SurfSaga* manage to list “the wave, sky, cliffs, sur
 
 The thing that frustrates me about "no game engine" is that it's something you would say only if you knew absolutely nothing about video games, or if you were an AI writing up the post.
 
-Anything that can execute code and render graphics is a game engine, so the browser has always been a game engine. We literally have have browser games and flash games for decades.
+Anything that can execute code and render graphics is a game engine, so the browser has always been a game engine. We’ve had browser games and Flash games for decades.
 
-For me its a giveaway that these experiences are made by people who know absolutely nothing about games or front-end development. Which is fine, I guess.
+For me, it’s a giveaway that these experiences are made by people who know absolutely nothing about games or front-end development. Which is fine, I guess.
 
 
 ## Why do they all look the same?
@@ -159,7 +159,7 @@ I also got nine hits for *rain*, which seemed reasonable enough until I realized
 
 Even [Fal’s own game tutorial](https://fal.ai/learn/tools/how-to-build-a-game-with-gpt-6-astra) tells the model to make the rim light amber. I would guess that this tutorial was made with AI as well.
 
-My hypothesis is that this phenomemon of very low quality prompts causes convergence in ideas at a large scale.
+My hypothesis is that this phenomenon of very low-quality prompts causes convergence in ideas at a large scale.
 
 ## The platform gold rush
 
@@ -170,21 +170,20 @@ I keep seeing new places to put a browser game, and I was starting to wonder **w
 - [Playgama](https://playgama.com/) — “Free Online Games — Play now on Playgama”
 - [Playgama for coding agents](https://playgama.com/mcp) — “Your Agent Publishes, We Bring the Players”
 
-Just for browser games, I found **30 sites** where the same coding assistant that made your game can help you get it online.
+Just for browser games, I found **29 sites** where the same coding assistant that made your game can help you get it online.
 
-I figured I’d stacked the deck pretty heavily in favor of developers by picking the sites that way. But when I went back and looked at [what each homepage was asking me to do](#homepage-check), **19 of the 30** wanted me to play a game. Six led with making or publishing one and five pitched me on both.
+I figured I’d stacked the deck pretty heavily in favor of developers by picking the sites that way. But when I went back and looked at [what each homepage was asking me to do](#homepage-check), **18 of the 29** wanted me to play a game. Six led with making or publishing one and five pitched me on both.
 
 Here’s how I grouped them. The links go to each site’s publishing instructions.
 
 <div class="examples" id="publishing-sites">
 
-**Play a game (19)**
+**Play a game (18)**
 
 - [Agent Games](https://agentgames.dev/docs/mcp)
 - [AIGameShare](https://www.aigameshare.com/publish)
 - [aimade.games](https://aimade.games/docs/mcp)
 - [Astrocade](https://www.astrocade.com/blog/introducing-astrocade-mcp)
-- [CrazyGames](https://www.crazygames.com/)
 - [Fifth Door](https://play.fifthdoor.com/docs/mcp)
 - [Gamealia](https://gamealia.app/docs/publishing-with-ai)
 - [IDC Games](https://developer.idcgames.com/en-US/quick-start)
@@ -221,13 +220,13 @@ Here’s how I grouped them. The links go to each site’s publishing instructio
 
 Now, there’s a pretty big difference between Dedi giving me a link I can send to my friends and Playgama offering to go out and find me some players.
 
-Some sites like Gamealia, GameFoundry and [Jest](https://docs.jest.com/dev-console/apps), requires games to pass review before they go live.
+Some sites, like Gamealia, GameFoundry and [Jest](https://docs.jest.com/dev-console/apps), require games to pass review before they go live.
 
 If you went by [Spawn’s](https://www.spawn.co/) browser tab, “Your Place to Make Games with Friends,” you’d probably think it was aimed at people making games. When I opened it, the big Play button was for a game called *earth (modded)* and “Make a game” was a little button up in the corner.
 
 I went back and looked for that little button on the other sites too. On **12 of the 18** that led with play in [the original homepage survey](#homepage-check), I could see something like “Make a game,” “Upload a game” or “For developers” without scrolling.
 
-**PLATFORM COMPANIES ARE MARKETEING TO DEVELOPERS WITH EXCESS QUOTA, NOT PLAYERS**
+**PLATFORM COMPANIES ARE MARKETING TO DEVELOPERS WITH EXCESS QUOTA, NOT PLAYERS**
 
 ## Who’s filling up all these sites?
 
@@ -244,7 +243,7 @@ The [number of other accounts posting games](#listing-sources) went from eight t
 
 On December 11, [Thomas Ricouard](https://x.com/Dimillian/status/2131480908460957867) posted his Paris Métro simulator and the next day [Nil Ni](https://x.com/_nilni/status/2131881125442420767) shared his. You can drive all 16 lines in both [Thomas’s *Métro Paris*](https://metro-paris-simulator.openai.chatgpt.site/) and [Nil’s *Paris Metro Driver*](https://www.aigameshare.com/games/paris-metro-driver).
 
-{{< comparison "paris" >}}Both screenshots show Line 6, which is an interesting coincidence .{{< /comparison >}}
+{{< comparison "paris" >}}Both screenshots show Line 6, which is an interesting coincidence.{{< /comparison >}}
 
 Now, **if you tried both games just to see how similar they are, then you technically gave them both a player**.
 
@@ -255,13 +254,13 @@ One site, [AIGameShare, actually shows you how long people played Nil’s game](
 
 December 17 and 27 both had exactly 67 plays, but people spent almost two and a half times as long playing on the 17th. Already that's a little weird, but also there are no numbers on retention.
 
-But enough about AiGameShare. Let's get to the point of this.
+But enough about AIGameShare. Let's get to the point of this.
 
 ## Developers are the target for platform companies. Not players.
 
 These posts come up daily, but are people actually playing them?
 
-The biggest AI game hosted site I could find is Astrocade.
+The biggest AI game hosting site I could find is Astrocade.
 If I am a developer with excess holiday quota, I can [publish straight from Codex or Claude Code](https://www.astrocade.com/blog/introducing-astrocade-mcp) and Astrocade will [put my game in front of a random sample of its players](https://www.astrocade.com/blog/analytics-transforming-creation). Do you know how hard it is to get a bunch of strangers to playtest an indie game?
 
 <div id="social-posts">
@@ -276,17 +275,17 @@ With *OceanBound*, the post that got over a million views was [about one develop
 
 </div>
 
-Sequoia [co-lead a $60 million round in Astrocade with Peak XV](https://www.astrocade.com/blog/astrocade-125-million-funding), bringing the total raised by the company to $125 million.
+Sequoia [co-led a $60 million round in Astrocade with Peak XV](https://www.astrocade.com/blog/astrocade-125-million-funding), bringing the total raised by the company to $125 million.
 
-[Gamesbeat reports Astrocade had 10m monthly players](https://gamesbeat.com/astrocade-hits-10m-monthly-players-for-its-ai-assisted-ugc-casual-games-platform/) in october.
+[GamesBeat reports Astrocade had 10 million monthly players](https://gamesbeat.com/astrocade-hits-10m-monthly-players-for-its-ai-assisted-ugc-casual-games-platform/) in October.
 
 **This is extremely, extremely odd.**
 
-Aren't most kids on minecraft and roblox? And the # of views on even the viral post links to the games are pretty low.
+Aren't most kids on Minecraft and Roblox? And even the replies linking to games in those viral posts have pretty low view counts.
 
-Well, [PlayToEarn's article claims that Astrocade's core audience is women aged 20 to 45](https://playtoearn.com/news/astrocade-triples-to-15-million-monthly-users-and-raises-60-million-usd-as-the-race-for-ai-made-games-heats-up).  So many it's women playing the games?
+Well, [PlayToEarn's article claims that Astrocade's core audience is women aged 20 to 45](https://playtoearn.com/news/astrocade-triples-to-15-million-monthly-users-and-raises-60-million-usd-as-the-race-for-ai-made-games-heats-up).  So maybe it’s women playing the games?
 
-When [Dentsu Ventures announced its investment in May](https://www.group.dentsu.com/en/news/release/001671.html), one of the things it singled out about Astrocade’s founders was that they were looking at this from outside the games industry. Dentsu said it could help them expand in Japan through the creators and brands it works with. So perhaps many players are japanese or asian.
+When [Dentsu Ventures announced its investment in May](https://www.group.dentsu.com/en/news/release/001671.html), one of the things it singled out about Astrocade’s founders was that they were looking at this from outside the games industry. Dentsu said it could help them expand in Japan through the creators and brands it works with. So perhaps many players are Japanese or Asian.
 
 Still, the numbers are crazy high. In its [December 9 funding announcement](https://www.astrocade.com/blog/astrocade-125-million-funding), Astrocade gave figures for two months, both well before the holiday promotions. I added the last column.
 
@@ -296,19 +295,19 @@ Still, the numbers are crazy high. In its [December 9 funding announcement](http
 | October 2026 | Over 15 million | 350 million | Under 23⅓ |
 
 
-The audience roughly tripled while plays per player appear to have gone down. That's just strange. It could indicate a drop in quality per game, but its hard to tell without retention numbers.
+The audience roughly tripled while plays per player appear to have gone down. That's just strange. It could indicate a drop in quality per game, but it’s hard to tell without retention numbers.
 
-I spent a LOT of time trying to find retention numbers, and **I could not find ANY numbers on retention**. [The founders explicitly deny sharing retention numbers with tech crunch.](https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/)
+I spent a LOT of time trying to find retention numbers, and **I could not find ANY numbers on retention**. [The founders told TechCrunch that retention was high among creators whose games found an audience, but they didn’t give figures.](https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/)
 
-[Cahn (Who i went to high school with!) also says](https://x.com/DavidCahn6/status/2130742601351610419) that “many users” spend an hour a day playing. Out of 15 million people, how many is “many”?
+[Cahn (who I went to high school with!) also says](https://x.com/DavidCahn6/status/2130742601351610419) that “many users” spend an hour a day playing. Out of 15 million people, how many is “many”?
 
 So how does Astrocade define a play?
 
 Well, it looks to be pretty different depending on whether you are a player, an influencer, or a developer.
 
- 1. For players - you can see a count on great, safe for kids games such as [Lab to kill monke](https://www.astrocade.com/games/lab-to-kill-monke/01MA8EARHP87JY0XNRVT7CTC4J) which claim over 500k.
- 2. For developers, the [creator program](https://www.astrocade.com/create/earn) says that a significant play means [somebody stuck around for at least 30 seconds](https://www.astrocade.com/blog/analytics-transforming-creation)
- 3. For "creators" (a play and social media view count the same, so it could be an influencer or a developers or both) in the [Creator contest](https://www.astrocade.com/contests/100k-creator-contest-2026), it simply says ["10.2 Plays are determined solely by Astrocade.](https://www.astrocade.com/contests/100k-creator-contest-2026/rules). Under [the scoring rules](https://www.astrocade.com/contests/100k-creator-contest-2026/rules), I’d get as many points for 1,000 qualifying views of a TikTok about my surfing game as I would for 1,000 valid plays of the game itself.
+ 1. For players, you can see a count on great, safe-for-kids games such as [Lab to kill monke](https://www.astrocade.com/games/lab-to-kill-monke/01MA8EARHP87JY0XNRVT7CTC4J), which shows over 500,000 plays.
+ 2. For developers, the [creator program](https://www.astrocade.com/create/earn) says that a significant play means [somebody stuck around for at least 30 seconds](https://www.astrocade.com/blog/analytics-transforming-creation).
+ 3. For "creators" (a play and social media view count the same, so it could be an influencer or a developer or both) in the [Creator contest](https://www.astrocade.com/contests/100k-creator-contest-2026), section 10.2 opens with [“Plays are determined solely by Astrocade.”](https://www.astrocade.com/contests/100k-creator-contest-2026/rules) Under [the scoring rules](https://www.astrocade.com/contests/100k-creator-contest-2026/rules), I’d get as many points for 1,000 qualifying views of a TikTok about my surfing game as I would for 1,000 valid plays of the game itself.
 
 Maybe this is just my bias as a game developer, but when you tell me that 350 million games were played on your platform in October, my very next question is how many of those people came back the following day.
 
@@ -320,21 +319,21 @@ From the outside looking in, I find it really difficult to evaluate a gaming pla
 
 [Astrocade already tracks return visits and how much people interact with a game](https://www.astrocade.com/blog/hardest-recommendation-problem-in-tech). If I were sitting in on that Sequoia meeting I’d want to see a graph for each week’s new players, leaving out anybody who’d published a game. **What percentage came back the following week and spent at least 30 seconds playing somebody else’s game?**
 
-What's even more weird is that according to app brain, [the android app only has 7.3million installs total and about 59k a day](https://www.appbrain.com/app/astrocade-play-make-games/com.astrocade.app). Even if you took every single install and they played every single day, that's barely half of the numbers they're claiming.
+What's even more weird is that according to AppBrain, [the Android app only has 7.3 million installs in total and about 59,000 a day](https://www.appbrain.com/app/astrocade-play-make-games/com.astrocade.app). Even if you took every single install and they played every single day, that's barely half of the numbers they're claiming.
 
-On iOS they only have 279 app ratings. Which is a little odd, but hey, maybe most users are android and browser based gamers.
+On iOS they only have 279 app ratings, which is a little odd. But hey, maybe most users are Android and browser-based gamers.
 
 If you look at [how Astrocade pitches the iPhone app to players](https://www.astrocade.com/blog/astrocade-now-on-ios), it’s a quick race on the bus or a puzzle while you’re waiting for a friend. [Sequoia’s David Cahn](https://x.com/DavidCahn6/status/2130742601351610419) actually compares the way people use Astrocade to TikTok. I think the competition here is whatever you’d normally be scrolling through on the bus.
 
-This sort of aligns, but it would mean that around half of the userbase is on mobile web if people are indeed playing in portrait mode.
+Without a breakdown of users by platform, I can’t tell how much of that audience is playing on the web.
 
 ## A personal note
 
-Anyway, I started writing this because I just annoyed by all of these shitty browser games. I think my feed could’ve filled up with browser games over Christmas just from people trying to use up their extra quota, even if the audience for those games hadn’t grown at all.
+Anyway, I started writing this because I was just annoyed by all of these shitty browser games. I think my feed could’ve filled up with browser games over Christmas just from people trying to use up their extra quota, even if the audience for those games hadn’t grown at all.
 
-**In the holiday subscription reset era, you are actively incentivized to blow all your quota on making things that can make you money**
+**In the holiday subscription reset era, you are actively incentivized to blow all your quota on making things that can make you money.**
 
-Astrocade, and other platform companies are trying to take advantage of this. They're positioning themselves as selling shovels in a gold rush.
+Astrocade and other platform companies are trying to take advantage of this. They're positioning themselves as selling shovels in a gold rush.
 
 But there is really very little evidence to me - as both a developer and player of games - that there are people consistently playing these games.
 
