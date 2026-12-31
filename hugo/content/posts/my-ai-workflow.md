@@ -230,10 +230,6 @@ For example if I have an idea for just like a new club I'm trying to start or ha
 
 <br>
 
-**Limitations:** [PLACEHOLDER: Cases where Gamma didn't fit your needs or produced subpar results] 
-
-<br>
-
 ## Learning
 
 <br>
